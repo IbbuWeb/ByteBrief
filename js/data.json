@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:53:31.411Z",
+  "generatedAt": "2026-11-30T00:19:29.629Z",
   "articles": [
     {
       "title": "The Dark Side of China’s Perfect Cars",
@@ -13,7 +13,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/awjlMCCdqXw/hq720.jpg",
       "videoId": "awjlMCCdqXw",
-      "views": 21192086,
+      "views": 21330400,
       "video": true
     },
     {
@@ -28,7 +28,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/NrF4mkTmuTU/hq720.jpg",
       "videoId": "NrF4mkTmuTU",
-      "views": 12493864,
+      "views": 12581971,
       "video": true
     },
     {
@@ -43,7 +43,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/HVLUtJWlcJY/hq720.jpg",
       "videoId": "HVLUtJWlcJY",
-      "views": 10196354,
+      "views": 10215542,
       "video": true
     },
     {
@@ -58,7 +58,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/_x58r9TBois/hq720.jpg",
       "videoId": "_x58r9TBois",
-      "views": 8222367,
+      "views": 8234379,
       "video": true
     },
     {
@@ -73,22 +73,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/hdMszZ2ah5Q/hq720.jpg",
       "videoId": "hdMszZ2ah5Q",
-      "views": 6878838,
-      "video": true
-    },
-    {
-      "title": "I'm Starting Over",
-      "link": "https://www.youtube.com/watch?v=cc5C8hRblBY",
-      "source": "Marques Brownlee",
-      "category": "mobile",
-      "categories": [
-        "mobile"
-      ],
-      "publishedAt": "2026-11-23T21:10:51.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/cc5C8hRblBY/hq720.jpg",
-      "videoId": "cc5C8hRblBY",
-      "views": 5904220,
+      "views": 6887102,
       "video": true
     },
     {
@@ -103,7 +88,22 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/SyLzrF7LeUY/hq720.jpg",
       "videoId": "SyLzrF7LeUY",
-      "views": 5891287,
+      "views": 5980500,
+      "video": true
+    },
+    {
+      "title": "I'm Starting Over",
+      "link": "https://www.youtube.com/watch?v=cc5C8hRblBY",
+      "source": "Marques Brownlee",
+      "category": "mobile",
+      "categories": [
+        "mobile"
+      ],
+      "publishedAt": "2026-11-23T21:10:51.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/cc5C8hRblBY/hq720.jpg",
+      "videoId": "cc5C8hRblBY",
+      "views": 5934535,
       "video": true
     },
     {
@@ -118,7 +118,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/KfLqv_aqybY/hq720.jpg",
       "videoId": "KfLqv_aqybY",
-      "views": 4559953,
+      "views": 4726242,
       "video": true
     },
     {
@@ -133,7 +133,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/-Cd_JmKG1SM/hq720.jpg",
       "videoId": "-Cd_JmKG1SM",
-      "views": 4318309,
+      "views": 4343017,
       "video": true
     },
     {
@@ -148,7 +148,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/KTDJiVpSDTI/hq720.jpg",
       "videoId": "KTDJiVpSDTI",
-      "views": 4039289,
+      "views": 4044831,
       "video": true
     },
     {
@@ -163,7 +163,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/ZvqYNSnsIDY/hq720.jpg",
       "videoId": "ZvqYNSnsIDY",
-      "views": 3787571,
+      "views": 3977836,
       "video": true
     },
     {
@@ -178,7 +178,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/PptRrzYY61w/hq720.jpg",
       "videoId": "PptRrzYY61w",
-      "views": 2913920,
+      "views": 2915364,
       "video": true
     },
     {
@@ -193,7 +193,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/XVH84RKzuOw/hq720.jpg",
       "videoId": "XVH84RKzuOw",
-      "views": 2746544,
+      "views": 2763957,
       "video": true
     },
     {
@@ -208,7 +208,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/ytmawkPTP24/hq720.jpg",
       "videoId": "ytmawkPTP24",
-      "views": 2462416,
+      "views": 2463517,
       "video": true
     },
     {
@@ -223,37 +223,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/Jatwf_XOncE/hq720.jpg",
       "videoId": "Jatwf_XOncE",
-      "views": 2078054,
-      "video": true
-    },
-    {
-      "title": "Opus just lost to the last company you'd expect...",
-      "link": "https://www.youtube.com/watch?v=jP9yjEDlc4k",
-      "source": "Fireship",
-      "category": "programming",
-      "categories": [
-        "programming"
-      ],
-      "publishedAt": "2026-11-23T19:14:30.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/jP9yjEDlc4k/hq720.jpg",
-      "videoId": "jP9yjEDlc4k",
-      "views": 1711035,
-      "video": true
-    },
-    {
-      "title": "I Challenged 4 Tech YouTubers to Build the Best $1000 Gaming PC [2026]",
-      "link": "https://www.youtube.com/watch?v=ZDeaO8OvjSk",
-      "source": "Linus Tech Tips",
-      "category": "hardware",
-      "categories": [
-        "hardware"
-      ],
-      "publishedAt": "2026-11-26T17:47:41.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/ZDeaO8OvjSk/hq720.jpg",
-      "videoId": "ZDeaO8OvjSk",
-      "views": 1647981,
+      "views": 2144013,
       "video": true
     },
     {
@@ -268,7 +238,22 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/sPGzM3ktJVE/hq720.jpg",
       "videoId": "sPGzM3ktJVE",
-      "views": 1621657,
+      "views": 1742984,
+      "video": true
+    },
+    {
+      "title": "Opus just lost to the last company you'd expect...",
+      "link": "https://www.youtube.com/watch?v=jP9yjEDlc4k",
+      "source": "Fireship",
+      "category": "programming",
+      "categories": [
+        "programming"
+      ],
+      "publishedAt": "2026-11-23T19:14:30.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/jP9yjEDlc4k/hq720.jpg",
+      "videoId": "jP9yjEDlc4k",
+      "views": 1721559,
       "video": true
     },
     {
@@ -283,7 +268,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/dei21VQ_NuU/hq720.jpg",
       "videoId": "dei21VQ_NuU",
-      "views": 1370070,
+      "views": 1437265,
       "video": true
     },
     {
@@ -298,52 +283,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/rMaMe32qQkA/hq720.jpg",
       "videoId": "rMaMe32qQkA",
-      "views": 1218063,
-      "video": true
-    },
-    {
-      "title": "The only software that didn’t break this week...",
-      "link": "https://www.youtube.com/watch?v=Qxor6jpfSiU",
-      "source": "Fireship",
-      "category": "programming",
-      "categories": [
-        "programming"
-      ],
-      "publishedAt": "2026-11-19T17:40:33.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/Qxor6jpfSiU/hq720.jpg",
-      "videoId": "Qxor6jpfSiU",
-      "views": 1105294,
-      "video": true
-    },
-    {
-      "title": "Why Apple Seems Confused",
-      "link": "https://www.youtube.com/watch?v=Sb1_j9A25nQ",
-      "source": "ColdFusion",
-      "category": "tech",
-      "categories": [
-        "tech"
-      ],
-      "publishedAt": "2026-11-02T14:49:00.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/Sb1_j9A25nQ/hq720.jpg",
-      "videoId": "Sb1_j9A25nQ",
-      "views": 1076222,
-      "video": true
-    },
-    {
-      "title": "The Real Reason NVIDIA’s Board Folded",
-      "link": "https://www.youtube.com/watch?v=UWvObtGg6Rk",
-      "source": "ColdFusion",
-      "category": "tech",
-      "categories": [
-        "tech"
-      ],
-      "publishedAt": "2026-11-25T16:27:29.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/UWvObtGg6Rk/hq720.jpg",
-      "videoId": "UWvObtGg6Rk",
-      "views": 1048605,
+      "views": 1220022,
       "video": true
     },
     {
@@ -358,7 +298,52 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/vOTsLo-nT5I/hq720.jpg",
       "videoId": "vOTsLo-nT5I",
-      "views": 995971,
+      "views": 1147142,
+      "video": true
+    },
+    {
+      "title": "The only software that didn’t break this week...",
+      "link": "https://www.youtube.com/watch?v=Qxor6jpfSiU",
+      "source": "Fireship",
+      "category": "programming",
+      "categories": [
+        "programming"
+      ],
+      "publishedAt": "2026-11-19T17:40:33.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/Qxor6jpfSiU/hq720.jpg",
+      "videoId": "Qxor6jpfSiU",
+      "views": 1106859,
+      "video": true
+    },
+    {
+      "title": "Why Apple Seems Confused",
+      "link": "https://www.youtube.com/watch?v=Sb1_j9A25nQ",
+      "source": "ColdFusion",
+      "category": "tech",
+      "categories": [
+        "tech"
+      ],
+      "publishedAt": "2026-11-02T14:49:00.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/Sb1_j9A25nQ/hq720.jpg",
+      "videoId": "Sb1_j9A25nQ",
+      "views": 1077035,
+      "video": true
+    },
+    {
+      "title": "The Real Reason NVIDIA’s Board Folded",
+      "link": "https://www.youtube.com/watch?v=UWvObtGg6Rk",
+      "source": "ColdFusion",
+      "category": "tech",
+      "categories": [
+        "tech"
+      ],
+      "publishedAt": "2026-11-25T16:27:29.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/UWvObtGg6Rk/hq720.jpg",
+      "videoId": "UWvObtGg6Rk",
+      "views": 1057868,
       "video": true
     },
     {
@@ -373,7 +358,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/pjNnDQgAvOw/hq720.jpg",
       "videoId": "pjNnDQgAvOw",
-      "views": 910612,
+      "views": 911233,
       "video": true
     },
     {
@@ -388,7 +373,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/m8lhB9qFhYo/hq720.jpg",
       "videoId": "m8lhB9qFhYo",
-      "views": 909579,
+      "views": 909983,
       "video": true
     },
     {
@@ -403,7 +388,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/MhZzeAMprK8/hq720.jpg",
       "videoId": "MhZzeAMprK8",
-      "views": 865156,
+      "views": 868858,
       "video": true
     },
     {
@@ -418,7 +403,22 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/qV-JDd4V41k/hq720.jpg",
       "videoId": "qV-JDd4V41k",
-      "views": 774156,
+      "views": 863005,
+      "video": true
+    },
+    {
+      "title": "I am One Failure Away From Data Loss",
+      "link": "https://www.youtube.com/watch?v=IIDlBDBn4Bw",
+      "source": "Linus Tech Tips",
+      "category": "hardware",
+      "categories": [
+        "hardware"
+      ],
+      "publishedAt": "2026-11-29T17:00:06.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/IIDlBDBn4Bw/hq720.jpg",
+      "videoId": "IIDlBDBn4Bw",
+      "views": 589001,
       "video": true
     },
     {
@@ -433,23 +433,971 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/FsEbLPqeo7k/hq720.jpg",
       "videoId": "FsEbLPqeo7k",
-      "views": 567206,
+      "views": 568210,
       "video": true
     },
     {
-      "title": "The “Good Guys” Just Sold Out",
-      "link": "https://www.youtube.com/watch?v=lKfft75VvfQ",
+      "title": "Agh, Google Made It Worse!",
+      "link": "https://www.youtube.com/watch?v=5Ea2LyiryRY",
       "source": "TechLinked",
       "category": "tech",
       "categories": [
         "tech"
       ],
-      "publishedAt": "2026-11-21T02:07:54.000Z",
+      "publishedAt": "2026-11-28T01:57:15.000Z",
       "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/lKfft75VvfQ/hq720.jpg",
-      "videoId": "lKfft75VvfQ",
-      "views": 503881,
+      "thumbnail": "https://i.ytimg.com/vi/5Ea2LyiryRY/hq720.jpg",
+      "videoId": "5Ea2LyiryRY",
+      "views": 509778,
       "video": true
+    },
+    {
+      "id": "d7763e4cdad0",
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "link": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "description": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+      "thumbnail": "https://techcrunch.com/wp-content/uploads/2026/11/astrobase-co-founders.jpg?resize=1200,800",
+      "source": "TechCrunch",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "categories": [
+        "startups"
+      ],
+      "author": "Jagmeet Singh",
+      "contentId": "d7763e4cdad0"
+    },
+    {
+      "id": "9e84f2d7aa41",
+      "title": "Get the legendary Logitech G502 Hero this Cyber Monday at 57% off",
+      "link": "https://www.tomshardware.com/pc-components/get-the-legendary-logitech-g502-hero-this-cyber-monday-at-57-percent-off-dont-miss-out-on-this-sleeper-deal-that-cuts-usd40-off-the-msrp-and-brings-the-price-down-to-just-usd29-99",
+      "description": "This legendary gaming mouse is currently at a massive discount for a limited time.",
+      "thumbnail": "https://cdn.mos.cms.futurecdn.net/PwfFH44M54YJaoEPKwEHiD-1920-80.jpg",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-11-29T23:54:02.000Z",
+      "categories": [
+        "cybersecurity",
+        "gaming",
+        "hardware"
+      ],
+      "author": "Jowi Morales",
+      "contentId": "9e84f2d7aa41"
+    },
+    {
+      "id": "79c841dde613",
+      "title": "Canceled EA Star Wars Game Revealed in Huge New Leak",
+      "link": "https://www.polygon.com/star-wars-orca-game-canceled-leaked-footage/",
+      "description": "EA Vancouver's Star Wars game, Project Orca, leaks in new footage of the canceled project.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/10841865/han_two.jpg",
+      "source": "Polygon",
+      "publishedAt": "2026-11-29T23:53:09.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Michael McWhertor",
+      "contentId": "79c841dde613"
+    },
+    {
+      "id": "ba7e4e05a7c0",
+      "title": "Claude and I Found a Dwarf Planet Candidate",
+      "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "description": "12 points · 2 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-11-29T23:39:37.000Z",
+      "categories": [
+        "ai",
+        "programming"
+      ],
+      "author": "nhatcher",
+      "contentId": "ba7e4e05a7c0"
+    },
+    {
+      "id": "12a3e9db5bea",
+      "title": "Porting Old Llamasoft Games to iOS",
+      "link": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
+      "description": "3 points · 0 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-11-29T23:37:49.000Z",
+      "categories": [
+        "mobile",
+        "gaming",
+        "programming"
+      ],
+      "author": "ingve",
+      "contentId": "12a3e9db5bea"
+    },
+    {
+      "id": "36bb40e8c7e2",
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "link": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+      "description": "16 points · 1 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-11-29T23:36:54.000Z",
+      "categories": [
+        "science",
+        "programming"
+      ],
+      "author": "hackthemack",
+      "contentId": "36bb40e8c7e2"
+    },
+    {
+      "id": "c8667f0c5b8d",
+      "title": "Self-hosted software development factory",
+      "link": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "description": "9 points · 3 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-11-29T23:36:19.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "ingve",
+      "contentId": "c8667f0c5b8d"
+    },
+    {
+      "id": "efe9c3a0bccd",
+      "title": "Increased Capacity Amplifies Direction",
+      "link": "https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html",
+      "description": "9 points · 0 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-11-29T23:32:07.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "OakNinja",
+      "contentId": "efe9c3a0bccd"
+    },
+    {
+      "id": "595ecc5724d4",
+      "title": "Post-Quantum Encryption Adoption",
+      "link": "https://radar.cloudflare.com/post-quantum",
+      "description": "3 points · 0 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-11-29T23:31:48.000Z",
+      "categories": [
+        "cybersecurity",
+        "science",
+        "programming"
+      ],
+      "author": "mfiguiere",
+      "contentId": "595ecc5724d4"
+    },
+    {
+      "id": "3e3600831f04",
+      "title": "Best Cyber Monday Nintendo Switch 2 microSD Express card deals 2026",
+      "link": "https://www.tomshardware.com/pc-components/microsd-cards/best-nintendo-switch-2-microsd-express-card-deals-2026-2tb-1tb-512gb",
+      "description": "Grab one of these brand-new microSD Express cards for the Nintendo Switch 2 during thisCyber Monday sales event. We're constantly updating this list with the best deals across all of the big retailers.",
+      "thumbnail": "https://cdn.mos.cms.futurecdn.net/HHQkKTsDme9wisgxqMwaRK-1920-80.jpg",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-11-29T23:13:30.000Z",
+      "categories": [
+        "cybersecurity",
+        "gaming",
+        "hardware"
+      ],
+      "author": "Stewart Bendle",
+      "contentId": "3e3600831f04"
+    },
+    {
+      "id": "4b25dc08c89e",
+      "title": "Are atmospheric CO2 levels lowering our intelligence and making us anxious?",
+      "link": "https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious",
+      "description": "31 points · 8 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-11-29T23:03:10.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "simonebrunozzi",
+      "contentId": "4b25dc08c89e"
+    },
+    {
+      "id": "1a22482e9138",
+      "title": "Banned from Google?",
+      "link": "https://bannedfromgoogle.com/",
+      "description": "97 points · 45 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-11-29T23:02:27.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "ondas",
+      "contentId": "1a22482e9138"
+    },
+    {
+      "id": "b8c3e58d34a4",
+      "title": "Chris Pratt and Anya Taylor-Joy's $1B Animated Hit Officially Lands New Streaming Home",
+      "link": "https://www.polygon.com/super-mario-galaxy-movie-streaming-netflix-release-date/",
+      "description": "Nintendo and Illumination's The Super Mario Galaxy Movie officially sets its new streaming home, leaving Peacock for Netflix through 2027.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/the-super-mario-galaxy-movie-wart.jpg",
+      "source": "Polygon",
+      "publishedAt": "2026-11-29T22:58:53.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Polygon Staff",
+      "contentId": "b8c3e58d34a4"
+    },
+    {
+      "id": "2d46db082568",
+      "title": "Best Cyber Monday gaming GPU deals 2026",
+      "link": "https://www.tomshardware.com/pc-components/gpus/best-gaming-graphics-card-gpu-deals-nvidia-rtx-amd-intel",
+      "description": "Save money on GeForce, Radeon, and Arc graphics cards. We're constantly updating this list with the best Cyber Monday GPU deals across all sales at all retailers.",
+      "thumbnail": "https://cdn.mos.cms.futurecdn.net/SY8t4tPMq7HcAt5A2MagzV-1920-80.jpg",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-11-29T22:51:12.000Z",
+      "categories": [
+        "hardware",
+        "cybersecurity",
+        "gaming"
+      ],
+      "author": "Stewart Bendle",
+      "contentId": "2d46db082568"
+    },
+    {
+      "id": "882c15eb7d2b",
+      "title": "Best Cyber Monday gaming chair deals 2026",
+      "link": "https://www.tomshardware.com/peripherals/gaming-chairs/best-gaming-chair-deals-2026-discounts",
+      "description": "The best Cyber Monday deals on gaming chairs for every budget, style, and comfort level. Upgrade your gaming chair with something high-quality.",
+      "thumbnail": "https://cdn.mos.cms.futurecdn.net/gvPS6gkdi8m8A585XWxC8m-1920-80.jpg",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-11-29T22:28:05.000Z",
+      "categories": [
+        "cybersecurity",
+        "gaming",
+        "hardware"
+      ],
+      "author": "Sarah Jacobsson Purewal",
+      "contentId": "882c15eb7d2b"
+    },
+    {
+      "id": "75abd9e9ab51",
+      "title": "The best Cyber Monday deals you can already shop",
+      "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+      "description": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SUNDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge",
+      "publishedAt": "2026-11-29T22:21:43.000Z",
+      "categories": [
+        "cybersecurity",
+        "tech"
+      ],
+      "author": "Cameron Faulkner",
+      "contentId": "75abd9e9ab51"
+    },
+    {
+      "id": "f8f2f7005705",
+      "title": "Wireless gaming fans can grab the HyperX - Cloud III at its lowest Best Buy price ever — $85 off for Black Friday",
+      "link": "https://www.ign.com/articles/hyperx-cloud-iii-wireless-gaming-headset-black-friday-deal",
+      "description": "Save $85 on the HyperX Cloud III S Wireless Gaming Headset at Best Buy this Cyber Monday, with up to 200 hours of battery life and a record-low price after Black Friday.",
+      "thumbnail": "https://assets-prd.ignimgs.com/2026/11/29/hyperx-cloud-iii-wireless-gaming-headset-black-friday-deal-cover-1795988534542.jpg",
+      "source": "IGN",
+      "publishedAt": "2026-11-29T22:20:00.000Z",
+      "categories": [
+        "cybersecurity",
+        "cloud",
+        "gaming"
+      ],
+      "author": "Ben Williams",
+      "contentId": "f8f2f7005705"
+    },
+    {
+      "id": "8f5bc50ea270",
+      "title": "ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants",
+      "link": "https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops",
+      "description": "105 points · 59 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-11-29T22:06:00.000Z",
+      "categories": [
+        "privacy",
+        "programming"
+      ],
+      "author": "pseudolus",
+      "contentId": "8f5bc50ea270"
+    },
+    {
+      "id": "57b8165767f9",
+      "title": "The Sony PlayStation DualSense Edge Controller Drops to $152 Exclusively at Lenovo for Black Friday",
+      "link": "https://www.ign.com/articles/sony-playstation-dualsense-edge-controller-deal-black-friday-sale-2026",
+      "description": "Worth it for Grand Theft Auto 6.",
+      "thumbnail": "https://assets-prd.ignimgs.com/2026/11/27/ps5dualsenseedgegta-1795807155102.jpg",
+      "source": "IGN",
+      "publishedAt": "2026-11-29T22:05:00.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Eric Song",
+      "contentId": "57b8165767f9"
+    },
+    {
+      "id": "adc048623544",
+      "title": "This Nintendo Switch 2 Gaming Pillow Is Designed to Help With \"Arm Tingles\" From Prolonged Handheld Gaming",
+      "link": "https://www.ign.com/articles/nintendo-switch-2-gaming-pillow-deal-cyber-monday-2026",
+      "description": "Give your arms a rest.",
+      "thumbnail": "https://assets-prd.ignimgs.com/2026/11/29/arm-tingles-1795989662620.jpg",
+      "source": "IGN",
+      "publishedAt": "2026-11-29T22:02:51.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Jacob Kienlen",
+      "contentId": "adc048623544"
+    },
+    {
+      "id": "e649e965c2d3",
+      "title": "7 Must-Play BioWare Games for People With Real-Life Schedules",
+      "link": "https://www.polygon.com/bioware-games-real-life-schedules/",
+      "description": "From a robot-dog platformer to Baldur’s Gate, these seven BioWare games fit a long weekend, with game plans for the longer ones.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/dragon_age_2_hawke.jpg",
+      "source": "Polygon",
+      "publishedAt": "2026-11-29T22:00:18.000Z",
+      "categories": [
+        "hardware",
+        "gaming"
+      ],
+      "author": "Rebecca Corgan",
+      "contentId": "e649e965c2d3"
+    },
+    {
+      "id": "1126a9df5772",
+      "title": "How to cut the cost of running AI agents by reserving frontier models for tasks that require judgment",
+      "link": "https://venturebeat.com/orchestration/how-to-cut-the-cost-of-running-ai-agents-by-reserving-frontier-models-for-tasks-that-require-judgment",
+      "description": "Most of what a production agent pays for is reading. Each step of an agent loop re-sends the system prompt, the tool definitions, the conversation so far, and whatever the last tool returned. The decision that step exists to make is a small part of that bill. Read more",
+      "thumbnail": "https://images.ctfassets.net/jdtwqhzvc2n1/4ARHyP57uUFIFwxvoDPhHj/f564b1880f6785c4c5c2c945f7f6a8e5/u7277289442_AI_agents_sit_in_different_offices_in_a_large_off_5dfba9eb-b350-473c-9471-4f4522accbf1_2.png?w=1200&q=80",
+      "source": "VentureBeat",
+      "publishedAt": "2026-11-29T22:00:00.000Z",
+      "categories": [
+        "ai"
+      ],
+      "author": null,
+      "contentId": "1126a9df5772"
+    },
+    {
+      "id": "215e5c8883b4",
+      "title": "The Best Cyber Monday TV Deals Include Several That We Never Saw During Black Friday",
+      "link": "https://www.ign.com/articles/best-cyber-monday-tv-deals-2026",
+      "description": "Best prices of the year on LG and Samsung OLED TVs",
+      "thumbnail": "https://assets-prd.ignimgs.com/2026/11/29/hisenseur82-1795988874657.jpg",
+      "source": "IGN",
+      "publishedAt": "2026-11-29T22:00:00.000Z",
+      "categories": [
+        "cybersecurity",
+        "gaming"
+      ],
+      "author": "Eric Song",
+      "contentId": "215e5c8883b4"
+    },
+    {
+      "id": "e94ab5551a8d",
+      "title": "The Massive Sonos Black Friday Sale Takes Up to 34% Off Soundbars, Speakers, Subs, and Headphones",
+      "link": "https://www.ign.com/articles/sonos-black-friday-sale-2026",
+      "description": "Lowest prices ever on the Arc Ultra soundbar and Sonos Ace headphones.",
+      "thumbnail": "https://assets-prd.ignimgs.com/2026/11/26/sonos2-1795697571866.jpg",
+      "source": "IGN",
+      "publishedAt": "2026-11-29T21:55:00.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Eric Song",
+      "contentId": "e94ab5551a8d"
+    },
+    {
+      "id": "cc89761acfdc",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "description": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "thumbnail": "https://techcrunch.com/wp-content/uploads/2026/11/2.-Dubai-future-week-2026-.jpg?resize=1200,675",
+      "source": "TechCrunch",
+      "publishedAt": "2026-11-29T21:54:57.000Z",
+      "categories": [
+        "hardware",
+        "startups",
+        "mobile"
+      ],
+      "author": "Kate Park",
+      "contentId": "cc89761acfdc"
+    },
+    {
+      "id": "d8879da5f1d3",
+      "title": "The End of Robot Learning and the Last Research Agenda",
+      "link": "https://vedder.io/misc/end_of_robot_learning.html",
+      "description": "28 points · 11 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-11-29T21:48:10.000Z",
+      "categories": [
+        "hardware",
+        "science",
+        "programming"
+      ],
+      "author": "gmays",
+      "contentId": "d8879da5f1d3"
+    },
+    {
+      "id": "1af241637b31",
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "link": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "description": "240 points · 136 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-11-29T21:46:02.000Z",
+      "categories": [
+        "ai",
+        "programming"
+      ],
+      "author": "nettlin",
+      "contentId": "1af241637b31"
+    },
+    {
+      "id": "fcf0634a7437",
+      "title": "Last Call for Black Friday iPad Deals (2026): Save Up to $100",
+      "link": "https://www.wired.com/story/best-black-friday-ipad-deals-11-29-2026/",
+      "description": "Many of Apple's best iPads are discounted for Black Friday, including $100 off on the latest iPad Mini.",
+      "thumbnail": "https://media.wired.com/photos/6b013bd535cb0e2956884b15/master/pass/The-Best-Early-Black-Friday-iPad-Deals.jpg",
+      "source": "Wired",
+      "publishedAt": "2026-11-29T21:44:34.000Z",
+      "categories": [
+        "hardware",
+        "mobile",
+        "tech"
+      ],
+      "author": "Luke Larsen",
+      "contentId": "fcf0634a7437"
+    },
+    {
+      "id": "97098f8ab14e",
+      "title": "Best Cyber Monday 2026 tech and PC hardware deals live",
+      "link": "https://www.tomshardware.com/live/news/cyber-monday-tech-deals-2026",
+      "description": "The best Cyber Monday deals available on tech and PC gaming hardware.",
+      "thumbnail": "https://cdn.mos.cms.futurecdn.net/2sMswZ2Rj3fQikz3FdqbPj-1920-80.png",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-11-29T21:44:10.000Z",
+      "categories": [
+        "hardware",
+        "cybersecurity",
+        "gaming"
+      ],
+      "author": "The Editors of Tom's Hardware",
+      "contentId": "97098f8ab14e"
+    },
+    {
+      "id": "5e8e56494bfe",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "description": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, inclu",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge",
+      "publishedAt": "2026-11-29T21:43:48.000Z",
+      "categories": [
+        "hardware",
+        "business",
+        "tech"
+      ],
+      "author": "Terrence O’Brien",
+      "contentId": "5e8e56494bfe"
+    },
+    {
+      "id": "e87490c97c7a",
+      "title": "Disney's Hexed Bombs in Theaters With $57 Million Box Office Debut",
+      "link": "https://www.ign.com/articles/disneys-hexed-bombs-in-theaters-with-57-million-box-office-debut",
+      "description": "Disney's Hexed failed to cast a spell on moviegoers after its Thanksgiving debut saw it bring in just $57 million in its first five days in theaters.",
+      "thumbnail": "https://assets-prd.ignimgs.com/2026/10/12/hexedthumb-1791816559637.png",
+      "source": "IGN",
+      "publishedAt": "2026-11-29T21:43:41.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Michael Cripe",
+      "contentId": "e87490c97c7a"
+    },
+    {
+      "id": "79a55ed990be",
+      "title": "The 10-inch Tall LEGO Pokémon Red Minifigure Is on Sale for Cyber Monday",
+      "link": "https://www.ign.com/articles/lego-pokemon-up-scaled-red-minifigure-black-friday-deal-2026",
+      "description": "Save $16 on the LEGO Pokémon Up-Scaled Red Minifigure this Black Friday and get up to two free LEGO sets when you spend enough at the LEGO Store.",
+      "thumbnail": "https://assets-prd.ignimgs.com/2026/11/29/lego-pokemon-up-scaled-red-minifigure-black-friday-deal-1795983750963.jpg",
+      "source": "IGN",
+      "publishedAt": "2026-11-29T21:32:51.000Z",
+      "categories": [
+        "cybersecurity",
+        "gaming"
+      ],
+      "author": "Ben Williams",
+      "contentId": "79a55ed990be"
+    },
+    {
+      "id": "9cdc835261c2",
+      "title": "Fanatical's Black Friday Sale Has Thousands of PC Game Deals",
+      "link": "https://www.ign.com/articles/fanatical-black-friday-sale-pc-game-deals-2026",
+      "description": "",
+      "thumbnail": "https://assets-prd.ignimgs.com/2026/11/29/fanatical-logo-1795981947834.png",
+      "source": "IGN",
+      "publishedAt": "2026-11-29T21:32:00.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Noah Hunter",
+      "contentId": "9cdc835261c2"
+    },
+    {
+      "id": "bffeba8e8f5b",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "description": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "thumbnail": "https://techcrunch.com/wp-content/uploads/2024/02/variston-spyware-barcelona.jpg?resize=1200,675",
+      "source": "TechCrunch",
+      "publishedAt": "2026-11-29T21:29:31.000Z",
+      "categories": [
+        "ai",
+        "startups"
+      ],
+      "author": "Anthony Ha",
+      "contentId": "bffeba8e8f5b"
+    },
+    {
+      "id": "43aeb615ec3d",
+      "title": "Top-spec Corsair RTX 5090 gaming desktop drops by $2,400 and includes free MSI monitor",
+      "link": "https://www.tomshardware.com/desktops/gaming-pcs/top-spec-corsair-rtx-5090-gaming-desktop-drops-by-usd2-400-and-includes-free-msi-monitor-get-the-ultimate-gaming-pc-with-ryzen-9-9950x3d-64gb-ddr5-and-4tb-of-storage-for-less",
+      "description": "Corsair is sweetening the pot on its Millennium RTX 5090 desktop with $2,400 off and a free MSI monitor. The machine also includes a Ryzen 9 9950X3D, 4TB of storage, and 64GB of DDR5.",
+      "thumbnail": "https://cdn.mos.cms.futurecdn.net/ayz5Ewe8PraCzzi2ui5W9M-1920-80.jpg",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-11-29T21:25:02.000Z",
+      "categories": [
+        "gaming",
+        "hardware"
+      ],
+      "author": "Jake Roach",
+      "contentId": "43aeb615ec3d"
+    },
+    {
+      "id": "71f888891a2f",
+      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+      "link": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
+      "description": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, Hex Dealer, is a chaotic mashup of dance music, hardcore noise […]",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/a0908375874_10.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge",
+      "publishedAt": "2026-11-29T21:01:01.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "Terrence O’Brien",
+      "contentId": "71f888891a2f"
+    },
+    {
+      "id": "ceaf5c5ea25d",
+      "title": "One of the Greatest Historical Epics Ever Made Is Leaving Netflix",
+      "link": "https://www.polygon.com/gladiator-ridley-scott-leaving-netflix/",
+      "description": "Ridley Scott's 2000 epic Gladiator, atrring Russell Crowe, is leaving Netflix on Dec. 21",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/mcdglad_ec008.jpg",
+      "source": "Polygon",
+      "publishedAt": "2026-11-29T21:00:17.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Brian VanHooker",
+      "contentId": "ceaf5c5ea25d"
+    },
+    {
+      "id": "197f24df4a46",
+      "title": "The Backbone Pro Mobile Controller Is $50 Off for Cyber Monday",
+      "link": "https://www.ign.com/articles/backbone-pro-mobile-controller-deal-cyber-monday-2026",
+      "description": "",
+      "thumbnail": "https://assets-prd.ignimgs.com/2026/11/29/backbonepro-1795984136249.jpeg",
+      "source": "IGN",
+      "publishedAt": "2026-11-29T20:46:00.000Z",
+      "categories": [
+        "cybersecurity",
+        "mobile",
+        "gaming"
+      ],
+      "author": "Myles Obenza",
+      "contentId": "197f24df4a46"
+    },
+    {
+      "id": "4e8b26dd9d77",
+      "title": "197 Best Black Friday Deals (2026): Discounts on Our Editors’ Favs",
+      "link": "https://www.wired.com/story/best-black-friday-deals-11-29-2026/",
+      "description": "Here are the best Black Friday deals for 2026 on WIRED-tested favorites—vetted for price hikes and fake deals.",
+      "thumbnail": "https://media.wired.com/photos/6b089bf933af9bd86d9db0c5/master/pass/Black-Friday-Deals.jpg",
+      "source": "Wired",
+      "publishedAt": "2026-11-29T20:35:24.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "Simon Hill",
+      "contentId": "4e8b26dd9d77"
+    },
+    {
+      "id": "ca1651dd82c9",
+      "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
+      "link": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
+      "description": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend. Only the TV wouldn’t turn on. This isn’t",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B7018.jpeg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge",
+      "publishedAt": "2026-11-29T20:30:00.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "Jennifer Pattison Tuohy",
+      "contentId": "ca1651dd82c9"
+    },
+    {
+      "id": "76a2b0abbab3",
+      "title": "The 2026 65\" LG Evo C6 4K OLED TV Drops to Its Lowest Price Ever for Cyber Monday",
+      "link": "https://www.ign.com/articles/lg-evo-c6-4k-oled-tv-deal-cyber-monday-sale-2026",
+      "description": "The 2025 65\" LG Evo C5 is also on sale.",
+      "thumbnail": "https://assets-prd.ignimgs.com/2026/11/27/lgc6-1795755190277.jpg",
+      "source": "IGN",
+      "publishedAt": "2026-11-29T20:30:00.000Z",
+      "categories": [
+        "cybersecurity",
+        "gaming"
+      ],
+      "author": "Eric Song",
+      "contentId": "76a2b0abbab3"
+    },
+    {
+      "id": "609d3a62e00b",
+      "title": "Is the newsletter business slowing down?",
+      "link": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+      "description": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+      "thumbnail": "https://techcrunch.com/wp-content/uploads/2025/03/mailbox-letters-Getty.jpg?resize=1200,800",
+      "source": "TechCrunch",
+      "publishedAt": "2026-11-29T20:20:12.000Z",
+      "categories": [
+        "business",
+        "startups"
+      ],
+      "author": "Anthony Ha",
+      "contentId": "609d3a62e00b"
+    },
+    {
+      "id": "42d7d1f9da4b",
+      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+      "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+      "description": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carry",
+      "thumbnail": "https://www.nasa.gov/wp-content/uploads/2026/11/blog-cygnusxl-ng25-112926.jpg?w=1618",
+      "source": "NASA Breaking News",
+      "publishedAt": "2026-11-29T20:17:39.000Z",
+      "categories": [
+        "science"
+      ],
+      "author": "Gerelle Q. Dodson",
+      "contentId": "42d7d1f9da4b"
+    },
+    {
+      "id": "ef897a69d7b1",
+      "title": "This Pocket Battery Recharges Your Phone 4 Times, and It’s Only $38 for Cyber Monday",
+      "link": "https://www.cnet.com/tech/mobile/anker-pocket-sized-power-bank-cyber-monday-deal/",
+      "description": "Anker’s 20,000-mAh battery is a perfect rugged on-the-go power that bank fits in your (large) pocket.",
+      "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/Anker-pocket-charger-cyber-monday-feautured-image.jpg",
+      "source": "CNET",
+      "publishedAt": "2026-11-29T20:16:54.000Z",
+      "categories": [
+        "cybersecurity",
+        "tech"
+      ],
+      "author": "David Lumb",
+      "contentId": "ef897a69d7b1"
+    },
+    {
+      "id": "63a65ff1f015",
+      "title": "Amazon Has an Asus ROG Flow Z13 Ultra-Portable Gaming Laptop for (Way) Below $2,000 for Black Friday",
+      "link": "https://www.ign.com/articles/asus-rog-flow-z13-ultra-portable-gaming-laptop-deal-black-friday-sale-2026",
+      "description": "2.56 pound convertible with impressive gaming chops.",
+      "thumbnail": "https://assets-prd.ignimgs.com/2026/11/26/asusz13flow2-1795713151611.jpg",
+      "source": "IGN",
+      "publishedAt": "2026-11-29T20:15:00.000Z",
+      "categories": [
+        "hardware",
+        "gaming"
+      ],
+      "author": "Eric Song",
+      "contentId": "63a65ff1f015"
+    },
+    {
+      "id": "9f1a35e6147b",
+      "title": "Animal Crossing LEGO Sets Are Up to 40% Off — But the Deals End Soon",
+      "link": "https://www.ign.com/articles/animal-crossing-lego-set-amazon-deals-cyber-monday-2026",
+      "description": "Amazon has discounted four Animal Crossing sets by up to 40%, including Nook's Cranny & Rosie's House and the Blathers's Museum Collection.",
+      "thumbnail": "https://assets-prd.ignimgs.com/2026/11/29/legoanimalcrossing-1795981615304.jpg",
+      "source": "IGN",
+      "publishedAt": "2026-11-29T20:13:00.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Myles Obenza",
+      "contentId": "9f1a35e6147b"
+    },
+    {
+      "id": "8aaac58bd98b",
+      "title": "Deep sale on Dell’s XPS 13 drops the price even lower to just $499.99",
+      "link": "https://www.tomshardware.com/laptops/deep-sale-on-dells-xps-13-drops-the-price-even-lower-to-just-usd499-99-save-usd50-and-get-twice-as-much-storage-at-best-buy",
+      "description": "The Dell XPS 13 has dropped even lower to just $499.99, and it now comes with twice the storage space at 512GB.",
+      "thumbnail": "https://cdn.mos.cms.futurecdn.net/iPNxkSVGDcay89s4EHnfJ9-1920-80.jpg",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-11-29T20:03:40.000Z",
+      "categories": [
+        "science",
+        "hardware"
+      ],
+      "author": "Jake Roach",
+      "contentId": "8aaac58bd98b"
+    },
+    {
+      "id": "a77f363508fa",
+      "title": "RuneScape breached, dev says change your password ASAP",
+      "link": "https://www.theverge.com/tech/1045947/runescape-breach",
+      "description": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Jagex",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lgrheader.png?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge",
+      "publishedAt": "2026-11-29T20:02:26.000Z",
+      "categories": [
+        "programming",
+        "cybersecurity",
+        "tech"
+      ],
+      "author": "Terrence O’Brien",
+      "contentId": "a77f363508fa"
+    },
+    {
+      "id": "f2b641fe5b36",
+      "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
+      "link": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
+      "description": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads. As always, you can also try out the streaming service free for 30 days. So what is Qobuz, […]",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/qobuz-player-redesign.png?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge",
+      "publishedAt": "2026-11-29T20:00:00.000Z",
+      "categories": [
+        "cybersecurity",
+        "tech"
+      ],
+      "author": "John Higgins",
+      "contentId": "f2b641fe5b36"
+    },
+    {
+      "id": "c99112f35143",
+      "title": "The 8 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off",
+      "link": "https://www.wired.com/story/black-friday-laptop-deals-11-29-2026/",
+      "description": "These deals on WIRED’s recommended laptops of the year have dropped to new low prices for Black Friday.",
+      "thumbnail": "https://media.wired.com/photos/6b065642a6ec39c92ba96e69/master/pass/The-Best-Black-Friday-Laptop-Deals.jpg",
+      "source": "Wired",
+      "publishedAt": "2026-11-29T19:58:15.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "Luke Larsen",
+      "contentId": "c99112f35143"
+    },
+    {
+      "id": "6b0ef3f83195",
+      "title": "These are some of our favorite Cyber Monday deals under $100",
+      "link": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
+      "description": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Cyber Monday deals we’ve seen. Below, we’ve rounded up a range of gre",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268654_Nothing_Ear_3A_JHiggins_0010.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge",
+      "publishedAt": "2026-11-29T19:48:46.000Z",
+      "categories": [
+        "cybersecurity",
+        "tech"
+      ],
+      "author": "Sheena Vasani",
+      "contentId": "6b0ef3f83195"
+    },
+    {
+      "id": "e3e992f8d686",
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "link": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "description": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "thumbnail": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217852528.jpg?resize=1200,800",
+      "source": "TechCrunch",
+      "publishedAt": "2026-11-29T19:46:59.000Z",
+      "categories": [
+        "business",
+        "startups"
+      ],
+      "author": "Anthony Ha",
+      "contentId": "e3e992f8d686"
+    },
+    {
+      "id": "78bac0fd7af5",
+      "title": "Everything Coming to Paramount+ in December",
+      "link": "https://www.ign.com/articles/whats-new-on-paramount-plus-december-2026",
+      "description": "",
+      "thumbnail": "https://assets-prd.ignimgs.com/2026/11/28/paramountplusdec-1795899708852.png",
+      "source": "IGN",
+      "publishedAt": "2026-11-29T19:41:46.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Blythe Dujardin",
+      "contentId": "78bac0fd7af5"
+    },
+    {
+      "id": "05c166aef39a",
+      "title": "Red Dead Redemption 2 Reaches New Steam Player Peak as Rockstar Fans Await GTA 6 PC Port",
+      "link": "https://www.ign.com/articles/red-dead-redemption-2-reaches-new-steam-player-peak-as-rockstar-fans-await-gta-6-pc-port",
+      "description": "Red Dead Redemption 2 has reached a new player peak on Steam as fans await the announcement of a GTA 6 PC port from Rockstar Games.",
+      "thumbnail": "https://assets-prd.ignimgs.com/2021/07/05/rdr21280-1540446855527-1625498596567.jpg",
+      "source": "IGN",
+      "publishedAt": "2026-11-29T19:39:23.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Michael Cripe",
+      "contentId": "05c166aef39a"
+    },
+    {
+      "id": "17d4caff94d4",
+      "title": "Get 9 Destiny 2 Expansions and DLC Packs for Just $17 in Humble’s Latest Black Friday Bundle",
+      "link": "https://www.ign.com/articles/destiny-2-humble-bundle-black-friday-deal",
+      "description": "Get nine Destiny 2 expansions and DLC packs, including Renegades and The Final Shape, for just $17 in Humble’s Black Friday and Cyber Monday sale.",
+      "thumbnail": "https://assets-prd.ignimgs.com/2026/11/29/destiny-2-black-friday-holiday-encore-bundle-1795977060829.jpeg",
+      "source": "IGN",
+      "publishedAt": "2026-11-29T19:39:00.000Z",
+      "categories": [
+        "cybersecurity",
+        "gaming"
+      ],
+      "author": "Ben Williams",
+      "contentId": "17d4caff94d4"
+    },
+    {
+      "id": "670e8401fd3d",
+      "title": "HP Omen 35L gaming desktop with RTX 5080 and 64GB of RAM is $3,000 off",
+      "link": "https://www.tomshardware.com/desktops/gaming-pcs/hp-omen-35l-gaming-desktop-with-rtx-5080-and-64gb-of-ram-is-usd3-000-off-deep-46-percent-discount-makes-this-285k-based-system-one-of-the-best-5080-prebuilt-deals-at-usd3-499-99",
+      "description": "Snag HP's Omen 35L Gaming Desktop for $3,000 on Black Friday/Cyber Monday, now just $3,499. You get a Core Ultra i9-285K, 64GB DDR5, an RTX 5080 16GB, and 2TB storage. It's an awesome price for a potent gaming system.",
+      "thumbnail": "https://cdn.mos.cms.futurecdn.net/QsaonHrwszdxnP8VScLsLM-1920-80.png",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-11-29T19:17:58.000Z",
+      "categories": [
+        "cybersecurity",
+        "gaming",
+        "hardware"
+      ],
+      "author": "Joe Shields",
+      "contentId": "670e8401fd3d"
+    },
+    {
+      "id": "05a88db99c63",
+      "title": "Immortal Universe Is Made for Vampire: The Masquerade Players who Live for Drama",
+      "link": "https://www.polygon.com/interview-with-the-vampire-ttrpg-interview/",
+      "description": "“You are the protagonists in this Anne Rice story.”",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23970752/interview.png",
+      "source": "Polygon",
+      "publishedAt": "2026-11-29T19:00:18.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Sam Nelson",
+      "contentId": "05a88db99c63"
+    },
+    {
+      "id": "37d2cb8c5f40",
+      "title": "Intel's flagship Core i9-14900K drops to all-time low price of $359.99",
+      "link": "https://www.tomshardware.com/pc-components/cpus/intels-flagship-core-i9-14900k-drops-to-all-time-low-price-of-usd359-99-deal-on-raptor-lake-refresh-cpu-beats-previous-best-by-usd40",
+      "description": "The Intel Core i9-14900K is down to its lowest price ever for Cyber Monday at $359.99, beating its previous all-time low by around $40.",
+      "thumbnail": "https://cdn.mos.cms.futurecdn.net/zLK9YZoRuPgnbfYdGVpQhA-1920-80.jpg",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-11-29T19:00:00.000Z",
+      "categories": [
+        "hardware",
+        "cybersecurity"
+      ],
+      "author": "Jake Roach",
+      "contentId": "37d2cb8c5f40"
+    },
+    {
+      "id": "101b9056677a",
+      "title": "I Found the 55 Best Black Friday Tech Deals, Up to 50% Off (2026)",
+      "link": "https://www.wired.com/story/best-black-friday-tech-deals-11-29-26/",
+      "description": "The best Black Friday tech deals offer deep discounts on all the gear we love, but they won't be here forever.",
+      "thumbnail": "https://media.wired.com/photos/6b0784832e9a38bd4c1cef5d/master/pass/The-Best-Black-Friday-Tech-Deals.jpg",
+      "source": "Wired",
+      "publishedAt": "2026-11-29T18:40:00.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "Simon Hill",
+      "contentId": "101b9056677a"
+    },
+    {
+      "id": "b29ffdc1fb0b",
+      "title": "Trump-backed crypto token takes another dive",
+      "link": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+      "description": "The WLFI token has fallen more than 90% from its all-time high.",
+      "thumbnail": "https://techcrunch.com/wp-content/uploads/2026/06/trump-2267050833.jpg?resize=1200,800",
+      "source": "TechCrunch",
+      "publishedAt": "2026-11-29T18:38:49.000Z",
+      "categories": [
+        "startups"
+      ],
+      "author": "Anthony Ha",
+      "contentId": "b29ffdc1fb0b"
+    },
+    {
+      "id": "b4134d649037",
+      "title": "Why I can't sell you a €1 email inbox",
+      "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "description": "612 points · 296 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-11-29T18:35:02.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "amaccuish",
+      "contentId": "b4134d649037"
+    },
+    {
+      "id": "00d9fb80f81b",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "description": "190 points · 83 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-11-29T18:28:11.000Z",
+      "categories": [
+        "hardware",
+        "programming"
+      ],
+      "author": "ryanedennis",
+      "contentId": "00d9fb80f81b"
+    },
+    {
+      "id": "6d0539560e02",
+      "title": "Underrated reasons to be thankful VI",
+      "link": "https://dynomight.net/thanks-6/",
+      "description": "114 points · 37 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-11-29T18:03:47.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "Curiositry",
+      "contentId": "6d0539560e02"
+    },
+    {
+      "id": "47913146fa67",
+      "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+      "link": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
+      "description": "At over $300, the QuietOn are a pricey purchase.",
+      "thumbnail": "https://techcrunch.com/wp-content/uploads/2026/11/QuietOn-4-case-and-earbuds.jpg?resize=1200,800",
+      "source": "TechCrunch",
+      "publishedAt": "2026-11-29T18:00:00.000Z",
+      "categories": [
+        "startups",
+        "hardware"
+      ],
+      "author": "Ivan Mehta",
+      "contentId": "47913146fa67"
     },
     {
       "id": "61bc2845fc1a",
@@ -466,6 +1414,20 @@
       ],
       "author": "Antonio G. Di Benedetto",
       "contentId": "61bc2845fc1a"
+    },
+    {
+      "id": "e475c4a6d6e4",
+      "title": "Microplastics in household dust",
+      "link": "https://idw-online.de/en/news881452",
+      "description": "124 points · 138 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-11-29T17:48:42.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "randycupertino",
+      "contentId": "e475c4a6d6e4"
     },
     {
       "id": "3e59ac106319",
@@ -554,36 +1516,6 @@
       "contentId": "84ce091ef6c5"
     },
     {
-      "id": "9ae3fa8ff2a7",
-      "title": "Apple’s AirPods Pro 3 are a whopping $100 off ahead of Cyber Monday",
-      "link": "https://www.theverge.com/gadgets/1039978/airpods-pro-3-apple-earbuds-black-friday-2026-deal-sale",
-      "description": "The AirPods Pro 3 are cheaper than ever. Despite receiving an early discount last week, Apple’s latest flagship wireless earbuds are still on sale for just $149 at Amazon. They originally sold for $249, but are commonly available for $199 outside major deal events. The best price we’ve seen previous",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/257943_Airpods_Pro3_AKrales_0108.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge",
-      "publishedAt": "2026-11-29T17:24:42.000Z",
-      "categories": [
-        "hardware",
-        "cybersecurity",
-        "tech"
-      ],
-      "author": "Cameron Faulkner",
-      "contentId": "9ae3fa8ff2a7"
-    },
-    {
-      "id": "88c40af10549",
-      "title": "GTA 6: The Album Is on Sale for as Low as $4.99 for Black Friday",
-      "link": "https://www.ign.com/articles/gta-6-the-album-on-sale-black-friday-2026",
-      "description": "If you like the music in the game, check out these deals on the official GTA 6: The Album.",
-      "thumbnail": "https://assets-prd.ignimgs.com/2026/11/29/gta-6-album-blogroll-1789651776943-1795972768549.png",
-      "source": "IGN",
-      "publishedAt": "2026-11-29T17:23:48.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Chris Reed",
-      "contentId": "88c40af10549"
-    },
-    {
       "id": "bc694ca4a4c0",
       "title": "Disney's Hexed Couldn't Eliminate Hunger Games At The Thanksgiving Box Office",
       "link": "https://www.polygon.com/hexed-opening-weekend-box-office/",
@@ -596,6 +1528,22 @@
       ],
       "author": "Tomas Franzese",
       "contentId": "bc694ca4a4c0"
+    },
+    {
+      "id": "0fc6e1b13a12",
+      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "link": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "description": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand Theft Auto VI. There",
+      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268675_HP_HyperX_Omen_15_gaming_laptop_ADiBenedetto_0011.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge",
+      "publishedAt": "2026-11-29T17:17:00.000Z",
+      "categories": [
+        "hardware",
+        "cybersecurity",
+        "gaming"
+      ],
+      "author": "Antonio G. Di Benedetto",
+      "contentId": "0fc6e1b13a12"
     },
     {
       "id": "1e70cf552ee1",
@@ -627,50 +1575,6 @@
       "contentId": "75a907e3859d"
     },
     {
-      "id": "ca920e826f92",
-      "title": "How GoPro built a better action camera at the exact right time",
-      "link": "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history",
-      "description": "The early days of GoPro are a prototypical Silicon Valley tale. One guy - Nick Woodman - gets obsessed with a new technology, and with a combination of smart ideas and sheer force of will builds a generational company. GoPro came along right as the internet became a mainstream phenomenon, and as soc",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/VRG_VRH_GoPro_Site.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge",
-      "publishedAt": "2026-11-29T17:14:57.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "David Pierce",
-      "contentId": "ca920e826f92"
-    },
-    {
-      "id": "8400b48488a4",
-      "title": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday",
-      "link": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026",
-      "description": "Black Friday and Cyber Monday aren’t just a good time to save on a big-screen 4K TV; they’re a chance to spend less on what you watch on it. The four-day shopping holiday often brings steep streaming discounts, and this year is no exception, with some streamers offering more than 50 percent off. HBO",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25490123/matt_smith.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge",
-      "publishedAt": "2026-11-29T17:12:12.000Z",
-      "categories": [
-        "cybersecurity",
-        "tech"
-      ],
-      "author": "Sheena Vasani",
-      "contentId": "8400b48488a4"
-    },
-    {
-      "id": "abb9f28457f6",
-      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "link": "https://arxiv.org/abs/2611.27425",
-      "description": "63 points · 9 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-11-29T17:12:02.000Z",
-      "categories": [
-        "programming",
-        "science"
-      ],
-      "author": "hvp1621",
-      "contentId": "abb9f28457f6"
-    },
-    {
       "id": "0a8decb3dba7",
       "title": "Save $300 when you get the MSI Claw A8 for Cyber Monday",
       "link": "https://www.tomshardware.com/pc-components/save-usd300-when-you-get-the-msi-claw-a8-for-cyber-monday-this-8-inch-ryzen-z2-handheld-is-currently-23-percent-off-putting-its-price-down-to-usd999",
@@ -699,20 +1603,6 @@
       ],
       "author": "Kirsten Korosec",
       "contentId": "64b5e3ded559"
-    },
-    {
-      "id": "e8e5191387a2",
-      "title": "If you want failover to work well, use it often",
-      "link": "https://bencane.com/posts/2026-11-25-failover-often/",
-      "description": "24 points · 3 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-11-29T17:02:54.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "madflojo",
-      "contentId": "e8e5191387a2"
     },
     {
       "id": "c5c5568b5427",
@@ -760,21 +1650,6 @@
       "contentId": "161620636469"
     },
     {
-      "id": "b30c16a1ea6c",
-      "title": "The PlayStation 5 Pro Console Is Going In and Out of Stock at Amazon",
-      "link": "https://www.ign.com/articles/the-playstation-5-pro-console-is-going-in-and-out-of-stock-at-amazon",
-      "description": "You'll need a combination of perseverance and luck to score one.",
-      "thumbnail": "https://assets-prd.ignimgs.com/2026/11/19/ps5pro-1795119533259.jpg",
-      "source": "IGN",
-      "publishedAt": "2026-11-29T16:50:00.000Z",
-      "categories": [
-        "gaming",
-        "business"
-      ],
-      "author": "Eric Song",
-      "contentId": "b30c16a1ea6c"
-    },
-    {
       "id": "c523e44fdcd3",
       "title": "Here's how much it would cost to build a PC similar to the standard PlayStation 5",
       "link": "https://www.engadget.com/2326315/how-much-build-pc-similar-standard-playstation-5/",
@@ -790,22 +1665,8 @@
       "contentId": "c523e44fdcd3"
     },
     {
-      "id": "005965cbca04",
-      "title": "Samsung Nintendo Switch 2 MicroSD Express Memory Cards Have Dropped in Price for Black Friday",
-      "link": "https://www.ign.com/articles/samsung-nintendo-switch-2-memory-card-deal-black-friday-2026",
-      "description": "We've tested and vetted these cards.",
-      "thumbnail": "https://assets-prd.ignimgs.com/2026/11/26/samsungp9512-1795683301266.jpg",
-      "source": "IGN",
-      "publishedAt": "2026-11-29T16:45:00.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Eric Song",
-      "contentId": "005965cbca04"
-    },
-    {
       "id": "90d3bb108adb",
-      "title": "Cyber Monday Deals, Curated Live By Our Experts (2026)",
+      "title": "Cyber Monday Deals, Curated Live by Our Experts (2026)",
       "link": "https://www.wired.com/live/cyber-monday-live-2026/",
       "description": "Oh, you thought it was over? Cyber Monday sales are just getting started, and we’re here to share our best finds and hot takes.",
       "thumbnail": "https://media.wired.com/photos/692cea5db985ca582649d57c/master/pass/Wired%20-%20Cyber%20monday%20live.jpg",
@@ -817,35 +1678,6 @@
       ],
       "author": null,
       "contentId": "90d3bb108adb"
-    },
-    {
-      "id": "76a2b0abbab3",
-      "title": "The 2026 65\" LG Evo C6 4K OLED TV Drops to Its Lowest Price Ever for Cyber Monday",
-      "link": "https://www.ign.com/articles/lg-evo-c6-4k-oled-tv-deal-cyber-monday-sale-2026",
-      "description": "The 2025 65\" LG Evo C5 is also on sale.",
-      "thumbnail": "https://assets-prd.ignimgs.com/2026/11/27/lgc6-1795755190277.jpg",
-      "source": "IGN",
-      "publishedAt": "2026-11-29T16:40:00.000Z",
-      "categories": [
-        "cybersecurity",
-        "gaming"
-      ],
-      "author": "Eric Song",
-      "contentId": "76a2b0abbab3"
-    },
-    {
-      "id": "780c6d9a7341",
-      "title": "Spectral imaging through time – Elad Orbach",
-      "link": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
-      "description": "5 points · 0 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-11-29T16:37:15.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "rbanffy",
-      "contentId": "780c6d9a7341"
     },
     {
       "id": "7498d2d26afd",
@@ -860,63 +1692,6 @@
       ],
       "author": "Mark Tyson",
       "contentId": "7498d2d26afd"
-    },
-    {
-      "id": "81354e40f32c",
-      "title": "The Best Black Friday Deals of 2026 — Updating Live",
-      "link": "https://www.ign.com/articles/black-friday-sales-2026-best-deals-live",
-      "description": "Most deals stay live through Black Friday weekend.",
-      "thumbnail": "https://assets-prd.ignimgs.com/2026/11/28/megapost3-1795888533050.jpg",
-      "source": "IGN",
-      "publishedAt": "2026-11-29T16:35:00.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Eric Song",
-      "contentId": "81354e40f32c"
-    },
-    {
-      "id": "3766a2d357cf",
-      "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
-      "link": "https://bbenchoff.com/pages/Salesforce.html",
-      "description": "17 points · 10 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-11-29T16:32:52.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "wanderingjew",
-      "contentId": "3766a2d357cf"
-    },
-    {
-      "id": "99617e3ac81d",
-      "title": "David Fincher Says The Further Mis-Adventures of Cliff Booth May Be His Final Movie",
-      "link": "https://www.ign.com/articles/david-fincher-says-the-further-mis-adventures-of-cliff-booth-may-be-his-final-movie",
-      "description": "David Fincher has said The Further Mis-Adventures of Cliff Booth could be the last movie he ever makes.",
-      "thumbnail": "https://assets-prd.ignimgs.com/2026/11/29/david-fincher-1795969720406.png",
-      "source": "IGN",
-      "publishedAt": "2026-11-29T16:32:29.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Michael Cripe",
-      "contentId": "99617e3ac81d"
-    },
-    {
-      "id": "6208597f5ba1",
-      "title": "The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday",
-      "link": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale",
-      "description": "Whenever runners ask me what non-earbud headphones they should buy, I always recommend the Shokz OpenRun Pro 2. And good news. They’re down to $124.95 ($55 off) at Amazon, Best Buy, and Walmart for Black Friday / Cyber Monday, which matches their lowest price to date. You can read more of my thought",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25591692/shokzopenrunpro2_2.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge",
-      "publishedAt": "2026-11-29T16:30:00.000Z",
-      "categories": [
-        "cybersecurity",
-        "tech"
-      ],
-      "author": "Victoria Song",
-      "contentId": "6208597f5ba1"
     },
     {
       "id": "745659c0c53d",
@@ -948,21 +1723,6 @@
       "contentId": "7443c89af93b"
     },
     {
-      "id": "8294b9955b98",
-      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-      "link": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-      "description": "53 points · 8 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-11-29T16:24:27.000Z",
-      "categories": [
-        "hardware",
-        "programming"
-      ],
-      "author": "DeepLogin",
-      "contentId": "8294b9955b98"
-    },
-    {
       "id": "c4c76b703334",
       "title": "North Korea shows off 'Fountain of Wisdom' AI chatbot",
       "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/north-korea-shows-off-new-fountain-of-wisdom-ai-chatbot-homegrown-llm-bans-socio-political-queries-and-warns-users-they-are-fully-responsible-for-consequences",
@@ -992,9 +1752,9 @@
       "contentId": "f4bb011eb79d"
     },
     {
-      "id": "6d133c6174e3",
+      "id": "f817eb63e0e9",
       "title": "The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off",
-      "link": "https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/",
+      "link": "https://www.wired.com/story/amazon-black-friday-deals-11-29-2026/",
       "description": "For die-hard Amazon shoppers, the retailer’s Black Friday Week sale runs through Cyber Monday. Score discounts on our favorite (and tested) products through November 30.",
       "thumbnail": "https://media.wired.com/photos/6b05be76befd568d19cd5dfe/master/pass/Amazon-Black-Friday-Deals-Are-Now-Live-Ahead-of-Thanksgiving.jpg",
       "source": "Wired",
@@ -1004,22 +1764,7 @@
         "tech"
       ],
       "author": "Les Shu",
-      "contentId": "6d133c6174e3"
-    },
-    {
-      "id": "9e2509034c66",
-      "title": "Iran reportedly used Starlink in war with US",
-      "link": "https://www.theverge.com/science/1045688/iran-starlink-war",
-      "description": "According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US. The incident reportedly \"enraged\" CEO Elon Musk, and SpaceX imposed strict identity-verification requirements to try to re",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258152_Starlink_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge",
-      "publishedAt": "2026-11-29T16:07:29.000Z",
-      "categories": [
-        "business",
-        "tech"
-      ],
-      "author": "Terrence O’Brien",
-      "contentId": "9e2509034c66"
+      "contentId": "f817eb63e0e9"
     },
     {
       "id": "7d7fb66ee8b3",
@@ -1052,22 +1797,6 @@
       "contentId": "1113d5784df3"
     },
     {
-      "id": "92110cda7de5",
-      "title": "How to block spam texts on iPhone and Android",
-      "link": "https://www.engadget.com/2326322/block-spam-texts-on-iphone-and-android/",
-      "description": "Tired of fake delivery alerts and job spam texts? Built-in filters and carrier reporting tools help block messages and protect your data.",
-      "thumbnail": "https://www.engadget.com/img/gallery/how-to-block-spam-texts-on-iphone-and-android/l-intro-1795111859.jpg",
-      "source": "Engadget",
-      "publishedAt": "2026-11-29T16:00:00.000Z",
-      "categories": [
-        "hardware",
-        "mobile",
-        "tech"
-      ],
-      "author": "staff@engadget.com (Erin Carson)",
-      "contentId": "92110cda7de5"
-    },
-    {
       "id": "88ee01955f6f",
       "title": "Three AI agents share one IAM role. Which one ran up the bill?",
       "link": "https://thenewstack.io/attribute-aws-ai-spend/",
@@ -1084,18 +1813,20 @@
       "contentId": "88ee01955f6f"
     },
     {
-      "id": "bf3fa8cb81a5",
-      "title": "A portable SCTP userland stack",
-      "link": "https://github.com/sctplab/usrsctp",
-      "description": "11 points · 7 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-11-29T15:51:41.000Z",
+      "id": "92110cda7de5",
+      "title": "How to block spam texts on iPhone and Android",
+      "link": "https://www.engadget.com/2326322/block-spam-texts-on-iphone-and-android/",
+      "description": "Tired of fake delivery alerts and job spam texts? Built-in filters and carrier reporting tools help block messages and protect your data.",
+      "thumbnail": "https://www.engadget.com/img/gallery/how-to-block-spam-texts-on-iphone-and-android/l-intro-1795111859.jpg",
+      "source": "Engadget",
+      "publishedAt": "2026-11-29T16:00:00.000Z",
       "categories": [
-        "programming"
+        "hardware",
+        "mobile",
+        "tech"
       ],
-      "author": "mococa",
-      "contentId": "bf3fa8cb81a5"
+      "author": "staff@engadget.com (Erin Carson)",
+      "contentId": "92110cda7de5"
     },
     {
       "id": "afaca4304fd7",
@@ -1112,20 +1843,6 @@
       ],
       "author": "staff@engadget.com (Deven McClure)",
       "contentId": "afaca4304fd7"
-    },
-    {
-      "id": "a49624e099de",
-      "title": "Perplexity and Cloudflare decision models carry China bias",
-      "link": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
-      "description": "71 points · 46 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-11-29T15:38:02.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "mishana4life",
-      "contentId": "a49624e099de"
     },
     {
       "id": "ab5e1d380a43",
@@ -1214,21 +1931,6 @@
       "contentId": "210baecb6eda"
     },
     {
-      "id": "75abd9e9ab51",
-      "title": "The best Cyber Monday deals you can already shop",
-      "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
-      "description": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SUNDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge",
-      "publishedAt": "2026-11-29T15:14:23.000Z",
-      "categories": [
-        "cybersecurity",
-        "tech"
-      ],
-      "author": "Cameron Faulkner",
-      "contentId": "75abd9e9ab51"
-    },
-    {
       "id": "461d1f866462",
       "title": "The best gadgets to gift the readers in your life this holiday season",
       "link": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
@@ -1242,20 +1944,6 @@
       ],
       "author": "Aisha Malik",
       "contentId": "461d1f866462"
-    },
-    {
-      "id": "33969221fa8d",
-      "title": "I’ve Never Liked GTA Games. GTA 6 Changed My Mind",
-      "link": "https://www.polygon.com/patch-notes-gta-6-convert/",
-      "description": "Rockstar Games' series left me cold until Grand Theft Auto 6 melted my defences and showed me what the games really are",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ultimate_edition_stock_305_04.jpg",
-      "source": "Polygon",
-      "publishedAt": "2026-11-29T15:00:17.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Oli Welsh",
-      "contentId": "33969221fa8d"
     },
     {
       "id": "ca895a540d53",
@@ -1273,21 +1961,6 @@
       "contentId": "ca895a540d53"
     },
     {
-      "id": "88ac39623f7d",
-      "title": "7 things you should do first when you buy a new MacBook Pro",
-      "link": "https://www.engadget.com/2326100/new-macbook-pro-first-things-to-do/",
-      "description": "Before you dive headfirst into using your shiny new MacBook Pro, there are a few settings and features you should look at and get familiar with.",
-      "thumbnail": "https://www.engadget.com/img/gallery/7-things-you-should-do-first-when-you-buy-a-new-macbook-pro/l-intro-1795413043.jpg",
-      "source": "Engadget",
-      "publishedAt": "2026-11-29T15:00:00.000Z",
-      "categories": [
-        "hardware",
-        "tech"
-      ],
-      "author": "staff@engadget.com (Filipe Espósito)",
-      "contentId": "88ac39623f7d"
-    },
-    {
       "id": "08e03dbf3c02",
       "title": "Why giving AI agents more data can actually make them less reliable",
       "link": "https://thenewstack.io/ai-agent-data-reliability/",
@@ -1303,34 +1976,19 @@
       "contentId": "08e03dbf3c02"
     },
     {
-      "id": "d742ab50bd7a",
-      "title": "GTA 6 Caused An Underrated Carly Rae Jepsen Song To Blow Up On The Charts",
-      "link": "https://www.polygon.com/gta-6-carly-rae-jepsen-song-popularity/",
-      "description": "Run Away With Me is getting a new wave of fans after being featured in GTA 6",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/lucia_caminos_09.jpg",
-      "source": "Polygon",
-      "publishedAt": "2026-11-29T14:53:25.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Tomas Franzese",
-      "contentId": "d742ab50bd7a"
-    },
-    {
-      "id": "34515dc04fe5",
-      "title": "The best Cyber Monday deals on our favorite smart home gear",
-      "link": "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday",
-      "description": "If you were in too much of a post-turkey haze to snap up some of the best smart home deals this weekend, I have good news: most of them are still going through Cyber Monday. Smart home is one of the best categories to shop around Black Friday/Cyber Monday, as this is traditionally when robot […]",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23470740/jtuohy_220509_5218_0007.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge",
-      "publishedAt": "2026-11-29T14:50:36.000Z",
+      "id": "88ac39623f7d",
+      "title": "7 things you should do first when you buy a new MacBook Pro",
+      "link": "https://www.engadget.com/2326100/new-macbook-pro-first-things-to-do/",
+      "description": "Before you dive headfirst into using your shiny new MacBook Pro, there are a few settings and features you should look at and get familiar with.",
+      "thumbnail": "https://www.engadget.com/img/gallery/7-things-you-should-do-first-when-you-buy-a-new-macbook-pro/l-intro-1795413043.jpg",
+      "source": "Engadget",
+      "publishedAt": "2026-11-29T15:00:00.000Z",
       "categories": [
         "hardware",
-        "cybersecurity",
         "tech"
       ],
-      "author": "Jennifer Pattison Tuohy",
-      "contentId": "34515dc04fe5"
+      "author": "staff@engadget.com (Filipe Espósito)",
+      "contentId": "88ac39623f7d"
     },
     {
       "id": "6d933f286a2f",
@@ -1363,20 +2021,6 @@
       "contentId": "b2969d62cc9d"
     },
     {
-      "id": "921489f3e541",
-      "title": "I Like Working on Hard Problems",
-      "link": "https://riccardobusetti.me/posts/why-i-like-working-on-hard-problems",
-      "description": "4 points · 0 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-11-29T14:43:03.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "HipstaJules",
-      "contentId": "921489f3e541"
-    },
-    {
       "id": "4333a728eb6e",
       "title": "These are the best AirPods deals for Black Friday",
       "link": "https://9to5mac.com/2026/11/29/airpods-pro-black-friday-deals-pirces/",
@@ -1407,92 +2051,6 @@
       "contentId": "efd756497fad"
     },
     {
-      "id": "89c9727bf7c6",
-      "title": "Melting RTX 5090 cable sets off user’s air quality monitor alarm due to ‘hazardous airborne particles’",
-      "link": "https://www.tomshardware.com/pc-components/gpus/melting-rtx-5090-cable-sets-off-users-air-quality-monitor-alarm-due-to-hazardous-airborne-particles-alarm-came-too-late-to-save-the-gpu-but-potentially-prevented-a-house-fire",
-      "description": "A PC DIYer's indoor air quality monitor alarm alerted them of their melting GPU power cables.",
-      "thumbnail": "https://cdn.mos.cms.futurecdn.net/dDrdvtYERCwGLyjzB3bmh6-1920-80.jpg",
-      "source": "Tom's Hardware",
-      "publishedAt": "2026-11-29T14:18:57.000Z",
-      "categories": [
-        "hardware"
-      ],
-      "author": "Mark Tyson",
-      "contentId": "89c9727bf7c6"
-    },
-    {
-      "id": "4e8b26dd9d77",
-      "title": "Best Black Friday Deals 2026: Deep Discounts on Our Editors’ Favs",
-      "link": "https://www.wired.com/story/best-black-friday-deals-11-29-2026/",
-      "description": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend.",
-      "thumbnail": "https://media.wired.com/photos/6b089bf933af9bd86d9db0c5/master/pass/Black-Friday-Deals.jpg",
-      "source": "Wired",
-      "publishedAt": "2026-11-29T14:16:10.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Simon Hill",
-      "contentId": "4e8b26dd9d77"
-    },
-    {
-      "id": "9e2b6a818c7e",
-      "title": "The tech blogger’s portable espresso grinder of choice is on sale",
-      "link": "https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026",
-      "description": "After more than a decade of covering tech events fueled by crappy hotel coffee, last year I finally said “Enough of this.” I seriously considered shipping a whole espresso machine to my hotel in Vegas for CES until I came to my senses and found something more practical: travel espresso gear. At the",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/OutIn-Fino-Portable-Electric-Coffee-Grinder-Lifestyle-Image.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge",
-      "publishedAt": "2026-11-29T14:15:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Allison Johnson",
-      "contentId": "9e2b6a818c7e"
-    },
-    {
-      "id": "33c1bbde7902",
-      "title": "It’s your last chance to score up to $1,650 off iBuyPower gaming PCs ahead of Cyber Monday",
-      "link": "https://www.tomshardware.com/desktops/gaming-pcs/its-your-last-chance-to-score-up-to-usd1-650-off-ibuypower-gaming-pcs-ahead-of-cyber-monday-beat-black-friday-week-prices-with-further-cuts-to-pre-built-rigs-with-top-spec-amd-and-nvidia-components",
-      "description": "It's your last chance to pick up an iBuyPower gaming PC with a big discount for Cyber Monday.",
-      "thumbnail": "https://cdn.mos.cms.futurecdn.net/8PiMpCXKLao5go43E4ThC4-1920-80.png",
-      "source": "Tom's Hardware",
-      "publishedAt": "2026-11-29T14:12:20.000Z",
-      "categories": [
-        "cybersecurity",
-        "gaming",
-        "hardware"
-      ],
-      "author": "Ben Stockton",
-      "contentId": "33c1bbde7902"
-    },
-    {
-      "id": "e04ca9eca9c3",
-      "title": "27 Years Later, 'Buffy the Vampire Slayer's Most Heated Moment Is Still Debated By Fans",
-      "link": "https://www.polygon.com/buffy-the-vampire-slayer-buffy-and-faith/",
-      "description": "From a forehead kiss in “Enemies” to their peaceful resolution in season 7, Faith was the only one who truly understood Buffy.",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/mv5bmtazowuymgqtngu1ms00ywrhlwjlmzgtymi3odmzmzc1nwiwxkeyxkfqcgc-_v1_.jpg",
-      "source": "Polygon",
-      "publishedAt": "2026-11-29T14:00:17.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Maria Loreto",
-      "contentId": "e04ca9eca9c3"
-    },
-    {
-      "id": "8140284aa7af",
-      "title": "Iran reportedly used Starlink to attack U.S. forces with drones in the Middle East",
-      "link": "https://www.tomshardware.com/service-providers/network-providers/iran-reportedly-used-starlink-to-attack-u-s-forces-with-drones-in-the-middle-east-analysts-say-washington-hesitant-on-geo-blocking-country-due-to-dissident-use",
-      "description": "A drone strike on a Kuwaiti port that killed six U.S. military service members reportedly used Starlink to enable the attack.",
-      "thumbnail": "https://cdn.mos.cms.futurecdn.net/dcfgLXiDgsWsardgeFPfhC-1920-80.png",
-      "source": "Tom's Hardware",
-      "publishedAt": "2026-11-29T13:40:00.000Z",
-      "categories": [
-        "hardware"
-      ],
-      "author": "Jowi Morales",
-      "contentId": "8140284aa7af"
-    },
-    {
       "id": "a929230c38f2",
       "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
       "link": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
@@ -1505,21 +2063,6 @@
       ],
       "author": null,
       "contentId": "a929230c38f2"
-    },
-    {
-      "id": "aedec4740f38",
-      "title": "The cheapest Cyber Monday deals on RAM, SSDs, CPUs, and GPUs",
-      "link": "https://www.tomshardware.com/gift-guides-seasonal-sales/the-cheapest-cyber-monday-deals-on-ram-ssds-cpus-and-gpus-the-lowest-price-on-chips-storage-and-ddr4-and-ddr5-memory-weve-found",
-      "description": "If you're trying to buy PC parts on Cyber Monday, these are all the cheapest deals that we've found on SSDs, RAM, GPUs, and CPUs.",
-      "thumbnail": "https://cdn.mos.cms.futurecdn.net/qTAyEM4FbrATuzChqFHh7o-1920-80.jpg",
-      "source": "Tom's Hardware",
-      "publishedAt": "2026-11-29T13:33:01.000Z",
-      "categories": [
-        "cybersecurity",
-        "hardware"
-      ],
-      "author": "Stephen Warwick",
-      "contentId": "aedec4740f38"
     },
     {
       "id": "596c928c4856",
@@ -1595,49 +2138,6 @@
       "contentId": "32d807cee0f1"
     },
     {
-      "id": "0829d1a275d8",
-      "title": "Your family should have a shared two-factor authentication code",
-      "link": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
-      "description": "180 points · 63 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-11-29T13:02:00.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "robin_reala",
-      "contentId": "0829d1a275d8"
-    },
-    {
-      "id": "03d1efed32cd",
-      "title": "5 Switch 2 Games Releasing in December 2026 You Cannot Miss",
-      "link": "https://www.polygon.com/new-nintendo-switch-2-games-december-2026/",
-      "description": "From Xenoblade Chronicles to Professor Layton and Monster Hunter, here are Nintendo Switch 2's must-have December games",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/switch2_xc3-ns2e_scrn_shimmer_02.png",
-      "source": "Polygon",
-      "publishedAt": "2026-11-29T13:00:18.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Oli Welsh",
-      "contentId": "03d1efed32cd"
-    },
-    {
-      "id": "0856e3ef6d16",
-      "title": "Bilibili creator proves Gigabyte GPU RGB effects cause gaming performance drops",
-      "link": "https://www.tomshardware.com/pc-components/gpu-drivers/bilibili-creator-proves-gigabyte-gpu-rgb-effects-cause-gaming-performance-drops-gigabyte-china-allegedly-told-investigators-it-fired-the-entire-gcc-team",
-      "description": "An Nvidia Game Ready Driver Update caused the GCC app to introduce stutters to the rhythm of its RGB display.",
-      "thumbnail": "https://cdn.mos.cms.futurecdn.net/K5tKpca9KC6A7pq9PQ7SzX-1920-80.jpg",
-      "source": "Tom's Hardware",
-      "publishedAt": "2026-11-29T13:00:00.000Z",
-      "categories": [
-        "hardware",
-        "gaming"
-      ],
-      "author": "Jowi Morales",
-      "contentId": "0856e3ef6d16"
-    },
-    {
       "id": "af49f7ba8921",
       "title": "Best Black Friday Nintendo Switch 2 Deals (2026): Up to $50 Off Bundles, Games, Accessories",
       "link": "https://www.wired.com/story/best-black-friday-nintendo-switch-deals-11-29-2026/",
@@ -1667,65 +2167,6 @@
       "contentId": "ddebd787d8d7"
     },
     {
-      "id": "d3e1deb2f1e0",
-      "title": "Borland's DOS compilers, rebuilt from their own binaries",
-      "link": "https://github.com/abedegno/borland-reborn",
-      "description": "124 points · 40 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-11-29T12:51:39.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "frostbyte7",
-      "contentId": "d3e1deb2f1e0"
-    },
-    {
-      "id": "9312f8810353",
-      "title": "AI data centers are moving into downtown skyscrapers",
-      "link": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-are-moving-into-downtown-skyscrapers-developers-propose-11-to-13-story-urban-towers-despite-heavy-floor-retrofits-and-electrical-grid-strain",
-      "description": "Putting data centers in skyscrapers looks like a good idea, but they come with more challenges and constraints compared to what sprawling sites face.",
-      "thumbnail": "https://cdn.mos.cms.futurecdn.net/DLqouNfT3sqv8FR8bGU8CE-1920-80.png",
-      "source": "Tom's Hardware",
-      "publishedAt": "2026-11-29T12:50:00.000Z",
-      "categories": [
-        "ai",
-        "hardware"
-      ],
-      "author": "Jowi Morales",
-      "contentId": "9312f8810353"
-    },
-    {
-      "id": "7b469782f327",
-      "title": "Fire-suited robot dog withstood 1,832 Fahrenheit blaze in tests",
-      "link": "https://www.tomshardware.com/tech-industry/robotics/fire-suited-robot-dog-withstood-1-832-fahrenheit-blaze-in-tests-operated-for-10-minutes-in-the-extreme-heat-without-damage-lightweight-6mm-material-will-soon-be-tested-for-human-firefighters",
-      "description": "Chinese robotics engineers have developed a fireproof robotic dog.",
-      "thumbnail": "https://cdn.mos.cms.futurecdn.net/NQvRJeM7kwYqLBLUq3u7gF-1920-80.png",
-      "source": "Tom's Hardware",
-      "publishedAt": "2026-11-29T12:30:44.000Z",
-      "categories": [
-        "hardware"
-      ],
-      "author": "Mark Tyson",
-      "contentId": "7b469782f327"
-    },
-    {
-      "id": "2006240ca60e",
-      "title": "Flood of AI-coded games cancels this year’s Atari Homebrew Awards",
-      "link": "https://www.tomshardware.com/video-games/retro-gaming/flood-of-ai-coded-games-cancels-this-years-atari-homebrew-awards-some-developers-were-pumping-out-multiple-games-a-week-and-theres-no-reliable-way-to-separate-human-from-ai",
-      "description": "ZeroPage Homebrew has canceled the ninth Atari Homebrew Awards, citing a flood of AI-made games and no fair way to judge AI use.",
-      "thumbnail": "https://cdn.mos.cms.futurecdn.net/NAY7RcgAPARmxyLDSaGNDR-1920-80.jpg",
-      "source": "Tom's Hardware",
-      "publishedAt": "2026-11-29T12:30:00.000Z",
-      "categories": [
-        "ai",
-        "gaming",
-        "hardware"
-      ],
-      "author": "Shane Downing",
-      "contentId": "2006240ca60e"
-    },
-    {
       "id": "0658f3ca469f",
       "title": "Apple Black Friday Deals (2026): AirPods, iPads, MacBooks, and More",
       "link": "https://www.wired.com/story/black-friday-apple-deals-11-27-2026/",
@@ -1741,20 +2182,6 @@
       "contentId": "0658f3ca469f"
     },
     {
-      "id": "ce0063ccd8ad",
-      "title": "One of Critical Role's Best Characters Was Inspired by the Show's Wildest Christmas Episode",
-      "link": "https://www.polygon.com/critical-role-chetney-origins-christmas-special-travis-willingham/",
-      "description": "Critical Role's most beloved Christmas one-shot would eventually inspire one of Travis Willingham's greatest characters.",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/critical-role-the-night-before-critmas.jpg",
-      "source": "Polygon",
-      "publishedAt": "2026-11-29T12:00:18.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Aimee Hart",
-      "contentId": "ce0063ccd8ad"
-    },
-    {
       "id": "fe83516b6ffd",
       "title": "How to Run Your Favorite Vintage 1990s Screensavers on Your Mac",
       "link": "https://www.wired.com/story/how-to-run-vintage-1990s-screensavers-on-your-mac/",
@@ -1768,34 +2195,6 @@
       ],
       "author": "Justin Pot",
       "contentId": "fe83516b6ffd"
-    },
-    {
-      "id": "c01c4209e9bb",
-      "title": "Enthusiast tries cooling a 16-core mini-PC by dunking it in 5 liters of baby oil",
-      "link": "https://www.tomshardware.com/pc-components/liquid-cooling/enthusiast-tries-cooling-a-16-core-mini-pc-by-dunking-it-in-5-liters-of-baby-oil-cheap-immersion-experiment-runs-12-5-c-hotter-than-water-in-time-spy",
-      "description": "Techie slathers baby oil on his mini computer to test an often-repeated theory — results are far less impressive than you'd expect",
-      "thumbnail": "https://cdn.mos.cms.futurecdn.net/hZCEogdUd2x4X4zyeY2SPE-1920-80.png",
-      "source": "Tom's Hardware",
-      "publishedAt": "2026-11-29T12:00:00.000Z",
-      "categories": [
-        "hardware"
-      ],
-      "author": "Bruno Ferreira",
-      "contentId": "c01c4209e9bb"
-    },
-    {
-      "id": "d9c0ad325224",
-      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
-      "link": "https://danilafe.com/blog/verifiable_language/",
-      "description": "55 points · 22 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-11-29T11:37:24.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "mpweiher",
-      "contentId": "d9c0ad325224"
     },
     {
       "id": "da6f51193f50",
@@ -1827,20 +2226,6 @@
       "contentId": "2dd694a98212"
     },
     {
-      "id": "101b9056677a",
-      "title": "I Found the 44 Best Black Friday Tech Deals, Up to 50% Off (2026)",
-      "link": "https://www.wired.com/story/best-black-friday-tech-deals-11-29-26/",
-      "description": "Why pay more? The best Black Friday tech deals offer deep discounts on great WIRED-tested gear.",
-      "thumbnail": "https://media.wired.com/photos/6b0784832e9a38bd4c1cef5d/master/pass/The-Best-Black-Friday-Tech-Deals.jpg",
-      "source": "Wired",
-      "publishedAt": "2026-11-29T11:22:45.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Simon Hill",
-      "contentId": "101b9056677a"
-    },
-    {
       "id": "d20119b7992e",
       "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
       "link": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
@@ -1853,20 +2238,6 @@
       ],
       "author": "Matt Burgess",
       "contentId": "d20119b7992e"
-    },
-    {
-      "id": "319c1a171324",
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "description": "465 points · 225 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-11-29T10:46:31.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "bloopernova",
-      "contentId": "319c1a171324"
     },
     {
       "id": "d8d10690d2a1",
@@ -1885,49 +2256,6 @@
       "contentId": "d8d10690d2a1"
     },
     {
-      "id": "75982e58d457",
-      "title": "Domes",
-      "link": "https://www.shelterpub.com/domes",
-      "description": "36 points · 11 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-11-29T10:27:46.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "tosh",
-      "contentId": "75982e58d457"
-    },
-    {
-      "id": "8cb118d88661",
-      "title": "The Best Black Friday MacBook Deals Take Up to $300 Off",
-      "link": "https://www.wired.com/story/best-black-friday-macbook-deals-11-28-2026/",
-      "description": "Many of the best laptops in Apple’s MacBook lineup are on sale ahead of Black Friday, including great discounts on the MacBook Air and MacBook Neo.",
-      "thumbnail": "https://media.wired.com/photos/6b04c7dbd465d36db5e33dd5/master/pass/_Apple-2026-MacBook-Air.jpg",
-      "source": "Wired",
-      "publishedAt": "2026-11-29T10:25:05.000Z",
-      "categories": [
-        "hardware",
-        "tech"
-      ],
-      "author": "Luke Larsen",
-      "contentId": "8cb118d88661"
-    },
-    {
-      "id": "e300869a4fa7",
-      "title": "The 7 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off",
-      "link": "https://www.wired.com/story/black-friday-laptop-deals-11-27-2026/",
-      "description": "These deals on WIRED’s recommended laptops of the year have dropped to new low prices for Black Friday.",
-      "thumbnail": "https://media.wired.com/photos/6b065642a6ec39c92ba96e69/master/pass/The-Best-Black-Friday-Laptop-Deals.jpg",
-      "source": "Wired",
-      "publishedAt": "2026-11-29T10:04:17.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Luke Larsen",
-      "contentId": "e300869a4fa7"
-    },
-    {
       "id": "ee86de2a480b",
       "title": "LSD and psilocybin leave surprisingly different marks on the brain",
       "link": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
@@ -1940,48 +2268,6 @@
       ],
       "author": null,
       "contentId": "ee86de2a480b"
-    },
-    {
-      "id": "5beaf7e2b3dd",
-      "title": "Get a Cable Modem Go to Jail (1999)",
-      "link": "http://telecom.csail.mit.edu/judy-sammel.html",
-      "description": "137 points · 70 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-11-29T08:37:49.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "romania1",
-      "contentId": "5beaf7e2b3dd"
-    },
-    {
-      "id": "21aab46584fa",
-      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-      "link": "https://arxiv.org/abs/2609.37693",
-      "description": "183 points · 55 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-11-29T06:58:25.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "peter_d_sherman",
-      "contentId": "21aab46584fa"
-    },
-    {
-      "id": "07ed0cc26c50",
-      "title": "Audible's Black Friday Deal Is Live: Get 3 Months for Just $0.99 Per Month Plus $20 in Audiobook Credit",
-      "link": "https://www.ign.com/articles/amazon-audible-deal-black-friday-sale-2026",
-      "description": "Both Amazon Prime and non-Prime members, new and previous subscribers are eligible.",
-      "thumbnail": "https://assets-prd.ignimgs.com/2026/11/26/amazonaudible-1795688222253.jpg",
-      "source": "IGN",
-      "publishedAt": "2026-11-29T05:15:00.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Eric Song",
-      "contentId": "07ed0cc26c50"
     },
     {
       "id": "0acca2852ce4",
@@ -2013,62 +2299,6 @@
       "contentId": "d90eb4ed5db5"
     },
     {
-      "id": "f8a8c837e700",
-      "title": "This New Zelda T-Shirt at Walmart Actually Slaps and It's Just $10",
-      "link": "https://www.ign.com/articles/this-new-zelda-t-shirt-at-walmart-actually-slaps",
-      "description": "This budget tee is an easy win for all Zelda fans. One shirt to Hy(rule) them all.",
-      "thumbnail": "https://assets-prd.ignimgs.com/2026/11/29/zelda-walmart-tee-10-dollar-blogroll-1795923988977.png",
-      "source": "IGN",
-      "publishedAt": "2026-11-29T03:47:53.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Lindsey Salzer",
-      "contentId": "f8a8c837e700"
-    },
-    {
-      "id": "42f09c5fa25b",
-      "title": "John Carpenter and William Shatner Trade Messages After Horror Director Called Star Trek Actor a 'Piece of S**t'",
-      "link": "https://www.ign.com/articles/john-carpenter-and-william-shatner-trade-messages-after-horror-director-called-star-trek-actor-a-piece-of-st",
-      "description": "John Carpenter and William Shatner appear to have buried the hatchet after an unpleasant convention interaction resulted in the horror filmmaker calling the Star Trek actor a \"piece of s**t.\"",
-      "thumbnail": "https://assets-prd.ignimgs.com/2026/11/29/william-shatner-1795922352927.png",
-      "source": "IGN",
-      "publishedAt": "2026-11-29T03:28:52.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Michael Cripe",
-      "contentId": "42f09c5fa25b"
-    },
-    {
-      "id": "34d4c8499093",
-      "title": "Walmart Has Big Black Friday Discounts on Christmas Inflatables Featuring Star Wars' Chewbacca and More Fan-Favorite Characters",
-      "link": "https://www.ign.com/articles/walmart-black-friday-christmas-inflatable-deals",
-      "description": "Featuring Star Wars, Disney and other cute characters to chillax in your front yard.",
-      "thumbnail": "https://assets-prd.ignimgs.com/2026/11/29/inflatable-xmas-blogroll-walmart-deals-1795921713718.png",
-      "source": "IGN",
-      "publishedAt": "2026-11-29T03:12:35.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Noah Hunter",
-      "contentId": "34d4c8499093"
-    },
-    {
-      "id": "12eddadf0ed1",
-      "title": "Sail the Seas of Savings With These 6 Top LEGO One Piece Deals at Amazon Today",
-      "link": "https://www.ign.com/articles/sail-the-seas-of-savings-with-these-lego-one-piece-deals",
-      "description": "Score Black Friday LEGO discounts on One Piece: The Going Merry, Garp's Marine Battleship, Tony Tony Chopper, and more at Amazon. Here are the ones worth getting.",
-      "thumbnail": "https://assets-prd.ignimgs.com/2025/06/12/lego-one-piece-1749735222740.png",
-      "source": "IGN",
-      "publishedAt": "2026-11-29T01:47:09.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Noah Hunter",
-      "contentId": "12eddadf0ed1"
-    },
-    {
       "id": "464fd8f43bda",
       "title": "Why damaged nerves struggle to heal may come down to a single protein",
       "link": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
@@ -2081,63 +2311,6 @@
       ],
       "author": null,
       "contentId": "464fd8f43bda"
-    },
-    {
-      "id": "63a65ff1f015",
-      "title": "Amazon Has an Asus ROG Flow Z13 Ultra-Portable Gaming Laptop for (Way) Below $2,000 for Black Friday",
-      "link": "https://www.ign.com/articles/asus-rog-flow-z13-ultra-portable-gaming-laptop-deal-black-friday-sale-2026",
-      "description": "2.56 pound convertible with impressive gaming chops.",
-      "thumbnail": "https://assets-prd.ignimgs.com/2026/11/26/asusz13flow2-1795713151611.jpg",
-      "source": "IGN",
-      "publishedAt": "2026-11-29T00:50:00.000Z",
-      "categories": [
-        "hardware",
-        "gaming"
-      ],
-      "author": "Eric Song",
-      "contentId": "63a65ff1f015"
-    },
-    {
-      "id": "0711a638ae72",
-      "title": "Save 40% Off the Shokz OpenRun Pro 2 Sport Headphones Gift Edition in Amazon Exclusive Rose Gold",
-      "link": "https://www.ign.com/articles/shokz-openrun-pro-2-sport-headphone-deal-black-friday-sale-2026",
-      "description": "Features bone conduction technology that makes it the best headphones for street runners.",
-      "thumbnail": "https://assets-prd.ignimgs.com/2026/11/27/shokzopenrunpro2giftset-1795800727356.jpg",
-      "source": "IGN",
-      "publishedAt": "2026-11-29T00:50:00.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Eric Song",
-      "contentId": "0711a638ae72"
-    },
-    {
-      "id": "ba0050cfe8cf",
-      "title": "Save Over 50% Off the SteelSeries Arctis Nova Pro PS5 Wireless Gaming Headset for Black Friday",
-      "link": "https://www.ign.com/articles/steelseries-arctis-nova-pro-gaming-headset-deal-black-friday-sale-2026",
-      "description": "Wireless freedom with ZERO downtime.",
-      "thumbnail": "https://assets-prd.ignimgs.com/2026/11/26/steelseriesnova7prowirelessps5-1795688736590.jpg",
-      "source": "IGN",
-      "publishedAt": "2026-11-29T00:50:00.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Eric Song",
-      "contentId": "ba0050cfe8cf"
-    },
-    {
-      "id": "337632bbfec1",
-      "title": "Save Up to $1,100 Off the 2026 65\" Hisense UR8 RGB Mini-LED Ultimate Gaming TVs for Black Friday",
-      "link": "https://www.ign.com/articles/hisense-ur8-rgb-mini-led-tv-deal-black-friday-sale-2026",
-      "description": "RGB Mini-LED tech boasts richer colors, a brighter picture, and wider viewing angles than ever before.",
-      "thumbnail": "https://assets-prd.ignimgs.com/2026/11/23/hisenseur8-1795478035035.jpg",
-      "source": "IGN",
-      "publishedAt": "2026-11-29T00:50:00.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Eric Song",
-      "contentId": "337632bbfec1"
     },
     {
       "id": "1f0e79adae17",
@@ -2166,21 +2339,6 @@
       ],
       "author": "Michael Burkhardt",
       "contentId": "687f0ff8aa16"
-    },
-    {
-      "id": "7bceaa832e2d",
-      "title": "Iran reportedly used Starlink in military operations against U.S.",
-      "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "description": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-      "thumbnail": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217852528.jpg?resize=1200,800",
-      "source": "TechCrunch",
-      "publishedAt": "2026-11-28T22:28:01.000Z",
-      "categories": [
-        "business",
-        "startups"
-      ],
-      "author": "Anthony Ha",
-      "contentId": "7bceaa832e2d"
     },
     {
       "id": "6d7f50516f5e",
@@ -3399,141 +3557,6 @@
       ],
       "author": "Eira May",
       "contentId": "de0da3fa4696"
-    },
-    {
-      "id": "15e93fc59e91",
-      "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-      "link": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-      "description": "​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]",
-      "thumbnail": "https://www.bleepstatic.com/content/hl-images/2026/10/29/Linux_tux.jpg",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-11-27T08:06:58.000Z",
-      "categories": [
-        "cybersecurity",
-        "opensource"
-      ],
-      "author": "Sergiu Gatlan",
-      "contentId": "15e93fc59e91"
-    },
-    {
-      "id": "9c7d82c9703c",
-      "title": "Rad Gifts That Fund the Fight: EFF's Holiday Merch Guide for 2026",
-      "link": "https://www.eff.org/deeplinks/2026/11/rad-gifts-fund-fight-effs-holiday-merch-guide-2026",
-      "description": "EFF supporters are why our lawyers can sue the government when it spies on you and chills your free speech. EFF members make it possible for our technologists to build the tools to protect privacy on the streets and online. And donations to EFF are what fuels our activists as they fight to pass good",
-      "thumbnail": "https://www.eff.org/files/banner_library/stim-sticker-banner-flat.jpg",
-      "source": "EFF Updates",
-      "publishedAt": "2026-11-27T08:00:01.000Z",
-      "categories": [
-        "cybersecurity",
-        "privacy"
-      ],
-      "author": "Jason Kelley",
-      "contentId": "9c7d82c9703c"
-    },
-    {
-      "id": "e077013cf5c8",
-      "title": "Support team put in an emergency order for vodka – lots of vodka – to bring PCs back online",
-      "link": "https://www.theregister.com/on-prem/2026/11/27/support-team-put-in-an-emergency-order-for-vodka-lots-of-vodka-to-bring-pcs-back-online/5312283",
-      "description": "Some clean-up jobs need powerful stuff",
-      "thumbnail": "https://image.theregister.com/?imageId=5312288&width=800",
-      "source": "The Register",
-      "publishedAt": "2026-11-27T07:34:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Simon Sharwood",
-      "contentId": "e077013cf5c8"
-    },
-    {
-      "id": "662c37f88e4b",
-      "title": "AWS adds virtual iPhones to its cloud",
-      "link": "https://www.theregister.com/off-prem/2026/11/27/aws-adds-virtual-iphones-to-its-cloud/5312457",
-      "description": "Emulating Android, too, but offers just two handsets and one tablet",
-      "thumbnail": "https://image.theregister.com/?imageId=5312462&width=800",
-      "source": "The Register",
-      "publishedAt": "2026-11-27T05:13:32.000Z",
-      "categories": [
-        "hardware",
-        "cloud",
-        "mobile"
-      ],
-      "author": "Simon Sharwood",
-      "contentId": "662c37f88e4b"
-    },
-    {
-      "id": "284a39e2dc64",
-      "title": "APOD: 2026 November 27 – The Moon Watchers",
-      "link": "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/",
-      "description": "APOD Science APOD APOD: 2026 November 27 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
-      "thumbnail": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/Plenilunio1_2048r.jpg?w=2022&h=2048&fit=clip",
-      "source": "NASA Breaking News",
-      "publishedAt": "2026-11-27T05:05:00.000Z",
-      "categories": [
-        "science"
-      ],
-      "author": null,
-      "contentId": "284a39e2dc64"
-    },
-    {
-      "id": "0ec96d1f0c9d",
-      "title": "Shivelyuch Socked In",
-      "link": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/",
-      "description": "A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view.",
-      "thumbnail": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shivelyuch-socked-in/shivelyuchcloud_oli2_20261108.jpg?w=1440&h=960&fit=clip",
-      "source": "NASA Breaking News",
-      "publishedAt": "2026-11-27T05:01:00.000Z",
-      "categories": [
-        "cloud",
-        "science"
-      ],
-      "author": null,
-      "contentId": "0ec96d1f0c9d"
-    },
-    {
-      "id": "f638826a3afb",
-      "title": "SAP reportedly plans to lay off 10,000+ employees amid AI push",
-      "link": "https://siliconangle.com/2026/11/26/sap-reportedly-plans-to-lay-off-10000-employees-amid-ai-push/",
-      "description": "Enterprise software giant SAP SE is reportedly planning to lay off at least 10,000 employees, or more than 9% of its workforce. Bloomberg today cited sources as saying that the scope of the restructuring initiative is still subject to change. According to the publication, SAP and a labor council in",
-      "thumbnail": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/Data_Center_07_Steinhauser__t-d%40975x646.jpg",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-11-27T01:20:53.000Z",
-      "categories": [
-        "ai",
-        "programming",
-        "tech"
-      ],
-      "author": "Maria Deutscher",
-      "contentId": "f638826a3afb"
-    },
-    {
-      "id": "24f736113b68",
-      "title": "Free e-government platform that serves two billion people in ten countries has critical SQL injection bug",
-      "link": "https://www.theregister.com/security/2026/11/27/free-e-government-platform-that-serves-two-billion-people-in-ten-countries-has-critical-sql-injection-bug/5312449",
-      "description": "India’s Digital Infrastructure for Governance Impact and Transformation tool can leak data",
-      "thumbnail": "https://image.theregister.com/?imageId=5312454&width=800",
-      "source": "The Register",
-      "publishedAt": "2026-11-27T01:19:31.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Simon Sharwood",
-      "contentId": "24f736113b68"
-    },
-    {
-      "id": "b7d79db03ee0",
-      "title": "The token factory never sleeps",
-      "link": "https://www.theregister.com/ai-and-ml/2026/11/27/sponsored-the-token-factory-never-sleeps/5311612",
-      "description": "SPONSORED FEATURE: Agentic AI turns inference into a round-the-clock production job. Here's what it takes to keep the tokens flowing in the datacenter you already have.",
-      "thumbnail": "https://image.theregister.com/?imageId=5311615&width=800",
-      "source": "The Register",
-      "publishedAt": "2026-11-27T01:00:00.000Z",
-      "categories": [
-        "ai",
-        "cloud",
-        "tech"
-      ],
-      "author": "Robin Birtstone",
-      "contentId": "b7d79db03ee0"
     }
   ],
   "github": [
@@ -3541,96 +3564,96 @@
       "name": "elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 28232,
-      "starsToday": 1219,
+      "stars": 28568,
+      "starsToday": 1221,
       "url": "https://github.com/elementalsouls/Claude-BugHunter"
     },
     {
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 329687,
-      "starsToday": 825,
+      "stars": 329875,
+      "starsToday": 826,
       "url": "https://github.com/obra/superpowers"
     },
     {
       "name": "HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 68015,
-      "starsToday": 617,
+      "stars": 68160,
+      "starsToday": 622,
       "url": "https://github.com/HKUDS/CLI-Anything"
     },
     {
       "name": "jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stars": 72896,
-      "starsToday": 355,
+      "stars": 72966,
+      "starsToday": 353,
       "url": "https://github.com/jingyaogong/minimind"
     },
     {
       "name": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 20320,
-      "starsToday": 177,
+      "stars": 20382,
+      "starsToday": 175,
       "url": "https://github.com/cursor/plugins"
     },
     {
       "name": "firecrawl/firecrawl",
       "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
       "language": "TypeScript",
-      "stars": 212770,
-      "starsToday": 657,
+      "stars": 212958,
+      "starsToday": 655,
       "url": "https://github.com/firecrawl/firecrawl"
     },
     {
       "name": "nginx/nginx",
       "description": "The official NGINX Open Source repository.",
       "language": "C",
-      "stars": 33837,
-      "starsToday": 96,
+      "stars": 33871,
+      "starsToday": 94,
       "url": "https://github.com/nginx/nginx"
     },
     {
       "name": "openvinotoolkit/openvino",
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "language": "C++",
-      "stars": 13130,
-      "starsToday": 100,
+      "stars": 13162,
+      "starsToday": 101,
       "url": "https://github.com/openvinotoolkit/openvino"
     },
     {
       "name": "cathrynlavery/diagram-design",
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
-      "stars": 75344,
-      "starsToday": 532,
+      "stars": 75473,
+      "starsToday": 530,
       "url": "https://github.com/cathrynlavery/diagram-design"
     },
     {
       "name": "mvanhorn/last30days-skill",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
-      "stars": 77316,
-      "starsToday": 556,
+      "stars": 77464,
+      "starsToday": 552,
       "url": "https://github.com/mvanhorn/last30days-skill"
     },
     {
       "name": "google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 14188,
-      "starsToday": 329,
+      "stars": 14283,
+      "starsToday": 332,
       "url": "https://github.com/google-labs-code/stitch-skills"
     },
     {
       "name": "mjmirza/app-store-compliance",
       "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "language": "Shell",
-      "stars": 9065,
-      "starsToday": 717,
+      "stars": 9181,
+      "starsToday": 715,
       "url": "https://github.com/mjmirza/app-store-compliance"
     }
   ],
