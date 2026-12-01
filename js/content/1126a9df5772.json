@@ -1,1 +1,0 @@
-{"content":"Most of what a production agent pays for is reading. Each step of an agent loop re-sends the system prompt, the tool definitions, the conversation so far, and whatever the last tool returned. The decision that step exists to make is a small part of that bill.\n\nRead more"}
