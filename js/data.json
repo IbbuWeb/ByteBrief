@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:47:17.139Z",
+  "generatedAt": "2026-12-17T09:53:59.289Z",
   "articles": [
     {
       "title": "Why the Internet is Dying.",
@@ -13,7 +13,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/QGIY1frbVik/hq720.jpg",
       "videoId": "QGIY1frbVik",
-      "views": 9973222,
+      "views": 10045815,
       "video": true
     },
     {
@@ -28,7 +28,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/m4sSThxGQL4/hq720.jpg",
       "videoId": "m4sSThxGQL4",
-      "views": 8935112,
+      "views": 8958878,
       "video": true
     },
     {
@@ -43,7 +43,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/SyLzrF7LeUY/hq720.jpg",
       "videoId": "SyLzrF7LeUY",
-      "views": 6949139,
+      "views": 6954705,
       "video": true
     },
     {
@@ -58,7 +58,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/KfLqv_aqybY/hq720.jpg",
       "videoId": "KfLqv_aqybY",
-      "views": 6864411,
+      "views": 6896091,
       "video": true
     },
     {
@@ -73,7 +73,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/ZvqYNSnsIDY/hq720.jpg",
       "videoId": "ZvqYNSnsIDY",
-      "views": 5382637,
+      "views": 5389443,
       "video": true
     },
     {
@@ -88,7 +88,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/-Cd_JmKG1SM/hq720.jpg",
       "videoId": "-Cd_JmKG1SM",
-      "views": 4609461,
+      "views": 4610758,
       "video": true
     },
     {
@@ -103,7 +103,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/qzK2hSTWCZU/hq720.jpg",
       "videoId": "qzK2hSTWCZU",
-      "views": 4571999,
+      "views": 4582974,
       "video": true
     },
     {
@@ -118,7 +118,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/XVH84RKzuOw/hq720.jpg",
       "videoId": "XVH84RKzuOw",
-      "views": 3474620,
+      "views": 3484199,
       "video": true
     },
     {
@@ -133,7 +133,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/uuXSg6BG2ZI/hq720.jpg",
       "videoId": "uuXSg6BG2ZI",
-      "views": 2851701,
+      "views": 2890865,
       "video": true
     },
     {
@@ -148,22 +148,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/2Dnj9Dw-lX0/hq720.jpg",
       "videoId": "2Dnj9Dw-lX0",
-      "views": 2665662,
-      "video": true
-    },
-    {
-      "title": "10Gbps!",
-      "link": "https://www.youtube.com/watch?v=E-LHnS-93Do",
-      "source": "Marques Brownlee",
-      "category": "mobile",
-      "categories": [
-        "mobile"
-      ],
-      "publishedAt": "2026-12-09T19:40:07.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/E-LHnS-93Do/hq720.jpg",
-      "videoId": "E-LHnS-93Do",
-      "views": 2050535,
+      "views": 2697193,
       "video": true
     },
     {
@@ -178,7 +163,22 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/kQf7sUyjQ_o/hq720.jpg",
       "videoId": "kQf7sUyjQ_o",
-      "views": 2005153,
+      "views": 2071646,
+      "video": true
+    },
+    {
+      "title": "10Gbps!",
+      "link": "https://www.youtube.com/watch?v=E-LHnS-93Do",
+      "source": "Marques Brownlee",
+      "category": "mobile",
+      "categories": [
+        "mobile"
+      ],
+      "publishedAt": "2026-12-09T19:40:07.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/E-LHnS-93Do/hq720.jpg",
+      "videoId": "E-LHnS-93Do",
+      "views": 2063277,
       "video": true
     },
     {
@@ -193,7 +193,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/b-MVZQAdhwE/hq720.jpg",
       "videoId": "b-MVZQAdhwE",
-      "views": 1847332,
+      "views": 1969053,
       "video": true
     },
     {
@@ -208,7 +208,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/JQ9DVTD6fGw/hq720.jpg",
       "videoId": "JQ9DVTD6fGw",
-      "views": 1656031,
+      "views": 1661591,
       "video": true
     },
     {
@@ -223,22 +223,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/HogW-SBsYE4/hq720.jpg",
       "videoId": "HogW-SBsYE4",
-      "views": 1509034,
-      "video": true
-    },
-    {
-      "title": "I tried Amazon's new open-weight model... can it beat China?",
-      "link": "https://www.youtube.com/watch?v=jB7dhzsucMs",
-      "source": "Fireship",
-      "category": "programming",
-      "categories": [
-        "programming"
-      ],
-      "publishedAt": "2026-12-04T16:48:06.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/jB7dhzsucMs/hq720.jpg",
-      "videoId": "jB7dhzsucMs",
-      "views": 1427102,
+      "views": 1510879,
       "video": true
     },
     {
@@ -253,187 +238,22 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/gz1WB2BJuXQ/hq720.jpg",
       "videoId": "gz1WB2BJuXQ",
-      "views": 1425136,
+      "views": 1429087,
       "video": true
     },
     {
-      "title": "Why Xbox is Dying",
-      "link": "https://www.youtube.com/watch?v=qV-JDd4V41k",
-      "source": "ColdFusion",
-      "category": "tech",
-      "categories": [
-        "tech"
-      ],
-      "publishedAt": "2026-11-28T12:38:43.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/qV-JDd4V41k/hq720.jpg",
-      "videoId": "qV-JDd4V41k",
-      "views": 1367944,
-      "video": true
-    },
-    {
-      "title": "Anthropic's mathematician is hiding his work from OpenAI...",
-      "link": "https://www.youtube.com/watch?v=UiZvk0CbId4",
+      "title": "I tried Amazon's new open-weight model... can it beat China?",
+      "link": "https://www.youtube.com/watch?v=jB7dhzsucMs",
       "source": "Fireship",
       "category": "programming",
       "categories": [
         "programming"
       ],
-      "publishedAt": "2026-12-09T22:22:11.000Z",
+      "publishedAt": "2026-12-04T16:48:06.000Z",
       "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/UiZvk0CbId4/hq720.jpg",
-      "videoId": "UiZvk0CbId4",
-      "views": 1323597,
-      "video": true
-    },
-    {
-      "title": "PHP's biggest defender just rebuilt his life's work in Rust...",
-      "link": "https://www.youtube.com/watch?v=ICptdNWO4S0",
-      "source": "Fireship",
-      "category": "programming",
-      "categories": [
-        "programming"
-      ],
-      "publishedAt": "2026-12-07T20:21:17.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/ICptdNWO4S0/hq720.jpg",
-      "videoId": "ICptdNWO4S0",
-      "views": 1209296,
-      "video": true
-    },
-    {
-      "title": "Something Strange is Going on With NVIDIA",
-      "link": "https://www.youtube.com/watch?v=UWvObtGg6Rk",
-      "source": "ColdFusion",
-      "category": "tech",
-      "categories": [
-        "tech"
-      ],
-      "publishedAt": "2026-11-25T16:27:29.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/UWvObtGg6Rk/hq720.jpg",
-      "videoId": "UWvObtGg6Rk",
-      "views": 1151428,
-      "video": true
-    },
-    {
-      "title": "I Cancelled Every Cloud Subscription",
-      "link": "https://www.youtube.com/watch?v=ERxntvNp4Kc",
-      "source": "Linus Tech Tips",
-      "category": "hardware",
-      "categories": [
-        "hardware"
-      ],
-      "publishedAt": "2026-12-14T18:49:22.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/ERxntvNp4Kc/hq720.jpg",
-      "videoId": "ERxntvNp4Kc",
-      "views": 1110391,
-      "video": true
-    },
-    {
-      "title": "I’ve Seen the Future and the Future is GOOD",
-      "link": "https://www.youtube.com/watch?v=LE1G-j-CUIw",
-      "source": "Linus Tech Tips",
-      "category": "hardware",
-      "categories": [
-        "hardware"
-      ],
-      "publishedAt": "2026-12-12T17:38:15.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/LE1G-j-CUIw/hq720.jpg",
-      "videoId": "LE1G-j-CUIw",
-      "views": 1026378,
-      "video": true
-    },
-    {
-      "title": "YouTube Recap 2026 #YouTubePartner",
-      "link": "https://www.youtube.com/watch?v=0PFOp-3L1mE",
-      "source": "Marques Brownlee",
-      "category": "mobile",
-      "categories": [
-        "mobile"
-      ],
-      "publishedAt": "2026-12-01T15:13:28.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/0PFOp-3L1mE/hq720.jpg",
-      "videoId": "0PFOp-3L1mE",
-      "views": 708194,
-      "video": true
-    },
-    {
-      "title": "Even Local AI Isn’t Safe",
-      "link": "https://www.youtube.com/watch?v=44AdpH-4teM",
-      "source": "TechLinked",
-      "category": "tech",
-      "categories": [
-        "tech"
-      ],
-      "publishedAt": "2026-12-12T01:49:55.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/44AdpH-4teM/hq720.jpg",
-      "videoId": "44AdpH-4teM",
-      "views": 647893,
-      "video": true
-    },
-    {
-      "title": "What's With All The Outages?",
-      "link": "https://www.youtube.com/watch?v=wuY2I_Ll_iA",
-      "source": "TechLinked",
-      "category": "tech",
-      "categories": [
-        "tech"
-      ],
-      "publishedAt": "2026-12-15T01:19:49.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/wuY2I_Ll_iA/hq720.jpg",
-      "videoId": "wuY2I_Ll_iA",
-      "views": 638283,
-      "video": true
-    },
-    {
-      "title": "Jensen's worst month just got even worse...",
-      "link": "https://www.youtube.com/watch?v=gDui2Yjezmo",
-      "source": "Fireship",
-      "category": "programming",
-      "categories": [
-        "programming"
-      ],
-      "publishedAt": "2026-12-16T21:15:00.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/gDui2Yjezmo/hq720.jpg",
-      "videoId": "gDui2Yjezmo",
-      "views": 434090,
-      "video": true
-    },
-    {
-      "title": "Microsoft's ASP.net vulnerability: NemesIIS - Computerphile",
-      "link": "https://www.youtube.com/watch?v=Id6T3Bv5BKc",
-      "source": "Computerphile",
-      "category": "programming",
-      "categories": [
-        "programming"
-      ],
-      "publishedAt": "2026-12-10T19:59:25.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/Id6T3Bv5BKc/hq720.jpg",
-      "videoId": "Id6T3Bv5BKc",
-      "views": 342025,
-      "video": true
-    },
-    {
-      "title": "The Wells Fargo Banking Scandal",
-      "link": "https://www.youtube.com/watch?v=x30_deipx-w",
-      "source": "ColdFusion",
-      "category": "tech",
-      "categories": [
-        "tech"
-      ],
-      "publishedAt": "2026-12-16T16:16:22.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/x30_deipx-w/hq720.jpg",
-      "videoId": "x30_deipx-w",
-      "views": 276128,
+      "thumbnail": "https://i.ytimg.com/vi/jB7dhzsucMs/hq720.jpg",
+      "videoId": "jB7dhzsucMs",
+      "views": 1428883,
       "video": true
     },
     {
@@ -448,8 +268,615 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/FKPw0JcmFrE/hq720.jpg",
       "videoId": "FKPw0JcmFrE",
-      "views": 272245,
+      "views": 1421108,
       "video": true
+    },
+    {
+      "title": "Why Xbox is Dying",
+      "link": "https://www.youtube.com/watch?v=qV-JDd4V41k",
+      "source": "ColdFusion",
+      "category": "tech",
+      "categories": [
+        "tech"
+      ],
+      "publishedAt": "2026-11-28T12:38:43.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/qV-JDd4V41k/hq720.jpg",
+      "videoId": "qV-JDd4V41k",
+      "views": 1369964,
+      "video": true
+    },
+    {
+      "title": "Anthropic's mathematician is hiding his work from OpenAI...",
+      "link": "https://www.youtube.com/watch?v=UiZvk0CbId4",
+      "source": "Fireship",
+      "category": "programming",
+      "categories": [
+        "programming"
+      ],
+      "publishedAt": "2026-12-09T22:22:11.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/UiZvk0CbId4/hq720.jpg",
+      "videoId": "UiZvk0CbId4",
+      "views": 1328072,
+      "video": true
+    },
+    {
+      "title": "PHP's biggest defender just rebuilt his life's work in Rust...",
+      "link": "https://www.youtube.com/watch?v=ICptdNWO4S0",
+      "source": "Fireship",
+      "category": "programming",
+      "categories": [
+        "programming"
+      ],
+      "publishedAt": "2026-12-07T20:21:17.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/ICptdNWO4S0/hq720.jpg",
+      "videoId": "ICptdNWO4S0",
+      "views": 1211517,
+      "video": true
+    },
+    {
+      "title": "Something Strange is Going on With NVIDIA",
+      "link": "https://www.youtube.com/watch?v=UWvObtGg6Rk",
+      "source": "ColdFusion",
+      "category": "tech",
+      "categories": [
+        "tech"
+      ],
+      "publishedAt": "2026-11-25T16:27:29.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/UWvObtGg6Rk/hq720.jpg",
+      "videoId": "UWvObtGg6Rk",
+      "views": 1151699,
+      "video": true
+    },
+    {
+      "title": "I Cancelled Every Cloud Subscription",
+      "link": "https://www.youtube.com/watch?v=ERxntvNp4Kc",
+      "source": "Linus Tech Tips",
+      "category": "hardware",
+      "categories": [
+        "hardware"
+      ],
+      "publishedAt": "2026-12-14T18:49:22.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/ERxntvNp4Kc/hq720.jpg",
+      "videoId": "ERxntvNp4Kc",
+      "views": 1126703,
+      "video": true
+    },
+    {
+      "title": "I’ve Seen the Future and the Future is GOOD",
+      "link": "https://www.youtube.com/watch?v=LE1G-j-CUIw",
+      "source": "Linus Tech Tips",
+      "category": "hardware",
+      "categories": [
+        "hardware"
+      ],
+      "publishedAt": "2026-12-12T17:38:15.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/LE1G-j-CUIw/hq720.jpg",
+      "videoId": "LE1G-j-CUIw",
+      "views": 1030336,
+      "video": true
+    },
+    {
+      "title": "Jensen's worst month just got even worse...",
+      "link": "https://www.youtube.com/watch?v=gDui2Yjezmo",
+      "source": "Fireship",
+      "category": "programming",
+      "categories": [
+        "programming"
+      ],
+      "publishedAt": "2026-12-16T21:15:00.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/gDui2Yjezmo/hq720.jpg",
+      "videoId": "gDui2Yjezmo",
+      "views": 922840,
+      "video": true
+    },
+    {
+      "title": "YouTube Recap 2026 #YouTubePartner",
+      "link": "https://www.youtube.com/watch?v=0PFOp-3L1mE",
+      "source": "Marques Brownlee",
+      "category": "mobile",
+      "categories": [
+        "mobile"
+      ],
+      "publishedAt": "2026-12-01T15:13:28.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/0PFOp-3L1mE/hq720.jpg",
+      "videoId": "0PFOp-3L1mE",
+      "views": 709137,
+      "video": true
+    },
+    {
+      "title": "Even Local AI Isn’t Safe",
+      "link": "https://www.youtube.com/watch?v=44AdpH-4teM",
+      "source": "TechLinked",
+      "category": "tech",
+      "categories": [
+        "tech"
+      ],
+      "publishedAt": "2026-12-12T01:49:55.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/44AdpH-4teM/hq720.jpg",
+      "videoId": "44AdpH-4teM",
+      "views": 649391,
+      "video": true
+    },
+    {
+      "title": "What's With All The Outages?",
+      "link": "https://www.youtube.com/watch?v=wuY2I_Ll_iA",
+      "source": "TechLinked",
+      "category": "tech",
+      "categories": [
+        "tech"
+      ],
+      "publishedAt": "2026-12-15T01:19:49.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/wuY2I_Ll_iA/hq720.jpg",
+      "videoId": "wuY2I_Ll_iA",
+      "views": 648694,
+      "video": true
+    },
+    {
+      "title": "The Wells Fargo Banking Scandal",
+      "link": "https://www.youtube.com/watch?v=x30_deipx-w",
+      "source": "ColdFusion",
+      "category": "tech",
+      "categories": [
+        "tech"
+      ],
+      "publishedAt": "2026-12-16T16:16:22.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/x30_deipx-w/hq720.jpg",
+      "videoId": "x30_deipx-w",
+      "views": 399791,
+      "video": true
+    },
+    {
+      "title": "Microsoft's ASP.net vulnerability: NemesIIS - Computerphile",
+      "link": "https://www.youtube.com/watch?v=Id6T3Bv5BKc",
+      "source": "Computerphile",
+      "category": "programming",
+      "categories": [
+        "programming"
+      ],
+      "publishedAt": "2026-12-10T19:59:25.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/Id6T3Bv5BKc/hq720.jpg",
+      "videoId": "Id6T3Bv5BKc",
+      "views": 342673,
+      "video": true
+    },
+    {
+      "id": "b6f5d0f8235f",
+      "title": "Severance star officially joins Star Wars: Starfighter",
+      "link": "https://www.polygon.com/star-wars-starfighter-adam-scott-severance-ratchet/",
+      "description": "Severance star Adam Scott will voice Ratchet, a pragmatic former mining droid whose hidden tools may surprise audiences.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/star-wars-starfighter-ryan-gosling.jpeg",
+      "source": "Polygon",
+      "publishedAt": "2026-12-17T09:43:25.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Ryan Lambie",
+      "contentId": "b6f5d0f8235f"
+    },
+    {
+      "id": "ae85e8ca46ca",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "description": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-17T09:40:09.000Z",
+      "categories": [
+        "ai"
+      ],
+      "author": "Michelle Kim",
+      "contentId": "ae85e8ca46ca"
+    },
+    {
+      "id": "f3a2d2021289",
+      "title": "Kids' card details caught up in HyperJar payment processor breach",
+      "link": "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049",
+      "description": "Prepaid provider won't name affected partner or say how many customers were exposed",
+      "thumbnail": "https://image.theregister.com/?imageId=5317056&width=800",
+      "source": "The Register",
+      "publishedAt": "2026-12-17T09:30:00.000Z",
+      "categories": [
+        "hardware",
+        "cybersecurity",
+        "tech"
+      ],
+      "author": "Connor Jones",
+      "contentId": "f3a2d2021289"
+    },
+    {
+      "id": "a20d04e604c6",
+      "title": "Everything, Everywhere, All At Once AI: Europe’s Synthetic Company Future",
+      "link": "https://tech.eu/2026/12/17/everything-everywhere-all-at-once-ai-europes-synthetic-company-future/",
+      "description": "Imagine an office in London with around 20 employees, a finance director, a human resources department, a Slack channel full of office gossip and a business plan that has attracted millions of Euros i...",
+      "thumbnail": "https://cdn.tech.eu/uploads/2026/06/ceeaiindex2026-featured-829.png",
+      "source": "Tech.eu",
+      "publishedAt": "2026-12-17T09:30:00.000Z",
+      "categories": [
+        "ai",
+        "business",
+        "startups"
+      ],
+      "author": "Monty Munford",
+      "contentId": "a20d04e604c6"
+    },
+    {
+      "id": "755b8431fa07",
+      "title": "Belgian tech investment doubles to €1.13B",
+      "link": "https://tech.eu/2026/12/17/belgian-tech-investment-doubles-to-1-13b/",
+      "description": "Investment in Belgian tech companies doubled year-on-year in 2026 to a record €1.13bn, fuelled by investment in AI-enabled hardware and AI software application companies, a new report reveals.The Stat...",
+      "thumbnail": "https://cdn.tech.eu/uploads/2026/12/download-44-486-809.jpg",
+      "source": "Tech.eu",
+      "publishedAt": "2026-12-17T09:24:11.000Z",
+      "categories": [
+        "ai",
+        "programming",
+        "hardware"
+      ],
+      "author": "John Reynolds",
+      "contentId": "755b8431fa07"
+    },
+    {
+      "id": "5305cc29dec7",
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "link": "https://news.ycombinator.com/item?id=50933107",
+      "description": "",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-17T09:18:12.000Z",
+      "categories": [
+        "hardware",
+        "science",
+        "opensource"
+      ],
+      "author": "busssard",
+      "contentId": "5305cc29dec7"
+    },
+    {
+      "id": "6403d4b78306",
+      "title": "3 ‘Peanuts’ Comics That Made History",
+      "link": "https://www.polygon.com/3-peanuts-comics-that-made-history/",
+      "description": "Charles Schulz’s Peanuts is already a part of American history, but these three comics actually made history",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/images-3.jpeg",
+      "source": "Polygon",
+      "publishedAt": "2026-12-17T09:00:17.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Brian VanHooker",
+      "contentId": "6403d4b78306"
+    },
+    {
+      "id": "bd034dfde9fe",
+      "title": "OAASIS raises €4.5M to scale AI-native supply chain planning",
+      "link": "https://tech.eu/2026/12/17/oaasis-raises-eur45m-to-scale-ai-native-supply-chain-planning/",
+      "description": "OAASIS, a provider of AI-native supplychain planning software, has raised €4.5 million in follow-on funding from HGTInvest to further develop its technology and accelerate its expansion acrossEurope a...",
+      "thumbnail": "https://cdn.tech.eu/uploads/2026/12/oaasis-featured-249.png",
+      "source": "Tech.eu",
+      "publishedAt": "2026-12-17T08:58:10.000Z",
+      "categories": [
+        "ai",
+        "programming",
+        "startups"
+      ],
+      "author": "Tamara Djurickovic",
+      "contentId": "bd034dfde9fe"
+    },
+    {
+      "id": "2b8272728e8f",
+      "title": "Algodin raises €1.68M to secure batteries and get more energy from the same cells",
+      "link": "https://tech.eu/2026/12/17/algodin-raises-dkk-125m-to-secure-batteries-and-get-more-energy-from-the-same-cells/",
+      "description": "Danish startup Algodin has raised €1.68 million (DKK 12.5 million) from PSV Hafnium and angel investors Kasper Andersen and Ehsanullah Ekhlas. It developed a battery management system (BMS) which is d...",
+      "thumbnail": "https://cdn.tech.eu/uploads/2026/12/untitled-design-50-869.png",
+      "source": "Tech.eu",
+      "publishedAt": "2026-12-17T08:24:36.000Z",
+      "categories": [
+        "startups"
+      ],
+      "author": "Cate Lawrence",
+      "contentId": "2b8272728e8f"
+    },
+    {
+      "id": "141627e02de9",
+      "title": "Our buildings have grown uglier",
+      "link": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
+      "description": "44 points · 28 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-17T08:09:41.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "ersinesen",
+      "contentId": "141627e02de9"
+    },
+    {
+      "id": "59ef43ee9384",
+      "title": "'Avengers: Doomsday' Post-Credits Scene Officially Sets Up 'Avengers: Secret Wars'",
+      "link": "https://www.polygon.com/avengers-doomsday-post-credits-scene-avengers-secret-wars/",
+      "description": "Avengers: Doomsday has a post-credits scene and a Patrick Stewart tribute. Here’s what to know and how the scene sets up Avengers: Secret Wars.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-doctor-doom.jpeg",
+      "source": "Polygon",
+      "publishedAt": "2026-12-17T07:00:17.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Maria Loreto",
+      "contentId": "59ef43ee9384"
+    },
+    {
+      "id": "a06fb1564f92",
+      "title": "Home Depot Promo Codes: 30% Off in December 2026",
+      "link": "https://www.wired.com/story/home-depot-promo-code/",
+      "description": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
+      "thumbnail": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
+      "source": "Wired",
+      "publishedAt": "2026-12-17T06:00:00.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "Molly Higgins",
+      "contentId": "a06fb1564f92"
+    },
+    {
+      "id": "4abd38b20579",
+      "title": "Pura Promo Codes: $20 Off December 2026",
+      "link": "https://www.wired.com/story/pura-promo-code/",
+      "description": "Enhance your home's ambiance for less with active Pura promo codes. Find savings on smart diffusers, exclusive scents, and subscribe & save offers.",
+      "thumbnail": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
+      "source": "Wired",
+      "publishedAt": "2026-12-17T06:00:00.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "Louryn Strampe",
+      "contentId": "4abd38b20579"
+    },
+    {
+      "id": "1f6c5d858148",
+      "title": "Dermstore Coupons: 25% Off for December 2026",
+      "link": "https://www.wired.com/story/dermstore-promo-code/",
+      "description": "Score major savings on premium skincare, hair care, and cosmetics with these verified Dermstore discount codes and rewards offers.",
+      "thumbnail": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7b/master/pass/WIRED-Coupons-R2_6.png",
+      "source": "Wired",
+      "publishedAt": "2026-12-17T06:00:00.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "Boutayna Chokrane",
+      "contentId": "1f6c5d858148"
+    },
+    {
+      "id": "ccc570e6e022",
+      "title": "ABT Promo Codes & Discounts for December 2026",
+      "link": "https://www.wired.com/story/abt-promo-code/",
+      "description": "Learn how to maximize your savings on major appliances, electronics, and mattresses using verified ABT discount codes, rebates, and special coupons, and save up to $1,200 in December 2026.",
+      "thumbnail": "https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png",
+      "source": "Wired",
+      "publishedAt": "2026-12-17T06:00:00.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "Louryn Strampe",
+      "contentId": "ccc570e6e022"
+    },
+    {
+      "id": "1d2e8521c9a7",
+      "title": "Reflections on xkcd's “Internet Friends”",
+      "link": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+      "description": "131 points · 69 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-17T05:55:27.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "standingpad",
+      "contentId": "1d2e8521c9a7"
+    },
+    {
+      "id": "a424d72a9e68",
+      "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+      "description": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
+      "thumbnail": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg?w=2048&h=2048&fit=clip",
+      "source": "NASA Breaking News",
+      "publishedAt": "2026-12-17T05:05:00.000Z",
+      "categories": [
+        "science"
+      ],
+      "author": null,
+      "contentId": "a424d72a9e68"
+    },
+    {
+      "id": "f6bcb487265c",
+      "title": "Terra’s Parting Shot",
+      "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+      "description": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
+      "thumbnail": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra%E2%80%99s-parting-shot/terrafirstlast_tmo_20000224.jpg",
+      "source": "NASA Breaking News",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "categories": [
+        "science"
+      ],
+      "author": null,
+      "contentId": "f6bcb487265c"
+    },
+    {
+      "id": "1602d01abd2f",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "description": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "thumbnail": "https://techcrunch.com/wp-content/uploads/2026/08/GettyImages-2259021916.jpg?w=1024",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-17T04:53:24.000Z",
+      "categories": [
+        "ai",
+        "startups",
+        "business"
+      ],
+      "author": "Kate Park",
+      "contentId": "1602d01abd2f"
+    },
+    {
+      "id": "09d7dbc54986",
+      "title": "Redis recovering after attackers creamed creds, boosted backups",
+      "link": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
+      "description": "Database outfit confident this didn’t escalate to a supply chain attack",
+      "thumbnail": "https://image.theregister.com/?imageId=1624827&width=800",
+      "source": "The Register",
+      "publishedAt": "2026-12-17T03:56:04.000Z",
+      "categories": [
+        "programming",
+        "tech"
+      ],
+      "author": "Simon Sharwood",
+      "contentId": "09d7dbc54986"
+    },
+    {
+      "id": "79402564d2b4",
+      "title": "US Senate approves ban on cars made by Chinese automakers",
+      "link": "https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers/",
+      "description": "The Senate has approved the Connected Vehicle Security Act of 2026, less than a week after the House had voted to pass its version.",
+      "thumbnail": "https://www.engadget.com/img/gallery/senate-approves-ban-on-cars-made-by-chinese-automakers/l-intro-1797478794.jpg",
+      "source": "Engadget",
+      "publishedAt": "2026-12-17T03:41:54.000Z",
+      "categories": [
+        "cybersecurity",
+        "tech"
+      ],
+      "author": "staff@engadget.com (Mariella Moon)",
+      "contentId": "79402564d2b4"
+    },
+    {
+      "id": "223e8616e122",
+      "title": "Gemini agent is widely rolling out in 4 countries for free",
+      "link": "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
+      "description": "Following the announcement on Monday , the new Gemini agent is seeing wide availability in Australia, Canada, South Korea, and the US for all users. more…",
+      "thumbnail": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Gemini-agent-cover-2.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-17T03:34:28.000Z",
+      "categories": [
+        "ai",
+        "hardware"
+      ],
+      "author": "9to5Google",
+      "contentId": "223e8616e122"
+    },
+    {
+      "id": "f22f5ff953cd",
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+      "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "description": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
+      "source": "BBC Technology",
+      "publishedAt": "2026-12-17T03:28:01.000Z",
+      "categories": [
+        "ai",
+        "cybersecurity",
+        "tech"
+      ],
+      "author": null,
+      "contentId": "f22f5ff953cd"
+    },
+    {
+      "id": "043045d6073a",
+      "title": "'Avengers: Doomsday' May Not Have Been Patrick Stewart’s Final Role After All",
+      "link": "https://www.polygon.com/avengers-doomsday-may-not-have-been-patrick-stewarts-final-role-after-all/",
+      "description": "While PAtrick Stewart's final role has widely been reported as being Professor X in Avenders: Doomsday, it's actually in Ted: The Animated Series",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/patrick-stewart-1-121526-9a4ef8d176b04d2a9df56049ef5ece40.jpg",
+      "source": "Polygon",
+      "publishedAt": "2026-12-17T03:00:27.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Brian VanHooker",
+      "contentId": "043045d6073a"
+    },
+    {
+      "id": "3b7b64c0a2c0",
+      "title": "Meta's Muse Video 2 overtakes Google as the highest scoring AI video model globally, offering 30-second clips for $2.40",
+      "link": "https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40",
+      "description": "The social networking and advertising giant Meta today introduced Muse Video 2 and Muse Image 2, a pair of generative AI models that give businesses and independent filmmakers alike the ability to turn a photograph, a sketch or even a rough computer animation into as much as 30 seconds of video, com",
+      "thumbnail": "https://images.ctfassets.net/jdtwqhzvc2n1/1Egi4wfjjVMzCPGzwMsjZO/0b20b205bf4e8dee65e859fe9ba73404/Plush_filmmaker_filming_a_bay_sunrise.png?w=1200&q=80",
+      "source": "VentureBeat",
+      "publishedAt": "2026-12-17T02:57:26.000Z",
+      "categories": [
+        "ai"
+      ],
+      "author": "carl.franzen@venturebeat.com (Carl Franzen)",
+      "contentId": "3b7b64c0a2c0"
+    },
+    {
+      "id": "2d47c09ec25e",
+      "title": "Apple inks $8.5B deal with Micron to buy its American-made memory chips",
+      "link": "https://siliconangle.com/2026/12/16/apple-inks-8-5b-deal-with-micron-to-buy-its-american-made-memory-chips/",
+      "description": "Apple Inc. has locked down its supply of essential memory chips for the foreseeable future, inking an $8.5 billion deal with the semiconductor firm Micron Technology Inc. to procure them from its U.S. factory. The deal will see Micron manufacture specialized memory chips for Apple’s cellular modems",
+      "thumbnail": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-17-09-15-59.png",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-17T02:23:52.000Z",
+      "categories": [
+        "hardware",
+        "tech"
+      ],
+      "author": "Mike Wheatley",
+      "contentId": "2d47c09ec25e"
+    },
+    {
+      "id": "eb887cb657e3",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "description": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
+      "source": "BBC Technology",
+      "publishedAt": "2026-12-17T02:23:09.000Z",
+      "categories": [
+        "hardware",
+        "tech"
+      ],
+      "author": null,
+      "contentId": "eb887cb657e3"
+    },
+    {
+      "id": "296a8e4acdad",
+      "title": "A woman buried in France 23k years ago carried Siberian DNA",
+      "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+      "description": "86 points · 31 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-17T01:49:38.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "zeristor",
+      "contentId": "296a8e4acdad"
+    },
+    {
+      "id": "46822bbb613e",
+      "title": "The Justice Department was targeted in an AI-powered cyberattack",
+      "link": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/",
+      "description": "The Department of Justice has confirmed that it suffered a breach affecting a 'legacy system that was being decommissioned.'",
+      "thumbnail": "https://www.engadget.com/img/gallery/the-justice-department-was-targeted-in-an-ai-powered-cyberattack/l-intro-1797471313.jpg",
+      "source": "Engadget",
+      "publishedAt": "2026-12-17T01:39:32.000Z",
+      "categories": [
+        "ai",
+        "cybersecurity",
+        "tech"
+      ],
+      "author": "staff@engadget.com (Mariella Moon)",
+      "contentId": "46822bbb613e"
     },
     {
       "id": "5a3af3f8f62a",
@@ -511,6 +938,20 @@
       ],
       "author": null,
       "contentId": "79b4c1af71d8"
+    },
+    {
+      "id": "8413eb71c88f",
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "link": "https://www.pgbouncer.org/changelog.html",
+      "description": "186 points · 35 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-17T01:12:08.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "wondersky",
+      "contentId": "8413eb71c88f"
     },
     {
       "id": "22d8697da467",
@@ -691,7 +1132,7 @@
       "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
       "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
       "description": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c796/live/4e192ea0-f9eb-11f1-857b-116d6e26972c.jpg",
       "source": "BBC Technology",
       "publishedAt": "2026-12-17T00:18:13.000Z",
       "categories": [
@@ -737,7 +1178,7 @@
       "id": "b5bd8a025f35",
       "title": "Linux privilege escalation on every kernel from v4.20",
       "link": "https://seclists.org/oss-sec/2026/q4/1214",
-      "description": "60 points · 10 comments",
+      "description": "410 points · 151 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-17T00:04:32.000Z",
@@ -750,9 +1191,9 @@
     },
     {
       "id": "a60a9a51485c",
-      "title": "AI filmmaking startup Koyal bags $3.35M in seed funding to turn scripts into feature-length films",
+      "title": "AI filmmaking startup Koyal to turn scripts into feature-length films",
       "link": "https://siliconangle.com/2026/12/16/ai-filmmaking-startup-koyal-bags-3-35m-in-seed-funding-to-turn-scripts-into-feature-length-films/",
-      "description": "Most filmmakers will scoff at the idea of using artificial intelligence tools to bring their ideas to life, but if a startup called Koyal.ai Inc. has its way, that perception will soon start to change. The San Francisco-based firm has just raised $3.35 million in funding to coincide with the launch",
+      "description": "Most filmmakers will scoff at the idea of using artificial intelligence tools to bring their ideas to life, but if a startup called Koyal.ai Inc. has its way, that perception will soon start to change. Generative AI tools have already become staples in other forms of creativity, being used to create",
       "thumbnail": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-14-08-12-55.png",
       "source": "SiliconANGLE",
       "publishedAt": "2026-12-17T00:00:54.000Z",
@@ -763,34 +1204,6 @@
       ],
       "author": "Mike Wheatley",
       "contentId": "a60a9a51485c"
-    },
-    {
-      "id": "cebbe3410886",
-      "title": "Canada's Bill C-22 has received royal assent",
-      "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
-      "description": "33 points · 4 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-16T23:47:06.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "ejj28",
-      "contentId": "cebbe3410886"
-    },
-    {
-      "id": "62e74e333cd0",
-      "title": "CU scientists discover first new land mammal from the US in 8 decades",
-      "link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
-      "description": "32 points · 3 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-16T23:45:36.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "caminanteblanco",
-      "contentId": "62e74e333cd0"
     },
     {
       "id": "be6fe6c04a90",
@@ -808,7 +1221,7 @@
     },
     {
       "id": "3d0c313841b4",
-      "title": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
       "link": "https://news.ycombinator.com/item?id=50927980",
       "description": "",
       "thumbnail": null,
@@ -885,21 +1298,6 @@
       "contentId": "06ab1c8db348"
     },
     {
-      "id": "ae943c8f3d36",
-      "title": "I don't want your goddamn Claude output",
-      "link": "https://news.ycombinator.com/item?id=50927814",
-      "description": "",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-16T23:28:40.000Z",
-      "categories": [
-        "ai",
-        "programming"
-      ],
-      "author": "pupppet",
-      "contentId": "ae943c8f3d36"
-    },
-    {
       "id": "ef4f50e30abf",
       "title": "Adam Scott Lands Voice Over Role for Droid in Star Wars: Starfighter",
       "link": "https://www.ign.com/articles/adam-scott-lands-voice-over-role-for-droid-in-star-wars-starfighter",
@@ -974,13 +1372,14 @@
       "id": "7ae2946bb0aa",
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
       "link": "https://wisdomtable.ai/",
-      "description": "93 points · 19 comments",
+      "description": "",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-16T23:02:25.000Z",
       "categories": [
         "ai",
-        "programming"
+        "hardware",
+        "mobile"
       ],
       "author": "pmandelstein",
       "contentId": "7ae2946bb0aa"
@@ -1031,7 +1430,7 @@
     },
     {
       "id": "ba6355a43ad8",
-      "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+      "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
       "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
       "description": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
       "thumbnail": "https://techcrunch.com/wp-content/uploads/2018/09/fullsizeoutput_5.jpeg?resize=1200,1108",
@@ -1205,6 +1604,20 @@
       ],
       "author": "Brandon Vigliarolo",
       "contentId": "c32e81e0c05c"
+    },
+    {
+      "id": "c9db9385ff1f",
+      "title": "Windscribe Is Leaving Canada",
+      "link": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "description": "438 points · 67 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-16T22:05:48.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "sdko",
+      "contentId": "c9db9385ff1f"
     },
     {
       "id": "e0ac5980a4bd",
@@ -1383,20 +1796,6 @@
       "contentId": "cf0503e3055f"
     },
     {
-      "id": "40e6915f487a",
-      "title": "How to complete 'Bubbling Respite' in Path of Exile 2",
-      "link": "https://www.polygon.com/path-of-exile-2-poe-bubbling-respite-cauldron-keeper-act-3/",
-      "description": "Learn how to complete the \"Bubbling Respite\" quest in Path of Exile 2, how to find mushrooms on the Apex of Filth map, and the rewards you'll receive.",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/poe2_guide_bubbling_lead.jpg",
-      "source": "Polygon",
-      "publishedAt": "2026-12-16T21:22:20.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Paulo Kawanishi",
-      "contentId": "40e6915f487a"
-    },
-    {
       "id": "48acfc70cd95",
       "title": "Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments",
       "link": "https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155",
@@ -1409,20 +1808,6 @@
       ],
       "author": "Tobias Mann",
       "contentId": "48acfc70cd95"
-    },
-    {
-      "id": "f2e188c6c7f3",
-      "title": "10 'Calvin and Hobbes' Snowman Comics That Turn a Snow Day Into a Horror Movie",
-      "link": "https://www.polygon.com/calvin-and-hobbes-best-winter-snowman-comics/",
-      "description": "Bill Watterson's Calvin and Hobbes comic strip featured a recurring series where Calvin made disturbing snowman scultures. These are the best ones.",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/its-a-magical-world.jpg",
-      "source": "Polygon",
-      "publishedAt": "2026-12-16T21:21:18.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Brian VanHooker",
-      "contentId": "f2e188c6c7f3"
     },
     {
       "id": "4494dbe0692a",
@@ -1519,7 +1904,7 @@
       "id": "c958c4d0f87e",
       "title": "State AGs say they don’t need new laws to rein in frontier AI",
       "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "description": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "description": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
       "thumbnail": "https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692",
       "source": "TechCrunch",
       "publishedAt": "2026-12-16T20:48:54.000Z",
@@ -1700,7 +2085,7 @@
       "id": "a71bd5054116",
       "title": "Muse Ember 1.1",
       "link": "https://dev.meta.ai/models/muse-ember",
-      "description": "122 points · 50 comments",
+      "description": "184 points · 81 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-16T20:31:53.000Z",
@@ -1741,7 +2126,7 @@
     },
     {
       "id": "5e0b7e04deaf",
-      "title": "This AI Agent Can Build and Run Your Business in Under an Hour. It’s Strangely Addictive",
+      "title": "This AI Agent Can Build and Run Your Business in Under an Hour",
       "link": "https://www.cnet.com/tech/services-and-software/ai-agent-build-run-your-business-under-an-hour/",
       "description": "Towers AI sets you up with an “office,” AI workers and everything you need to run a real small business in a metaverse-esque space.",
       "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/image_57f78f.png",
@@ -1784,20 +2169,6 @@
       ],
       "author": "Stevie Bonifield",
       "contentId": "db2658559943"
-    },
-    {
-      "id": "32bab25a7100",
-      "title": "The truth behind The Odyssey's stunts",
-      "link": "https://www.polygon.com/video/the-truth-behind-the-odyssey-s-stunts/",
-      "description": "Matt Damon and John Leguizamo reveal what it really took to pull off The Odyssey's most memorable moments.#TheOdyssey #MattDamon #JohnLeguizamo #ChristopherNolan",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-truth-behind-the-odyssey-s-stunts.png",
-      "source": "Polygon",
-      "publishedAt": "2026-12-16T20:21:08.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Terry Terrones",
-      "contentId": "32bab25a7100"
     },
     {
       "id": "7bb8044e0335",
@@ -1847,7 +2218,7 @@
       "id": "05865f2fd7b5",
       "title": "Gemini Live 1 and Gemini Live Duplex 1",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "description": "226 points · 91 comments",
+      "description": "310 points · 118 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-16T20:07:25.000Z",
@@ -1875,20 +2246,6 @@
       "contentId": "5341db90a6b1"
     },
     {
-      "id": "2a4a9d6f3a67",
-      "title": "GOTY 2027 Is Already Looking Seriously Competitive",
-      "link": "https://www.polygon.com/goty-2027-game-awards-preview/",
-      "description": "The Game Awards 2027 will see serious Game of the Year competition from games like Final Fantasy 7 Revelation and God of War Laufey",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/tga26_closeup_textless.jpg",
-      "source": "Polygon",
-      "publishedAt": "2026-12-16T20:00:17.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Oli Welsh",
-      "contentId": "2a4a9d6f3a67"
-    },
-    {
       "id": "f5a7bd13723f",
       "title": "Toronto passes 1-year ban on AI data centers following concerns about electricity bills, noise, among others",
       "link": "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium",
@@ -1905,9 +2262,9 @@
     },
     {
       "id": "5f3d43427512",
-      "title": "Own Your Phone Initiative",
+      "title": "Own Your Phone",
       "link": "https://www.ownyourphone.org/",
-      "description": "678 points · 222 comments",
+      "description": "1218 points · 321 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-16T19:58:25.000Z",
@@ -1921,7 +2278,7 @@
       "id": "a495c873ee90",
       "title": "Upcoming Critical PHP Security Release",
       "link": "https://www.php.net/archive/2026.php",
-      "description": "105 points · 64 comments",
+      "description": "272 points · 159 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-16T19:56:01.000Z",
@@ -1936,7 +2293,7 @@
       "id": "0ec7b7a90b01",
       "title": "Xorg-Server 26.1.0",
       "link": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
-      "description": "138 points · 50 comments",
+      "description": "185 points · 106 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-16T19:55:58.000Z",
@@ -2066,20 +2423,6 @@
       "contentId": "451498eeee35"
     },
     {
-      "id": "1cd70642b239",
-      "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
-      "link": "https://github.com/ClickHouse/ClickHouse/pull/140426",
-      "description": "43 points · 22 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-16T19:34:37.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "tosh",
-      "contentId": "1cd70642b239"
-    },
-    {
       "id": "795986ca4e86",
       "title": "Spotify offers 15 more hours of Audiobooks+ per month with new add-on",
       "link": "https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/",
@@ -2097,7 +2440,7 @@
       "id": "b3f891b7a46d",
       "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
       "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-      "description": "323 points · 94 comments",
+      "description": "467 points · 127 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-16T19:19:40.000Z",
@@ -2121,21 +2464,6 @@
       ],
       "author": "Ryan Christoffel",
       "contentId": "c412bce9ace7"
-    },
-    {
-      "id": "c2d84007833d",
-      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-      "link": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "description": "129 points · 88 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-16T19:15:05.000Z",
-      "categories": [
-        "ai",
-        "programming"
-      ],
-      "author": "throwway262515",
-      "contentId": "c2d84007833d"
     },
     {
       "id": "c819d0ec6775",
@@ -2182,20 +2510,6 @@
       ],
       "author": "Lawrence Abrams",
       "contentId": "b8d645fae336"
-    },
-    {
-      "id": "9d4497b24d3e",
-      "title": "The end of Anna's Archive",
-      "link": "https://annas-archive.gl/",
-      "description": "2327 points · 552 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-16T18:58:40.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "jarboot",
-      "contentId": "9d4497b24d3e"
     },
     {
       "id": "70e35e507419",
@@ -2469,21 +2783,6 @@
       "contentId": "5f8319559fd4"
     },
     {
-      "id": "db43181a3d67",
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "description": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-      "thumbnail": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-16T17:39:53.000Z",
-      "categories": [
-        "ai",
-        "startups"
-      ],
-      "author": "Sarah Perez",
-      "contentId": "db43181a3d67"
-    },
-    {
       "id": "496182feac95",
       "title": "Hygon unveils 290-billion-transistor AI accelerator, claims up to 70% of the performance of GB300 at the cost of efficiency",
       "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations",
@@ -2649,21 +2948,6 @@
       ],
       "author": "TNS Staff",
       "contentId": "a1e61d998d83"
-    },
-    {
-      "id": "108836d15cfc",
-      "title": "Claude has a new way to give you fewer logins to remember",
-      "link": "https://9to5mac.com/2026/12/16/sign-in-with-claude-apps-websites-plugins/",
-      "description": "Anthropic just announced Sign in with Claude, a new login option for third-party plugins, apps, and websites. more…",
-      "thumbnail": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/sign-in-with-claude-plugins.png?w=1600",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-16T16:59:25.000Z",
-      "categories": [
-        "ai",
-        "hardware"
-      ],
-      "author": "Zac Hall",
-      "contentId": "108836d15cfc"
     },
     {
       "id": "8f368a1d38a4",
@@ -2847,20 +3131,6 @@
       "contentId": "d3f1ac54052a"
     },
     {
-      "id": "0ca43c7616bf",
-      "title": "IT performance in 2027 will take more than faster ticket resolution to measure",
-      "link": "https://venturebeat.com/security/it-performance-in-2027-will-take-more-than-faster-ticket-resolution-to-measure",
-      "description": "Presented by JumpCloud Read more",
-      "thumbnail": "https://images.ctfassets.net/jdtwqhzvc2n1/14wZ2xzYnlbo4867Hskp0h/23f08626b50e67ca4c07d9b509e6da01/article-thumbnail__3_.png?w=1200&q=80",
-      "source": "VentureBeat",
-      "publishedAt": "2026-12-16T16:00:00.000Z",
-      "categories": [
-        "ai"
-      ],
-      "author": "Rajat Bhargava, JumpCloud",
-      "contentId": "0ca43c7616bf"
-    },
-    {
       "id": "0c19e254b404",
       "title": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours",
       "link": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours",
@@ -2874,6 +3144,20 @@
       ],
       "author": "carl.franzen@venturebeat.com (Carl Franzen)",
       "contentId": "0c19e254b404"
+    },
+    {
+      "id": "0ca43c7616bf",
+      "title": "IT performance in 2027 will take more than faster ticket resolution to measure",
+      "link": "https://venturebeat.com/security/it-performance-in-2027-will-take-more-than-faster-ticket-resolution-to-measure",
+      "description": "Presented by JumpCloud Read more",
+      "thumbnail": "https://images.ctfassets.net/jdtwqhzvc2n1/14wZ2xzYnlbo4867Hskp0h/23f08626b50e67ca4c07d9b509e6da01/article-thumbnail__3_.png?w=1200&q=80",
+      "source": "VentureBeat",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "categories": [
+        "ai"
+      ],
+      "author": "Rajat Bhargava, JumpCloud",
+      "contentId": "0ca43c7616bf"
     },
     {
       "id": "1636ef371526",
@@ -3041,22 +3325,6 @@
       "contentId": "73b51bab11b0"
     },
     {
-      "id": "3ef692ce5667",
-      "title": "British AI firm Macrocosmos trains 30B-parameter model using only off-peak GPU capacity",
-      "link": "https://siliconangle.com/2026/12/16/british-ai-firm-macrocosmos-trains-30b-parameter-model-using-only-off-peak-gpu-capacity/",
-      "description": "European decentralized artificial intelligence research lab Macrocosmos Ltd. announced today that it collaborated with AI cloud company Verda Cloud Oy on a pilot to train a 30-billion-parameter AI model using only Verda’s idle off-peak capacity. Verda is a neocloud based in Helsinki, Finland, offeri",
-      "thumbnail": "https://images.siliconangle.com/blogs.dir/1/files/2024/10/Designer-4.jpeg",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-12-16T15:00:25.000Z",
-      "categories": [
-        "ai",
-        "hardware",
-        "cloud"
-      ],
-      "author": "Kyt Dotson",
-      "contentId": "3ef692ce5667"
-    },
-    {
       "id": "d258602b7fee",
       "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
       "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
@@ -3144,21 +3412,6 @@
       ],
       "author": "Richard Speed",
       "contentId": "031863304cc9"
-    },
-    {
-      "id": "eb887cb657e3",
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "description": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
-      "source": "BBC Technology",
-      "publishedAt": "2026-12-16T14:30:12.000Z",
-      "categories": [
-        "hardware",
-        "tech"
-      ],
-      "author": null,
-      "contentId": "eb887cb657e3"
     },
     {
       "id": "d9552466356e",
@@ -3278,22 +3531,6 @@
       "contentId": "a4033fb4e261"
     },
     {
-      "id": "10317317b6cb",
-      "title": "My Favorite Weird Game Handheld Got a Price Drop. What’s Next for the Playdate?",
-      "link": "https://www.cnet.com/tech/gaming/my-favorite-little-weird-game-handheld-got-a-price-drop-whats-next-for-playdate/",
-      "description": "The Panic Playdate is back to $199 with free shipping. I talked to Panic’s co-founder about what’s on deck.",
-      "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/199-wide.png",
-      "source": "CNET",
-      "publishedAt": "2026-12-16T14:00:00.000Z",
-      "categories": [
-        "startups",
-        "gaming",
-        "tech"
-      ],
-      "author": "Scott Stein",
-      "contentId": "10317317b6cb"
-    },
-    {
       "id": "fbc7d270790a",
       "title": "Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA",
       "link": "https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/",
@@ -3337,236 +3574,6 @@
       ],
       "author": "MIT Technology Review Insights",
       "contentId": "e5d3209b7348"
-    },
-    {
-      "id": "c9ab98e32c66",
-      "title": "Meta rolls out 'first phase' of new safety features following its multibillion-dollar legal settlement",
-      "link": "https://www.engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement/",
-      "description": "The measures include algorithm controls for teens and reminders to \"consider taking a break.\"",
-      "thumbnail": "https://www.engadget.com/img/gallery/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement/l-intro-1797377819.jpg",
-      "source": "Engadget",
-      "publishedAt": "2026-12-16T13:30:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "staff@engadget.com (Karissa Bell)",
-      "contentId": "c9ab98e32c66"
-    },
-    {
-      "id": "8b93f40c120b",
-      "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
-      "link": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
-      "description": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he has helped build and maintain complex sys",
-      "thumbnail": "https://www.nasa.gov/wp-content/uploads/2026/12/s26-015-micah-jones.jpg?w=2048",
-      "source": "NASA Breaking News",
-      "publishedAt": "2026-12-16T13:16:11.000Z",
-      "categories": [
-        "science"
-      ],
-      "author": "Bo Black",
-      "contentId": "8b93f40c120b"
-    },
-    {
-      "id": "7b440cea8cff",
-      "title": "NHS board's 5-character password minimum earns it a £103k telling off",
-      "link": "https://www.theregister.com/cyber-crime/2026/12/16/nhs-boards-5-character-password-minimum-earns-it-a-103k-telling-off/5317017",
-      "description": "No MFA, poor monitoring, and 4.7TB of data gone proved too much for even the ICO, usually shy about fining public sector orgs",
-      "thumbnail": "https://image.theregister.com/?imageId=5314908&width=800",
-      "source": "The Register",
-      "publishedAt": "2026-12-16T13:15:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Connor Jones",
-      "contentId": "7b440cea8cff"
-    },
-    {
-      "id": "645d158e9d52",
-      "title": "Samsung Galaxy phones can transcribe your calls, but where does that data go?",
-      "link": "https://www.engadget.com/2342169/samsung-galaxy-transcribe-phone-calls-where-data-goes/",
-      "description": "Samsung's call transcription can send your call data to Samsung's cloud, depending on your settings. Here's what happens to it and what you can do about it.",
-      "thumbnail": "https://www.engadget.com/img/gallery/samsung-galaxy-phones-can-transcribe-your-calls-but-where-does-that-data-go/l-intro-1796917087.jpg",
-      "source": "Engadget",
-      "publishedAt": "2026-12-16T13:15:00.000Z",
-      "categories": [
-        "cloud",
-        "tech"
-      ],
-      "author": "staff@engadget.com (Jack Peachey)",
-      "contentId": "645d158e9d52"
-    },
-    {
-      "id": "bb7640935a5d",
-      "title": "SK Hynix eyes up to $3.1 billion for its first Japanese chip packaging plant and R&D hub",
-      "link": "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns",
-      "description": "SK hynix reportedly intends to build a back-end plant in Japan, perhaps to develop next-generation advanced memory packaging technologies.",
-      "thumbnail": "https://cdn.mos.cms.futurecdn.net/9ohrPiR5R3bg9CdudYBDjE-1920-80.jpg",
-      "source": "Tom's Hardware",
-      "publishedAt": "2026-12-16T13:10:00.000Z",
-      "categories": [
-        "hardware"
-      ],
-      "author": "Anton Shilov",
-      "contentId": "bb7640935a5d"
-    },
-    {
-      "id": "ed8e03649ba4",
-      "title": "Stormcraft PC releases its latest Aether range of gaming PCs with a floating glass panoramic case",
-      "link": "https://www.tomshardware.com/desktops/gaming-pcs/stormcraft-pc-releases-its-latest-aether-range-of-gaming-pcs-with-a-floating-glass-panoramic-case-intel-and-amd-variants-available-with-nvidia-or-radeon-gpus",
-      "description": "Stormcraft PC's latest range of Aether PCs features a panoramic floating glass case.",
-      "thumbnail": "https://cdn.mos.cms.futurecdn.net/ykDKM3SvdYHEdzEUv8sCHJ-1920-80.jpg",
-      "source": "Tom's Hardware",
-      "publishedAt": "2026-12-16T13:09:07.000Z",
-      "categories": [
-        "gaming",
-        "hardware"
-      ],
-      "author": "Stewart Bendle",
-      "contentId": "ed8e03649ba4"
-    },
-    {
-      "id": "b1c23290e0d8",
-      "title": "NASA’s Hubble Catches an Exploding Star",
-      "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
-      "description": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
-      "thumbnail": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/supernovae/Hubble_SN2023ONO_v2_final.jpg?w=512&h=452&fit=clip",
-      "source": "NASA Breaking News",
-      "publishedAt": "2026-12-16T13:06:22.000Z",
-      "categories": [
-        "science"
-      ],
-      "author": null,
-      "contentId": "b1c23290e0d8"
-    },
-    {
-      "id": "795c2344da19",
-      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-      "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-      "description": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
-      "thumbnail": "https://www.bleepstatic.com/content/hl-images/2026/12/15/web-browser-windows-attack.jpg",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-16T13:01:09.000Z",
-      "categories": [
-        "cybersecurity"
-      ],
-      "author": "BleepingComputer",
-      "contentId": "795c2344da19"
-    },
-    {
-      "id": "466db88afb32",
-      "title": "Making data security an advantage in the AI era",
-      "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "description": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to m",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Capital-One-Software-social-card-1-v2.png?resize=1200,600",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-16T13:00:00.000Z",
-      "categories": [
-        "ai",
-        "cybersecurity",
-        "science"
-      ],
-      "author": "MIT Technology Review Insights",
-      "contentId": "466db88afb32"
-    },
-    {
-      "id": "52b73c32d58d",
-      "title": "Scientists make healthier bread using an ingredient we usually throw away",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214013837.htm",
-      "description": "A research team led by Professor Zhou Weibiao from the Department of Food Science and Technology at the NUS Faculty of Science has shown that compounds extracted from red dragon fruit peel can be incorporated into bread to increase antioxidant activity and slow starch digestion, offering a potential",
-      "thumbnail": "https://www.sciencedaily.com/images/1920/dragon-fruit-and-artisanal-bread.webp",
-      "source": "Science Daily",
-      "publishedAt": "2026-12-16T12:50:50.000Z",
-      "categories": [
-        "science"
-      ],
-      "author": null,
-      "contentId": "52b73c32d58d"
-    },
-    {
-      "id": "6c5f49448ca8",
-      "title": "Jensen Huang admits to more affairs with foreign during Intelligence Committee hearing",
-      "link": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-admits-to-more-affairs-with-foreign-women-during-intelligence-committee-hearing-embattled-ceo-will-struggle-to-survive-as-nvidia-chief-in-the-long-run-us-ambassador-says",
-      "description": "These relationships highlighted the risks that Jensen Huang put on his security clearances.",
-      "thumbnail": "https://cdn.mos.cms.futurecdn.net/ACebk76sJXZfq9jQfL249T-1920-80.png",
-      "source": "Tom's Hardware",
-      "publishedAt": "2026-12-16T12:47:35.000Z",
-      "categories": [
-        "cybersecurity",
-        "hardware"
-      ],
-      "author": "Jowi Morales",
-      "contentId": "6c5f49448ca8"
-    },
-    {
-      "id": "14999c5b289b",
-      "title": "Nvidia may not be restarting RTX 3070 Ti production after all",
-      "link": "https://www.tomshardware.com/pc-components/gpus/nvidia-may-not-be-restarting-rtx-3070-ti-production-after-all-new-gpus-reportedly-use-2022-silicon-from-a-stalled-chip-order",
-      "description": "RTX 3070 Ti factory restart rumors may be false: a reputable Chinese hardware modder says incoming GPUs use silicon from a stalled order.",
-      "thumbnail": "https://cdn.mos.cms.futurecdn.net/tfWBZZqGX9igb7KLpVrcMe-1920-80.jpg",
-      "source": "Tom's Hardware",
-      "publishedAt": "2026-12-16T12:45:00.000Z",
-      "categories": [
-        "hardware"
-      ],
-      "author": "Zhiye Liu",
-      "contentId": "14999c5b289b"
-    },
-    {
-      "id": "416c45f61a52",
-      "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
-      "description": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assumptions about early human innovation and suggest that difficu",
-      "thumbnail": "https://www.sciencedaily.com/images/1920/crystals-in-bone.webp",
-      "source": "Science Daily",
-      "publishedAt": "2026-12-16T12:38:32.000Z",
-      "categories": [
-        "science"
-      ],
-      "author": null,
-      "contentId": "416c45f61a52"
-    },
-    {
-      "id": "e2904cc88d36",
-      "title": "UK government clears BT's TalkTalk takeover despite competition alarm bells",
-      "link": "https://www.theregister.com/networks/2026/12/16/uk-government-clears-bts-talktalk-takeover-despite-competition-alarm-bells/5316996",
-      "description": "Ministers cite risks to vital services, while watchdog says other buyers offered a realistic alternative",
-      "thumbnail": "https://image.theregister.com/?imageId=5316007&width=800",
-      "source": "The Register",
-      "publishedAt": "2026-12-16T12:33:49.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Dan Robinson",
-      "contentId": "e2904cc88d36"
-    },
-    {
-      "id": "1508ef03724a",
-      "title": "Trettitre Retro Ambient Audio System review: A compact, stylish hub for all your physical music",
-      "link": "https://www.engadget.com/2347503/trettitre-retro-ambient-audio-system-review/",
-      "description": "Futuristic design and modern comforts will have you revisiting your music collection with the Trettitre Retro Ambient Audio System.",
-      "thumbnail": "https://www.engadget.com/img/gallery/trettitre-retro-ambient-audio-system-review-a-compact-stylish-hub-for-all-your-physical-music/l-intro-1797391717.jpg",
-      "source": "Engadget",
-      "publishedAt": "2026-12-16T12:30:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "staff@engadget.com (James Trew)",
-      "contentId": "1508ef03724a"
-    },
-    {
-      "id": "c06be567955a",
-      "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
-      "description": "Ancient Roman scrolls buried nearly 2,000 years ago by the eruption of Mount Vesuvius may finally reveal their long-lost secrets thanks to a combination of X-ray technology, artificial intelligence, and a surprising ingredient in their ink: lead. The Herculaneum scrolls were transformed into brittle",
-      "thumbnail": "https://www.sciencedaily.com/images/1920/carbonized-papyrus-scroll.webp",
-      "source": "Science Daily",
-      "publishedAt": "2026-12-16T12:15:43.000Z",
-      "categories": [
-        "ai",
-        "science"
-      ],
-      "author": null,
-      "contentId": "c06be567955a"
     }
   ],
   "github": [
@@ -3574,7 +3581,7 @@
       "name": "openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 10145,
+      "stars": 10603,
       "starsToday": 620,
       "url": "https://github.com/openai/plugins"
     },
@@ -3582,7 +3589,7 @@
       "name": "danieldaeschle/rusty-teams",
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
-      "stars": 2630,
+      "stars": 2831,
       "starsToday": 825,
       "url": "https://github.com/danieldaeschle/rusty-teams"
     },
@@ -3590,7 +3597,7 @@
       "name": "heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
-      "stars": 108637,
+      "stars": 109288,
       "starsToday": 2118,
       "url": "https://github.com/heygen-com/hyperframes"
     },
@@ -3598,7 +3605,7 @@
       "name": "shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars": 71356,
+      "stars": 71814,
       "starsToday": 753,
       "url": "https://github.com/shanraisshan/claude-code-best-practice"
     },
@@ -3606,7 +3613,7 @@
       "name": "mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 349657,
+      "stars": 350145,
       "starsToday": 1313,
       "url": "https://github.com/mattpocock/skills"
     },
@@ -3614,7 +3621,7 @@
       "name": "BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 18007,
+      "stars": 18467,
       "starsToday": 2614,
       "url": "https://github.com/BitterSecurity/Decepticon"
     },
@@ -3622,7 +3629,7 @@
       "name": "Zaneris/passenger",
       "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
       "language": "C#",
-      "stars": 1910,
+      "stars": 2017,
       "starsToday": 523,
       "url": "https://github.com/Zaneris/passenger"
     },
@@ -3630,7 +3637,7 @@
       "name": "horizon-rust/horizon",
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
-      "stars": 14843,
+      "stars": 15039,
       "starsToday": 1040,
       "url": "https://github.com/horizon-rust/horizon"
     },
@@ -3638,7 +3645,7 @@
       "name": "jamwithai/production-agentic-rag-course",
       "description": "",
       "language": "Python",
-      "stars": 10919,
+      "stars": 11098,
       "starsToday": 173,
       "url": "https://github.com/jamwithai/production-agentic-rag-course"
     },
@@ -3646,7 +3653,7 @@
       "name": "vllm-project/vllm-ascend",
       "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "language": "Python",
-      "stars": 3373,
+      "stars": 3437,
       "starsToday": 6,
       "url": "https://github.com/vllm-project/vllm-ascend"
     },
@@ -3654,7 +3661,7 @@
       "name": "aquasecurity/trivy",
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
-      "stars": 40501,
+      "stars": 40636,
       "starsToday": 48,
       "url": "https://github.com/aquasecurity/trivy"
     },
@@ -3662,7 +3669,7 @@
       "name": "gofiber/fiber",
       "description": "⚡️ Express inspired web framework written in Go",
       "language": "Go",
-      "stars": 40698,
+      "stars": 40816,
       "starsToday": 33,
       "url": "https://github.com/gofiber/fiber"
     }
