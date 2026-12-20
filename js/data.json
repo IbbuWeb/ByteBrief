@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T23:53:08.307Z",
+  "generatedAt": "2026-12-20T05:04:36.823Z",
   "articles": [
     {
       "title": "Why the Internet is Dying.",
@@ -13,7 +13,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/QGIY1frbVik/hq720.jpg",
       "videoId": "QGIY1frbVik",
-      "views": 10471959,
+      "views": 10498149,
       "video": true
     },
     {
@@ -28,7 +28,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/m4sSThxGQL4/hq720.jpg",
       "videoId": "m4sSThxGQL4",
-      "views": 9130727,
+      "views": 9141073,
       "video": true
     },
     {
@@ -43,7 +43,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/KfLqv_aqybY/hq720.jpg",
       "videoId": "KfLqv_aqybY",
-      "views": 7121643,
+      "views": 7140502,
       "video": true
     },
     {
@@ -58,7 +58,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/SyLzrF7LeUY/hq720.jpg",
       "videoId": "SyLzrF7LeUY",
-      "views": 6996267,
+      "views": 7001109,
       "video": true
     },
     {
@@ -73,7 +73,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/ZvqYNSnsIDY/hq720.jpg",
       "videoId": "ZvqYNSnsIDY",
-      "views": 5445448,
+      "views": 5450156,
       "video": true
     },
     {
@@ -88,7 +88,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/qzK2hSTWCZU/hq720.jpg",
       "videoId": "qzK2hSTWCZU",
-      "views": 4683596,
+      "views": 4690807,
       "video": true
     },
     {
@@ -103,7 +103,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/FKPw0JcmFrE/hq720.jpg",
       "videoId": "FKPw0JcmFrE",
-      "views": 4105811,
+      "views": 4175708,
       "video": true
     },
     {
@@ -118,7 +118,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/XVH84RKzuOw/hq720.jpg",
       "videoId": "XVH84RKzuOw",
-      "views": 3579821,
+      "views": 3588195,
       "video": true
     },
     {
@@ -133,7 +133,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/565uU9YEP18/hq720.jpg",
       "videoId": "565uU9YEP18",
-      "views": 2940241,
+      "views": 3369720,
       "video": true
     },
     {
@@ -148,22 +148,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/2Dnj9Dw-lX0/hq720.jpg",
       "videoId": "2Dnj9Dw-lX0",
-      "views": 2853255,
-      "video": true
-    },
-    {
-      "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
-      "link": "https://www.youtube.com/watch?v=kQf7sUyjQ_o",
-      "source": "Fireship",
-      "category": "programming",
-      "categories": [
-        "programming"
-      ],
-      "publishedAt": "2026-12-14T17:44:23.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/kQf7sUyjQ_o/hq720.jpg",
-      "videoId": "kQf7sUyjQ_o",
-      "views": 2450100,
+      "views": 2862578,
       "video": true
     },
     {
@@ -178,7 +163,22 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/b-MVZQAdhwE/hq720.jpg",
       "videoId": "b-MVZQAdhwE",
-      "views": 2448273,
+      "views": 2466495,
+      "video": true
+    },
+    {
+      "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
+      "link": "https://www.youtube.com/watch?v=kQf7sUyjQ_o",
+      "source": "Fireship",
+      "category": "programming",
+      "categories": [
+        "programming"
+      ],
+      "publishedAt": "2026-12-14T17:44:23.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/kQf7sUyjQ_o/hq720.jpg",
+      "videoId": "kQf7sUyjQ_o",
+      "views": 2466356,
       "video": true
     },
     {
@@ -193,7 +193,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/E-LHnS-93Do/hq720.jpg",
       "videoId": "E-LHnS-93Do",
-      "views": 2154509,
+      "views": 2160753,
       "video": true
     },
     {
@@ -208,7 +208,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/gDui2Yjezmo/hq720.jpg",
       "videoId": "gDui2Yjezmo",
-      "views": 1734961,
+      "views": 1748855,
       "video": true
     },
     {
@@ -223,7 +223,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/DV5aTW8ExF4/hq720.jpg",
       "videoId": "DV5aTW8ExF4",
-      "views": 1695167,
+      "views": 1733438,
       "video": true
     },
     {
@@ -238,7 +238,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/JQ9DVTD6fGw/hq720.jpg",
       "videoId": "JQ9DVTD6fGw",
-      "views": 1688195,
+      "views": 1689426,
       "video": true
     },
     {
@@ -253,7 +253,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/HogW-SBsYE4/hq720.jpg",
       "videoId": "HogW-SBsYE4",
-      "views": 1522090,
+      "views": 1522861,
       "video": true
     },
     {
@@ -268,7 +268,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/gz1WB2BJuXQ/hq720.jpg",
       "videoId": "gz1WB2BJuXQ",
-      "views": 1468518,
+      "views": 1471556,
       "video": true
     },
     {
@@ -283,7 +283,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/qV-JDd4V41k/hq720.jpg",
       "videoId": "qV-JDd4V41k",
-      "views": 1382601,
+      "views": 1383347,
       "video": true
     },
     {
@@ -298,37 +298,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/UiZvk0CbId4/hq720.jpg",
       "videoId": "UiZvk0CbId4",
-      "views": 1352678,
-      "video": true
-    },
-    {
-      "title": "I Cancelled Every Cloud Subscription",
-      "link": "https://www.youtube.com/watch?v=ERxntvNp4Kc",
-      "source": "Linus Tech Tips",
-      "category": "hardware",
-      "categories": [
-        "hardware"
-      ],
-      "publishedAt": "2026-12-14T18:49:22.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/ERxntvNp4Kc/hq720.jpg",
-      "videoId": "ERxntvNp4Kc",
-      "views": 1233066,
-      "video": true
-    },
-    {
-      "title": "PHP's biggest defender just rebuilt his life's work in Rust...",
-      "link": "https://www.youtube.com/watch?v=ICptdNWO4S0",
-      "source": "Fireship",
-      "category": "programming",
-      "categories": [
-        "programming"
-      ],
-      "publishedAt": "2026-12-07T20:21:17.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/ICptdNWO4S0/hq720.jpg",
-      "videoId": "ICptdNWO4S0",
-      "views": 1230600,
+      "views": 1354258,
       "video": true
     },
     {
@@ -343,7 +313,37 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/I0wufgGa6VI/hq720.jpg",
       "videoId": "I0wufgGa6VI",
-      "views": 1199681,
+      "views": 1293843,
+      "video": true
+    },
+    {
+      "title": "I Cancelled Every Cloud Subscription",
+      "link": "https://www.youtube.com/watch?v=ERxntvNp4Kc",
+      "source": "Linus Tech Tips",
+      "category": "hardware",
+      "categories": [
+        "hardware"
+      ],
+      "publishedAt": "2026-12-14T18:49:22.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/ERxntvNp4Kc/hq720.jpg",
+      "videoId": "ERxntvNp4Kc",
+      "views": 1236675,
+      "video": true
+    },
+    {
+      "title": "PHP's biggest defender just rebuilt his life's work in Rust...",
+      "link": "https://www.youtube.com/watch?v=ICptdNWO4S0",
+      "source": "Fireship",
+      "category": "programming",
+      "categories": [
+        "programming"
+      ],
+      "publishedAt": "2026-12-07T20:21:17.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/ICptdNWO4S0/hq720.jpg",
+      "videoId": "ICptdNWO4S0",
+      "views": 1231928,
       "video": true
     },
     {
@@ -358,7 +358,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/UWvObtGg6Rk/hq720.jpg",
       "videoId": "UWvObtGg6Rk",
-      "views": 1153221,
+      "views": 1153327,
       "video": true
     },
     {
@@ -373,7 +373,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/8aDW-BJerdg/hq720.jpg",
       "videoId": "8aDW-BJerdg",
-      "views": 899452,
+      "views": 937219,
       "video": true
     },
     {
@@ -388,7 +388,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/0PFOp-3L1mE/hq720.jpg",
       "videoId": "0PFOp-3L1mE",
-      "views": 715864,
+      "views": 716477,
       "video": true
     },
     {
@@ -403,7 +403,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/wuY2I_Ll_iA/hq720.jpg",
       "videoId": "wuY2I_Ll_iA",
-      "views": 686385,
+      "views": 687257,
       "video": true
     },
     {
@@ -418,7 +418,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/x30_deipx-w/hq720.jpg",
       "videoId": "x30_deipx-w",
-      "views": 664709,
+      "views": 669726,
       "video": true
     },
     {
@@ -433,7 +433,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/44AdpH-4teM/hq720.jpg",
       "videoId": "44AdpH-4teM",
-      "views": 658226,
+      "views": 658794,
       "video": true
     },
     {
@@ -448,8 +448,241 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/EfQBoVmV-Xw/hq720.jpg",
       "videoId": "EfQBoVmV-Xw",
-      "views": 304027,
+      "views": 590400,
       "video": true
+    },
+    {
+      "id": "21c74e1c7af3",
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "description": "17 points · 0 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-20T03:36:13.000Z",
+      "categories": [
+        "hardware",
+        "programming"
+      ],
+      "author": "zdw",
+      "contentId": "21c74e1c7af3"
+    },
+    {
+      "id": "fcaca55f2fda",
+      "title": "8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode",
+      "link": "https://www.polygon.com/fantasy-miniseries-that-hook-you-in-the-first-episode/",
+      "description": "From gothic castles to hidden London underworlds, these essential fantasy miniseries cast an instant spell on viewers from episode one.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jonathan-strange-mr-norrell-2015.jpg",
+      "source": "Polygon",
+      "publishedAt": "2026-12-20T03:15:16.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Ryan Epps",
+      "contentId": "fcaca55f2fda"
+    },
+    {
+      "id": "e4adb5ed3112",
+      "title": "10 Greatest Biographies That Read Like Page-Turning Novels",
+      "link": "https://www.polygon.com/best-biographies-page-turners/",
+      "description": "Iconic historical figures like Marilyn Monroe, Frida Kahlo, and Vincent van Gogh had life stories so interesting they read like fiction.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22320568/So3SBiRPxuzCD6w50YFeO3hYmLqbs5.png",
+      "source": "Polygon",
+      "publishedAt": "2026-12-20T03:01:17.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "S.W. Sondheimer",
+      "contentId": "e4adb5ed3112"
+    },
+    {
+      "id": "63cf05c9cb3f",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "description": "101 points · 39 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-20T02:44:21.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "ethicsNotFound",
+      "contentId": "63cf05c9cb3f"
+    },
+    {
+      "id": "a9a8f0b66970",
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "link": "https://github.com/gianklug/esp-dect",
+      "description": "19 points · 1 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-20T02:43:03.000Z",
+      "categories": [
+        "hardware",
+        "programming"
+      ],
+      "author": "coderion",
+      "contentId": "a9a8f0b66970"
+    },
+    {
+      "id": "8c7e53a88b51",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "link": "https://www.daniellitt.com/research-preview/",
+      "description": "180 points · 33 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-20T02:16:33.000Z",
+      "categories": [
+        "science",
+        "programming"
+      ],
+      "author": "brian-bfz",
+      "contentId": "8c7e53a88b51"
+    },
+    {
+      "id": "bead9eed8559",
+      "title": "Pokémon Free-To-Play Game Officially Shutting Down in 2027",
+      "link": "https://www.polygon.com/pokemon-unite-shutting-down-2027/",
+      "description": "Pokémon Unite, a free MOBA, will shut down on Android, iOS, and Nintendo Switch in March 2027, The Pokémon Company has confirmed.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pokemon_unite_-_team_up-_take_down-_-_screenshot_1.jpg",
+      "source": "Polygon",
+      "publishedAt": "2026-12-20T02:15:16.000Z",
+      "categories": [
+        "hardware",
+        "mobile",
+        "gaming"
+      ],
+      "author": "Ashely Claudino",
+      "contentId": "bead9eed8559"
+    },
+    {
+      "id": "f990739bd085",
+      "title": "What do the different lines mean on Google Maps?",
+      "link": "https://www.engadget.com/2345348/google-maps-different-lines-meaning/",
+      "description": "Google Maps uses colors to indicate how quickly traffic is moving, which are intuitive enough. But what do the thinner blue and green lines mean?",
+      "thumbnail": "https://www.engadget.com/img/gallery/what-do-the-different-lines-mean-on-google-maps/l-intro-1796852259.jpg",
+      "source": "Engadget",
+      "publishedAt": "2026-12-20T01:30:00.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "staff@engadget.com (Erin Carson)",
+      "contentId": "f990739bd085"
+    },
+    {
+      "id": "aab851399cc8",
+      "title": "Riftbound Team Will Adjust Power Costs In Second Year, and There's a Current Card Example",
+      "link": "https://www.ign.com/articles/riftbound-team-will-adjust-power-costs-in-second-year-and-theres-a-current-card-example",
+      "description": "As expected, Riot’s League of Legends TCG, Riftbound, will see changes in card design using lessons from its first year. Unit Power cost-to-strength ratio and Legend balancing are just two examples of subjects the Riftbound team tends to address.",
+      "thumbnail": "https://assets-prd.ignimgs.com/2026/12/20/rb-power-br-1797726715133.png",
+      "source": "IGN",
+      "publishedAt": "2026-12-20T01:12:36.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Casey DeFreitas",
+      "contentId": "aab851399cc8"
+    },
+    {
+      "id": "7d3afc651e3e",
+      "title": "What does it mean when your Roku player has a red light?",
+      "link": "https://www.engadget.com/2345343/red-light-on-roku-player-meaning/",
+      "description": "Figure out how to get your streamer running like new.",
+      "thumbnail": "https://www.engadget.com/img/gallery/what-does-it-mean-when-your-roku-player-has-a-red-light/l-intro-1796849431.jpg",
+      "source": "Engadget",
+      "publishedAt": "2026-12-20T01:00:00.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "staff@engadget.com (Yoni Yardeni)",
+      "contentId": "7d3afc651e3e"
+    },
+    {
+      "id": "53b2031ed341",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "description": "147 points · 125 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-20T00:59:15.000Z",
+      "categories": [
+        "ai",
+        "programming"
+      ],
+      "author": "aghuang",
+      "contentId": "53b2031ed341"
+    },
+    {
+      "id": "75b354342bd1",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "description": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
+      "source": "BBC Technology",
+      "publishedAt": "2026-12-20T00:40:33.000Z",
+      "categories": [
+        "ai",
+        "tech"
+      ],
+      "author": null,
+      "contentId": "75b354342bd1"
+    },
+    {
+      "id": "f872092f3dee",
+      "title": "These Chromebooks will stop getting updates in 2027",
+      "link": "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027/",
+      "description": "You can keep using your Chromebook, but there are some things to consider as updates end.",
+      "thumbnail": "https://www.engadget.com/img/gallery/these-chromebooks-will-stop-getting-updates-in-2027/l-intro-1796920574.jpg",
+      "source": "Engadget",
+      "publishedAt": "2026-12-20T00:30:00.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "staff@engadget.com (Jules Wang)",
+      "contentId": "f872092f3dee"
+    },
+    {
+      "id": "bd0b1220b533",
+      "title": "9 things you should never do with lithium-ion batteries",
+      "link": "https://www.engadget.com/2345023/lithium-ion-batteries-things-you-should-never-do/",
+      "description": "Batteries can create major dangers if something goes wrong, so you should know how to treat them properly.",
+      "thumbnail": "https://www.engadget.com/img/gallery/10-things-you-should-never-do-with-lithium-ion-batteries/l-intro-1796838265.jpg",
+      "source": "Engadget",
+      "publishedAt": "2026-12-20T00:15:00.000Z",
+      "categories": [
+        "tech",
+        "mobile"
+      ],
+      "author": "staff@engadget.com (Philip Berne)",
+      "contentId": "bd0b1220b533"
+    },
+    {
+      "id": "9b34cb517ead",
+      "title": "You can turn your old DVD player into a media center using Raspberry Pi",
+      "link": "https://www.engadget.com/2345330/turn-old-dvd-player-into-media-center-using-raspberry-pi/",
+      "description": "Who's up for a good DIY project?",
+      "thumbnail": "https://www.engadget.com/img/gallery/you-can-turn-your-old-dvd-player-into-a-media-center-using-raspberry-pi/l-intro-1796927462.jpg",
+      "source": "Engadget",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "staff@engadget.com (David Engle)",
+      "contentId": "9b34cb517ead"
+    },
+    {
+      "id": "bde8a5471908",
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "link": "https://mrbruh.com/zoom/",
+      "description": "29 points · 3 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-19T23:40:53.000Z",
+      "categories": [
+        "cybersecurity",
+        "programming"
+      ],
+      "author": "Bluestein",
+      "contentId": "bde8a5471908"
     },
     {
       "id": "c1335795f98f",
@@ -539,9 +772,9 @@
     },
     {
       "id": "7bbd39d1de25",
-      "title": "Don't Pay Claude API Rates",
+      "title": "Don't pay Claude API rates",
       "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "description": "172 points · 58 comments",
+      "description": "577 points · 274 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-19T22:47:07.000Z",
@@ -571,7 +804,7 @@
       "id": "7517a8673365",
       "title": "SSHush – a policy-aware SSH agent",
       "link": "https://sshu.sh/",
-      "description": "12 points · 1 comments",
+      "description": "45 points · 13 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-19T22:27:57.000Z",
@@ -759,7 +992,7 @@
       "id": "a5e5c82e37cf",
       "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
       "link": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
-      "description": "17 points · 1 comments",
+      "description": "59 points · 23 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-19T20:49:45.000Z",
@@ -835,7 +1068,7 @@
       "id": "5b078142736e",
       "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
       "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-      "description": "52 points · 1 comments",
+      "description": "85 points · 7 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-19T20:02:01.000Z",
@@ -918,21 +1151,6 @@
       "contentId": "dd5eccc8cf9d"
     },
     {
-      "id": "74fd25b82a8f",
-      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
-      "link": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-      "description": "111 points · 26 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-19T19:26:41.000Z",
-      "categories": [
-        "privacy",
-        "programming"
-      ],
-      "author": "pilingual",
-      "contentId": "74fd25b82a8f"
-    },
-    {
       "id": "d28a5b66f5ed",
       "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
       "link": "https://news.ycombinator.com/item?id=50968901",
@@ -945,66 +1163,6 @@
       ],
       "author": "neya",
       "contentId": "d28a5b66f5ed"
-    },
-    {
-      "id": "01bb0b2416aa",
-      "title": "6 Windows security settings you should check immediately",
-      "link": "https://www.engadget.com/2345276/windows-security-settings-you-should-check/",
-      "description": "A quick security tune-up will make sure your system is protected against threats like hacking, malware and prying eyes.",
-      "thumbnail": "https://www.engadget.com/img/gallery/6-windows-security-settings-you-should-check-immediately/l-intro-1796843011.jpg",
-      "source": "Engadget",
-      "publishedAt": "2026-12-19T19:15:00.000Z",
-      "categories": [
-        "cybersecurity",
-        "tech"
-      ],
-      "author": "staff@engadget.com (Ben Stegner)",
-      "contentId": "01bb0b2416aa"
-    },
-    {
-      "id": "69f901a7d5c6",
-      "title": "Why you should never buy a video doorbell without two-factor authentication",
-      "link": "https://www.engadget.com/2345271/why-never-buy-video-doorbell-without-two-factor-authentication/",
-      "description": "It's a must for protecting your sensitive footage.",
-      "thumbnail": "https://www.engadget.com/img/gallery/why-you-should-never-buy-a-video-doorbell-without-two-factor-authentication/l-intro-1796839625.jpg",
-      "source": "Engadget",
-      "publishedAt": "2026-12-19T19:00:00.000Z",
-      "categories": [
-        "tech",
-        "cybersecurity"
-      ],
-      "author": "staff@engadget.com (Roger Fingas)",
-      "contentId": "69f901a7d5c6"
-    },
-    {
-      "id": "fc8b2294a312",
-      "title": "These Android apps can stop video playback when you accidentally fall asleep",
-      "link": "https://www.engadget.com/2345269/android-apps-stop-video-playback-sleep/",
-      "description": "Drifted off mid-video and woke up to a dead battery? See how Android apps like SleepGuard and StillAsleep pause playback when you fall asleep.",
-      "thumbnail": "https://www.engadget.com/img/gallery/these-android-apps-can-stop-video-playback-when-you-accidentally-fall-asleep/l-intro-1796922481.jpg",
-      "source": "Engadget",
-      "publishedAt": "2026-12-19T18:45:00.000Z",
-      "categories": [
-        "hardware",
-        "mobile",
-        "tech"
-      ],
-      "author": "staff@engadget.com (Jules Wang)",
-      "contentId": "fc8b2294a312"
-    },
-    {
-      "id": "8a7b6ef42741",
-      "title": "Why your smartwatch battery dies so fast in cold weather (and how to prevent it)",
-      "link": "https://www.engadget.com/2345283/smartwatch-battery-dies-fast-cold-weather/",
-      "description": "Frozen commutes, snowy trails and Canadian winter mornings all test a smartwatch. A few small habits decide whether it lasts until dinner or quits by lunch.",
-      "thumbnail": "https://www.engadget.com/img/gallery/why-your-smartwatch-battery-dies-so-fast-in-cold-weather-and-how-to-prevent-it/l-intro-1797265952.jpg",
-      "source": "Engadget",
-      "publishedAt": "2026-12-19T18:30:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "staff@engadget.com (Roger Fingas)",
-      "contentId": "8a7b6ef42741"
     },
     {
       "id": "dbac23fc743d",
@@ -1021,36 +1179,6 @@
       ],
       "author": "f6v",
       "contentId": "dbac23fc743d"
-    },
-    {
-      "id": "08b75f4398e6",
-      "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
-      "link": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
-      "description": "168 points · 89 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-19T18:23:30.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "ivewonyoung",
-      "contentId": "08b75f4398e6"
-    },
-    {
-      "id": "bed641597743",
-      "title": "How your phone's photos reveal your location through metadata",
-      "link": "https://www.engadget.com/2339685/phone-photos-reveal-location-through-metadata/",
-      "description": "Your coordinates are embedded into your photos, but you can wipe them clean.",
-      "thumbnail": "https://www.engadget.com/img/gallery/how-your-phones-photos-reveal-your-location-through-metadata/l-intro-1796750756.jpg",
-      "source": "Engadget",
-      "publishedAt": "2026-12-19T18:15:00.000Z",
-      "categories": [
-        "tech",
-        "mobile",
-        "cybersecurity"
-      ],
-      "author": "staff@engadget.com (Gabriela Vătu)",
-      "contentId": "bed641597743"
     },
     {
       "id": "ff3b62ea322d",
@@ -1099,7 +1227,7 @@
       "id": "2c39a11c4d8d",
       "title": "Brilliant computer chip Diné weaving",
       "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-      "description": "118 points · 15 comments",
+      "description": "156 points · 19 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-19T17:58:06.000Z",
@@ -1155,22 +1283,6 @@
       "contentId": "0a2c92672755"
     },
     {
-      "id": "53b45cb5c6bf",
-      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "link": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-      "description": "60 points · 4 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-19T17:41:33.000Z",
-      "categories": [
-        "ai",
-        "programming",
-        "opensource"
-      ],
-      "author": "taubek",
-      "contentId": "53b45cb5c6bf"
-    },
-    {
       "id": "b0ef875cf3d2",
       "title": "The best gadgets to make traveling easier this holiday season",
       "link": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
@@ -1189,7 +1301,7 @@
       "id": "aeb309075870",
       "title": "Precision Clock XL",
       "link": "https://mitxela.com/projects/precision_clock_xl",
-      "description": "39 points · 1 comments",
+      "description": "75 points · 6 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-19T17:15:26.000Z",
@@ -1288,24 +1400,10 @@
       "contentId": "a27d85b4e610"
     },
     {
-      "id": "9fecbf61a961",
-      "title": "Low Tech Webring Directory (2025)",
-      "link": "https://emreed.net/LowTech_Directory",
-      "description": "84 points · 25 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-19T16:16:56.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "ohjeez",
-      "contentId": "9fecbf61a961"
-    },
-    {
       "id": "d608a5b0482f",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
       "link": "https://github.com/the-shop/mitnc",
-      "description": "1567 points · 393 comments",
+      "description": "1773 points · 425 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-19T16:14:51.000Z",
@@ -1315,22 +1413,6 @@
       ],
       "author": "grej",
       "contentId": "d608a5b0482f"
-    },
-    {
-      "id": "e7e93725e8b8",
-      "title": "Linux in the Land of LLMs [video]",
-      "link": "https://www.youtube.com/watch?v=YGoV73qx12c",
-      "description": "47 points · 5 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-19T16:08:32.000Z",
-      "categories": [
-        "ai",
-        "opensource",
-        "programming"
-      ],
-      "author": "Betelbuddy",
-      "contentId": "e7e93725e8b8"
     },
     {
       "id": "83f4e7b8228f",
@@ -1363,20 +1445,6 @@
       "contentId": "f99d12881612"
     },
     {
-      "id": "cd8dcf1dd685",
-      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-      "link": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-      "description": "287 points · 85 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-19T15:58:33.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "ohy",
-      "contentId": "cd8dcf1dd685"
-    },
-    {
       "id": "572ac9e291bf",
       "title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs",
       "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
@@ -1391,20 +1459,6 @@
       ],
       "author": "Anton Shilov",
       "contentId": "572ac9e291bf"
-    },
-    {
-      "id": "544ece0ef0a2",
-      "title": "Naruto Officially Returns With New Manga Release In 2027",
-      "link": "https://www.polygon.com/naruto-shadow-rising-2027/",
-      "description": "Masashi Kishimoto also revealed what inspired him to write and draw Naruto again",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/naruto-shadow-rising-sketch.png",
-      "source": "Polygon",
-      "publishedAt": "2026-12-19T15:44:16.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Tomas Franzese",
-      "contentId": "544ece0ef0a2"
     },
     {
       "id": "e6a8a3c0a540",
@@ -1495,20 +1549,6 @@
       "contentId": "e4f76b14521d"
     },
     {
-      "id": "5458b3f36163",
-      "title": "Jujutsu Kaisen Season 4 Teases Its Release Month With Flashy New Trailer",
-      "link": "https://www.polygon.com/jujutsu-kaisen-season-4-release-date/",
-      "description": "The Culling Game Part 2 will air in Oct. 2027",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/panda-jujutsu-kaisen.png",
-      "source": "Polygon",
-      "publishedAt": "2026-12-19T15:13:19.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Tomas Franzese",
-      "contentId": "5458b3f36163"
-    },
-    {
       "id": "cee9487d68a4",
       "title": "BioShock Creator Ken Levine Not Involved With Remake: \"You Can't Really Be Involved at [a] Half-an-Hour Level\"",
       "link": "https://www.ign.com/articles/bioshock-creator-ken-levine-not-involved-with-remake-you-cant-really-be-involved-at-a-half-an-hour-level",
@@ -1521,20 +1561,6 @@
       ],
       "author": "Ryan McCaffrey",
       "contentId": "cee9487d68a4"
-    },
-    {
-      "id": "a02c6526b359",
-      "title": "Crimson Desert Franchise Could Expand Beyond Games Says Insider",
-      "link": "https://www.polygon.com/crimson-desert-sequel-future/",
-      "description": "While Pearl Abyss isn't ready to announce Crimson Desert 2, expect more updates in 2027 and potential spinoffs",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/crimson-desert-writing.jpg",
-      "source": "Polygon",
-      "publishedAt": "2026-12-19T15:00:17.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Matt Patches",
-      "contentId": "a02c6526b359"
     },
     {
       "id": "55036d1e032c",
@@ -2308,20 +2334,6 @@
       ],
       "author": "Kate Knibbs",
       "contentId": "c6e2a6e08173"
-    },
-    {
-      "id": "2ec592bc3be2",
-      "title": "Toshiba’s G700 Series ArtVision TVs Are Ready to Remodel Your Living Room",
-      "link": "https://www.ign.com/articles/toshiba-g700-series-artvision-tvs-ready-to-remodel-your-living-room",
-      "description": "A little tech decor upgrade.",
-      "thumbnail": "https://assets-prd.ignimgs.com/2026/12/18/toshibag700artvision-1797627715118.jpg",
-      "source": "IGN",
-      "publishedAt": "2026-12-18T23:25:00.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Eric Song",
-      "contentId": "2ec592bc3be2"
     },
     {
       "id": "ad3cfad87fc2",
@@ -3543,21 +3555,6 @@
       ],
       "author": null,
       "contentId": "b82add0f9a53"
-    },
-    {
-      "id": "bb05b56bdcd6",
-      "title": "AI could spot early signs of Alzheimer’s in under a minute",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
-      "description": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak. The technology could detect subtle cognitive changes in under a minute, potentially years before conventional screening methods.",
-      "thumbnail": "https://www.sciencedaily.com/images/1920/brain-scan-glitch-disease.webp",
-      "source": "Science Daily",
-      "publishedAt": "2026-12-18T12:53:19.000Z",
-      "categories": [
-        "ai",
-        "science"
-      ],
-      "author": null,
-      "contentId": "bb05b56bdcd6"
     }
   ],
   "github": [
@@ -3565,15 +3562,15 @@
       "name": "google/GNM",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
-      "stars": 2915,
-      "starsToday": 329,
+      "stars": 3148,
+      "starsToday": 351,
       "url": "https://github.com/google/GNM"
     },
     {
       "name": "Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars": 5278,
+      "stars": 5551,
       "starsToday": 1319,
       "url": "https://github.com/Leonxlnx/cinetic"
     },
@@ -3581,23 +3578,23 @@
       "name": "sickn33/agentic-awesome-skills",
       "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
-      "stars": 52137,
-      "starsToday": 83,
+      "stars": 52255,
+      "starsToday": 91,
       "url": "https://github.com/sickn33/agentic-awesome-skills"
     },
     {
       "name": "HiveForensics-AI/knolo-core",
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
-      "stars": 443,
-      "starsToday": 12,
+      "stars": 513,
+      "starsToday": 21,
       "url": "https://github.com/HiveForensics-AI/knolo-core"
     },
     {
       "name": "mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 353044,
+      "stars": 353194,
       "starsToday": 1170,
       "url": "https://github.com/mattpocock/skills"
     },
@@ -3605,56 +3602,56 @@
       "name": "commaai/openpilot",
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
-      "stars": 66193,
-      "starsToday": 383,
+      "stars": 66254,
+      "starsToday": 382,
       "url": "https://github.com/commaai/openpilot"
     },
     {
       "name": "fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
-      "stars": 11077,
-      "starsToday": 598,
+      "stars": 11180,
+      "starsToday": 595,
       "url": "https://github.com/fastrepl/anarlog"
     },
     {
       "name": "NVIDIA/physicsnemo",
       "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
       "language": "Python",
-      "stars": 4114,
-      "starsToday": 305,
+      "stars": 4168,
+      "starsToday": 304,
       "url": "https://github.com/NVIDIA/physicsnemo"
     },
     {
       "name": "antirez/ds4",
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
-      "stars": 24854,
-      "starsToday": 95,
+      "stars": 24897,
+      "starsToday": 77,
       "url": "https://github.com/antirez/ds4"
     },
     {
       "name": "0x4m4/hexstrike-ai",
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
-      "stars": 15721,
-      "starsToday": 334,
+      "stars": 15835,
+      "starsToday": 299,
       "url": "https://github.com/0x4m4/hexstrike-ai"
     },
     {
       "name": "seemoo-lab/openhaystack",
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
-      "stars": 14937,
-      "starsToday": 189,
+      "stars": 15021,
+      "starsToday": 128,
       "url": "https://github.com/seemoo-lab/openhaystack"
     },
     {
       "name": "immich-app/immich",
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
-      "stars": 122297,
-      "starsToday": 197,
+      "stars": 122415,
+      "starsToday": 165,
       "url": "https://github.com/immich-app/immich"
     }
   ],
