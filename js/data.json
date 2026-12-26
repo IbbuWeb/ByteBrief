@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:44:11.486Z",
+  "generatedAt": "2026-12-26T01:12:40.359Z",
   "articles": [
     {
       "title": "Why the Internet is Dying.",
@@ -13,7 +13,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/QGIY1frbVik/hq720.jpg",
       "videoId": "QGIY1frbVik",
-      "views": 11143733,
+      "views": 11169576,
       "video": true
     },
     {
@@ -28,7 +28,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/m4sSThxGQL4/hq720.jpg",
       "videoId": "m4sSThxGQL4",
-      "views": 9359734,
+      "views": 9370700,
       "video": true
     },
     {
@@ -43,7 +43,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/KfLqv_aqybY/hq720.jpg",
       "videoId": "KfLqv_aqybY",
-      "views": 7392646,
+      "views": 7396174,
       "video": true
     },
     {
@@ -58,7 +58,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/SyLzrF7LeUY/hq720.jpg",
       "videoId": "SyLzrF7LeUY",
-      "views": 7106509,
+      "views": 7110749,
       "video": true
     },
     {
@@ -73,7 +73,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/565uU9YEP18/hq720.jpg",
       "videoId": "565uU9YEP18",
-      "views": 6155239,
+      "views": 6191660,
       "video": true
     },
     {
@@ -88,7 +88,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/FKPw0JcmFrE/hq720.jpg",
       "videoId": "FKPw0JcmFrE",
-      "views": 4974558,
+      "views": 4994319,
       "video": true
     },
     {
@@ -103,7 +103,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/qzK2hSTWCZU/hq720.jpg",
       "videoId": "qzK2hSTWCZU",
-      "views": 4854362,
+      "views": 4860574,
       "video": true
     },
     {
@@ -118,7 +118,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/UuPoIBXOttw/hq720.jpg",
       "videoId": "UuPoIBXOttw",
-      "views": 3074346,
+      "views": 3220635,
       "video": true
     },
     {
@@ -133,7 +133,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/kQf7sUyjQ_o/hq720.jpg",
       "videoId": "kQf7sUyjQ_o",
-      "views": 2608435,
+      "views": 2610105,
       "video": true
     },
     {
@@ -148,22 +148,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/aPqG5OIbiJo/hq720.jpg",
       "videoId": "aPqG5OIbiJo",
-      "views": 2507859,
-      "video": true
-    },
-    {
-      "title": "Computers have 11 years left to learn how to count...",
-      "link": "https://www.youtube.com/watch?v=I0wufgGa6VI",
-      "source": "Fireship",
-      "category": "programming",
-      "categories": [
-        "programming"
-      ],
-      "publishedAt": "2026-12-18T17:06:49.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/I0wufgGa6VI/hq720.jpg",
-      "videoId": "I0wufgGa6VI",
-      "views": 2383901,
+      "views": 2558700,
       "video": true
     },
     {
@@ -178,7 +163,22 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/7OFVKTmT1pI/hq720.jpg",
       "videoId": "7OFVKTmT1pI",
-      "views": 2345431,
+      "views": 2410659,
+      "video": true
+    },
+    {
+      "title": "Computers have 11 years left to learn how to count...",
+      "link": "https://www.youtube.com/watch?v=I0wufgGa6VI",
+      "source": "Fireship",
+      "category": "programming",
+      "categories": [
+        "programming"
+      ],
+      "publishedAt": "2026-12-18T17:06:49.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/I0wufgGa6VI/hq720.jpg",
+      "videoId": "I0wufgGa6VI",
+      "views": 2401705,
       "video": true
     },
     {
@@ -193,7 +193,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/E-LHnS-93Do/hq720.jpg",
       "videoId": "E-LHnS-93Do",
-      "views": 2326886,
+      "views": 2335528,
       "video": true
     },
     {
@@ -208,7 +208,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/DV5aTW8ExF4/hq720.jpg",
       "videoId": "DV5aTW8ExF4",
-      "views": 2080784,
+      "views": 2088793,
       "video": true
     },
     {
@@ -223,7 +223,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/04MpTEsSTHE/hq720.jpg",
       "videoId": "04MpTEsSTHE",
-      "views": 1931510,
+      "views": 1943933,
       "video": true
     },
     {
@@ -238,7 +238,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/gDui2Yjezmo/hq720.jpg",
       "videoId": "gDui2Yjezmo",
-      "views": 1854869,
+      "views": 1856547,
       "video": true
     },
     {
@@ -253,7 +253,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/JQ9DVTD6fGw/hq720.jpg",
       "videoId": "JQ9DVTD6fGw",
-      "views": 1725228,
+      "views": 1726511,
       "video": true
     },
     {
@@ -268,7 +268,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/HogW-SBsYE4/hq720.jpg",
       "videoId": "HogW-SBsYE4",
-      "views": 1547148,
+      "views": 1548482,
       "video": true
     },
     {
@@ -283,7 +283,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/gz1WB2BJuXQ/hq720.jpg",
       "videoId": "gz1WB2BJuXQ",
-      "views": 1533133,
+      "views": 1535032,
       "video": true
     },
     {
@@ -298,7 +298,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/EfQBoVmV-Xw/hq720.jpg",
       "videoId": "EfQBoVmV-Xw",
-      "views": 1410026,
+      "views": 1416539,
       "video": true
     },
     {
@@ -313,7 +313,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/qV-JDd4V41k/hq720.jpg",
       "videoId": "qV-JDd4V41k",
-      "views": 1403939,
+      "views": 1405049,
       "video": true
     },
     {
@@ -328,7 +328,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/_9Jn2j6tcO0/hq720.jpg",
       "videoId": "_9Jn2j6tcO0",
-      "views": 1302395,
+      "views": 1312206,
       "video": true
     },
     {
@@ -343,7 +343,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/8aDW-BJerdg/hq720.jpg",
       "videoId": "8aDW-BJerdg",
-      "views": 1212480,
+      "views": 1211329,
       "video": true
     },
     {
@@ -358,7 +358,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/Vp3NE0XldBk/hq720.jpg",
       "videoId": "Vp3NE0XldBk",
-      "views": 1157865,
+      "views": 1176073,
       "video": true
     },
     {
@@ -373,7 +373,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/UWvObtGg6Rk/hq720.jpg",
       "videoId": "UWvObtGg6Rk",
-      "views": 1155976,
+      "views": 1156081,
       "video": true
     },
     {
@@ -388,7 +388,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/Jhg45kqunuE/hq720.jpg",
       "videoId": "Jhg45kqunuE",
-      "views": 872780,
+      "views": 879298,
       "video": true
     },
     {
@@ -403,22 +403,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/x30_deipx-w/hq720.jpg",
       "videoId": "x30_deipx-w",
-      "views": 764848,
-      "video": true
-    },
-    {
-      "title": "What's With All The Outages?",
-      "link": "https://www.youtube.com/watch?v=wuY2I_Ll_iA",
-      "source": "TechLinked",
-      "category": "tech",
-      "categories": [
-        "tech"
-      ],
-      "publishedAt": "2026-12-15T01:19:49.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/wuY2I_Ll_iA/hq720.jpg",
-      "videoId": "wuY2I_Ll_iA",
-      "views": 700076,
+      "views": 766725,
       "video": true
     },
     {
@@ -433,7 +418,22 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/31-bhwAcNe0/hq720.jpg",
       "videoId": "31-bhwAcNe0",
-      "views": 512165,
+      "views": 541383,
+      "video": true
+    },
+    {
+      "title": "Each Robot Gets Crazier",
+      "link": "https://www.youtube.com/watch?v=Teld-6wky0I",
+      "source": "Linus Tech Tips",
+      "category": "hardware",
+      "categories": [
+        "hardware"
+      ],
+      "publishedAt": "2026-12-23T17:01:26.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/Teld-6wky0I/hq720.jpg",
+      "videoId": "Teld-6wky0I",
+      "views": 524433,
       "video": true
     },
     {
@@ -448,22 +448,467 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/U0vZGrnEKIo/hq720.jpg",
       "videoId": "U0vZGrnEKIo",
-      "views": 503932,
+      "views": 521652,
       "video": true
     },
     {
-      "id": "ee8da84d5da3",
-      "title": "Stephen Chow's Martial Arts Masterpiece Is About to Disappear From Streaming",
-      "link": "https://www.polygon.com/kung-fu-hustle-leaving-tubi-december-2026/",
-      "description": "Kung Fu Hustle is leaving Tubi at the end of the month. Revisit Stephen Chow's chaotic kung fu comedy before it disappears.",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/kung-fu-hustle.jpg",
+      "id": "d915e952b0ea",
+      "title": "8 Must-Play Open-World RPGs for People With Real-Life Schedules",
+      "link": "https://www.polygon.com/low-commitment-open-world-rpgs/",
+      "description": "Busy schedule with no time to game? These eight open-world RPGs fit into short sessions, one quest or shrine at a time.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22138241/Immortals_Fenyx_Rising_beginners_guide.png",
       "source": "Polygon",
-      "publishedAt": "2026-12-25T18:30:17.000Z",
+      "publishedAt": "2026-12-26T01:01:17.000Z",
       "categories": [
         "gaming"
       ],
-      "author": "Sam Hill",
-      "contentId": "ee8da84d5da3"
+      "author": "Rebecca Corgan",
+      "contentId": "d915e952b0ea"
+    },
+    {
+      "id": "fe6af76317f9",
+      "title": "6 Upcoming Steam Games to Wishlist After Christmas",
+      "link": "https://www.polygon.com/wishlister-dec-25/",
+      "description": "Now that your holiday shopping is done, it's time to window shop for upcoming Steam games that you can add to your wishlist today.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/c2135-climbing-wall.jpg",
+      "source": "Polygon",
+      "publishedAt": "2026-12-26T00:30:16.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Giovanni Colantonio",
+      "contentId": "fe6af76317f9"
+    },
+    {
+      "id": "c97adb295240",
+      "title": "The 25 Best Switch 2 Games",
+      "link": "https://www.polygon.com/best-switch-2-games-december-2026/",
+      "description": "The best Nintendo Switch 2 games include Zelda: Ocarina of Time, Fire Emblem: Fortune's Weave, and plenty more.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda-ocarina-of-time-great-deku-tree-and-link.jpg",
+      "source": "Polygon",
+      "publishedAt": "2026-12-26T00:24:56.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Oli Welsh",
+      "contentId": "c97adb295240"
+    },
+    {
+      "id": "6541381428d1",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+      "description": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
+      "source": "BBC Technology",
+      "publishedAt": "2026-12-26T00:15:05.000Z",
+      "categories": [
+        "ai",
+        "tech"
+      ],
+      "author": null,
+      "contentId": "6541381428d1"
+    },
+    {
+      "id": "975a45bdb245",
+      "title": "A look back at the European unicorns of 2026",
+      "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "description": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "thumbnail": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-1464151513.jpg?resize=1200,800",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-25T23:45:00.000Z",
+      "categories": [
+        "startups"
+      ],
+      "author": "Anna Heim",
+      "contentId": "975a45bdb245"
+    },
+    {
+      "id": "0819de7b2643",
+      "title": "Keanu Reeves Sets Official Return to John Wick Franchise for New Movie",
+      "link": "https://www.polygon.com/john-wick-animated-movie-keanu-reeves/",
+      "description": "Keanu Reeves will officially star in an animated John Wick prequel movie from creator Chad Stahelski. John Wick 5 is also in development.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/16282061/fin04_jw3_1sht_johnwick_vf.jpg",
+      "source": "Polygon",
+      "publishedAt": "2026-12-25T23:30:17.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Austin Manchester",
+      "contentId": "0819de7b2643"
+    },
+    {
+      "id": "a8120882957d",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "thumbnail": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-25T23:25:29.000Z",
+      "categories": [
+        "ai",
+        "startups"
+      ],
+      "author": "Rebecca Bellan",
+      "contentId": "a8120882957d"
+    },
+    {
+      "id": "43bbe3d2f124",
+      "title": "Evil Attractor States in LLMs",
+      "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "description": "14 points · 2 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-25T23:17:07.000Z",
+      "categories": [
+        "ai",
+        "programming"
+      ],
+      "author": "crab2",
+      "contentId": "43bbe3d2f124"
+    },
+    {
+      "id": "914b9ff0b019",
+      "title": "‘P-Valley’ Star Nicco Annan on What a Happy Ending Means for Uncle Clifford",
+      "link": "https://www.cnet.com/culture/entertainment/p-valley-star-nicco-annan-uncle-clifford-interview/",
+      "description": "As the series passes the halfway mark for its final season, what would an ideal future look like for Uncle Clifford?",
+      "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/pvalley-season-3-unc-clifford-lil-murda.jpg",
+      "source": "CNET",
+      "publishedAt": "2026-12-25T23:00:14.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "Kourtnee Jackson",
+      "contentId": "914b9ff0b019"
+    },
+    {
+      "id": "1f76b7fe38f6",
+      "title": "150 Years of the Telephone",
+      "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "description": "41 points · 11 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-25T22:34:07.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "sohkamyung",
+      "contentId": "1f76b7fe38f6"
+    },
+    {
+      "id": "1f3aaaaad818",
+      "title": "4 Fantasy RPGs Out in 2027 That Are Better Than Waiting For a New Dragon Age",
+      "link": "https://www.polygon.com/dragon-age-alternatives-2027-rpgs/",
+      "description": "Dragon Age might not ever get a new entry, but you can fill the void soon with these four exciting upcoming fantasy RPGs.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/solasta-2-party-loading-screen.jpg",
+      "source": "Polygon",
+      "publishedAt": "2026-12-25T22:30:17.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Rebecca Corgan",
+      "contentId": "1f3aaaaad818"
+    },
+    {
+      "id": "1d3548ece461",
+      "title": "Walmart’s Apple Pay rollout is back on track for online shoppers",
+      "link": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/",
+      "description": "Apple Pay is making its way back to Walmart’s online channels. This week, I noticed the option was available again when shopping online at Walmart, following its disappearance last month. The company also confirms plans to fully roll out support — making the disappearance just a blip. more…",
+      "thumbnail": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-pay-walmart.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-25T22:28:40.000Z",
+      "categories": [
+        "hardware"
+      ],
+      "author": "Zac Hall",
+      "contentId": "1d3548ece461"
+    },
+    {
+      "id": "83f2f8fdef83",
+      "title": "10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (December 25 – 27)",
+      "link": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-25-27/",
+      "description": "In this week's streaming column, we have the new Nicolas Winding Refn, Quentin Tarantino's new story, and more.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/her-private-hell-1.jpg",
+      "source": "Polygon",
+      "publishedAt": "2026-12-25T22:00:17.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Maria Loreto",
+      "contentId": "83f2f8fdef83"
+    },
+    {
+      "id": "89bb88c6be37",
+      "title": "Christopher Nolan's 2014 Modern Sci-Fi Classic Is Getting an Unexpected New Release",
+      "link": "https://www.polygon.com/christopher-nolan-interstellar-lego-set-ideas-build/",
+      "description": "Interstellar, Christopher Nolan's sci-fi space epic, is getting an official Lego set, thanks to the fan-fueled Lego Ideas program.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/2433440/interstellar.0.jpg",
+      "source": "Polygon",
+      "publishedAt": "2026-12-25T21:30:17.000Z",
+      "categories": [
+        "science",
+        "gaming"
+      ],
+      "author": "Elijah Gonzalez",
+      "contentId": "89bb88c6be37"
+    },
+    {
+      "id": "dee40b7f206d",
+      "title": "End of an Era",
+      "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "description": "131 points · 110 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-25T21:29:57.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "czottmann",
+      "contentId": "dee40b7f206d"
+    },
+    {
+      "id": "61597eeece8a",
+      "title": "8 New TV Shows to Watch this Weekend on Netflix, HBO and AMC (December 25 – 27)",
+      "link": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-december-25-27/",
+      "description": "In this week's TV column, there's the release of one of the most discussed TV shows of the year, the ending of a Netflix hit, and more.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/dominic-mclaughlin_0.jpg",
+      "source": "Polygon",
+      "publishedAt": "2026-12-25T21:00:17.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Maria Loreto",
+      "contentId": "61597eeece8a"
+    },
+    {
+      "id": "e8e945db2eeb",
+      "title": "Your next set of power tools may include Bluetooth — here's why",
+      "link": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/",
+      "description": "Bluetooth power tools have some legitimate perks, but not everyone needs to purchase them.",
+      "thumbnail": "https://www.engadget.com/img/gallery/your-next-set-of-power-tools-may-include-bluetooth-heres-why/l-intro-1797108529.jpg",
+      "source": "Engadget",
+      "publishedAt": "2026-12-25T21:00:00.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "staff@engadget.com (Thomas Godwin)",
+      "contentId": "e8e945db2eeb"
+    },
+    {
+      "id": "fa5f6478473b",
+      "title": "Recreation of the EIM-1 wedding alignment incident",
+      "link": "https://heartofthelake.art/",
+      "description": "38 points · 33 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-25T20:44:57.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "dr_hur",
+      "contentId": "fa5f6478473b"
+    },
+    {
+      "id": "e06f5204c3ed",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "link": "https://github.com/daedlock/hyperbox",
+      "description": "105 points · 47 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-25T20:26:59.000Z",
+      "categories": [
+        "opensource",
+        "programming"
+      ],
+      "author": "aiNohY6g",
+      "contentId": "e06f5204c3ed"
+    },
+    {
+      "id": "88bc7e15a17b",
+      "title": "An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead",
+      "link": "https://thenewstack.io/ruby-ai-agent-debugger/",
+      "description": "AI coding agents can run into a peculiar problem when debugging Ruby applications. If the agent’s shell tool waits for The post An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead appeared first on The New Stack .",
+      "thumbnail": "https://cdn.thenewstack.io/media/2026/12/5db329e1-alex-shuper-qsunqxc4age-unsplash-1024x576.jpg",
+      "source": "The New Stack",
+      "publishedAt": "2026-12-25T20:09:27.000Z",
+      "categories": [
+        "ai",
+        "programming"
+      ],
+      "author": "Amanda Caswell",
+      "contentId": "88bc7e15a17b"
+    },
+    {
+      "id": "441f6bbde9c8",
+      "title": "I Built a Ruby Compiler",
+      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "description": "87 points · 52 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-25T20:05:39.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "azhenley",
+      "contentId": "441f6bbde9c8"
+    },
+    {
+      "id": "cf5ae5a84331",
+      "title": "Disney Plus just gave Marvel fans the best Christmas present: a break",
+      "link": "https://www.polygon.com/disney-plus-marvel-television-break-avengers-secret-wars/",
+      "description": "There's only so many heroes one can handle",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/avengers-doomsday-final-trailer-screenshot.jpg",
+      "source": "Polygon",
+      "publishedAt": "2026-12-25T20:00:17.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Collier Jennings",
+      "contentId": "cf5ae5a84331"
+    },
+    {
+      "id": "ed76c0b96ecd",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "description": "182 points · 115 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-25T19:58:31.000Z",
+      "categories": [
+        "ai",
+        "programming"
+      ],
+      "author": "enraged_camel",
+      "contentId": "ed76c0b96ecd"
+    },
+    {
+      "id": "b10eee39ed43",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "link": "https://news.ycombinator.com/item?id=51053147",
+      "description": "",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-25T19:53:20.000Z",
+      "categories": [
+        "cybersecurity",
+        "programming"
+      ],
+      "author": "floweronthehill",
+      "contentId": "b10eee39ed43"
+    },
+    {
+      "id": "2b362ec4f711",
+      "title": "Hy4.1 Flash",
+      "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "description": "102 points · 14 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-25T19:50:33.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "tosh",
+      "contentId": "2b362ec4f711"
+    },
+    {
+      "id": "e2a41c743453",
+      "title": "Alfred Hitchcock’s Most Perfect Thriller Is Leaving Netflix Soon",
+      "link": "https://www.polygon.com/alfred-hitchcock-psycho-leaving-netflix/",
+      "description": "Psycho is worth watching even if you know the big twists",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24565949/11__844_.jpg",
+      "source": "Polygon",
+      "publishedAt": "2026-12-25T19:35:18.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Brian VanHooker",
+      "contentId": "e2a41c743453"
+    },
+    {
+      "id": "df397f7f5b0a",
+      "title": "Jev 1.16",
+      "link": "https://typesafe.ai/blog/jev-1-16",
+      "description": "144 points · 78 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-25T19:15:02.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "solatic",
+      "contentId": "df397f7f5b0a"
+    },
+    {
+      "id": "9eeccbcb000b",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "description": "113 points · 4 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-25T18:32:19.000Z",
+      "categories": [
+        "science",
+        "programming"
+      ],
+      "author": "tosh",
+      "contentId": "9eeccbcb000b"
+    },
+    {
+      "id": "9d43953e1118",
+      "title": "Challenging projects every programmer should try (2019)",
+      "link": "https://austinhenley.com/blog/challengingprojects.html",
+      "description": "122 points · 59 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-25T18:26:27.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "azhenley",
+      "contentId": "9d43953e1118"
+    },
+    {
+      "id": "eb119aff021b",
+      "title": "Freenet 1.0",
+      "link": "https://freenet.org/about/news/freenet-1-0/",
+      "description": "689 points · 225 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-25T18:01:56.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "theanonymousone",
+      "contentId": "eb119aff021b"
+    },
+    {
+      "id": "debcf0c86130",
+      "title": "What makes a quantum programming language?",
+      "link": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+      "description": "45 points · 9 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-25T17:59:16.000Z",
+      "categories": [
+        "programming",
+        "science"
+      ],
+      "author": "todsacerdoti",
+      "contentId": "debcf0c86130"
+    },
+    {
+      "id": "679d2d2898ab",
+      "title": "World's largest telescope dome perform its first half-turn",
+      "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "description": "69 points · 18 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-25T17:57:49.000Z",
+      "categories": [
+        "science",
+        "programming"
+      ],
+      "author": "Tomte",
+      "contentId": "679d2d2898ab"
     },
     {
       "id": "6191c4d1291f",
@@ -482,34 +927,6 @@
       "contentId": "6191c4d1291f"
     },
     {
-      "id": "efb94d112230",
-      "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
-      "link": "https://github.com/ErikHellman/kiri/",
-      "description": "",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-25T17:15:56.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "ehellman",
-      "contentId": "efb94d112230"
-    },
-    {
-      "id": "63d5c09d54da",
-      "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-      "link": "https://microsprite.com/",
-      "description": "14 points · 2 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-25T17:03:56.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "mighil",
-      "contentId": "63d5c09d54da"
-    },
-    {
       "id": "9636057f00ef",
       "title": "Meeting the Moment: A Global Fight for a Free Internet",
       "link": "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet",
@@ -525,76 +942,6 @@
       "contentId": "9636057f00ef"
     },
     {
-      "id": "06cbbcb9e1e9",
-      "title": "Paramount’s Brutal Survival Thriller Just Delivered One of Its Most Powerful Episodes Yet",
-      "link": "https://www.polygon.com/yellowjackets-season-4-episode-6-queer-tai-van/",
-      "description": "The “Other Ty\" episode is one of the best of Yellowjackets season 4, exploring the cost of ambition in a time of prejudice.",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/taissa-turner-yellowjackets.jpg",
-      "source": "Polygon",
-      "publishedAt": "2026-12-25T17:00:17.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Aimee Hart",
-      "contentId": "06cbbcb9e1e9"
-    },
-    {
-      "id": "b4d02b51c327",
-      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
-      "link": "https://rejigged.app/",
-      "description": "",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-25T16:49:28.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "watersb1323",
-      "contentId": "b4d02b51c327"
-    },
-    {
-      "id": "833775c070ff",
-      "title": "What free games are on Epic Games Store today (Dec. 23)?",
-      "link": "https://www.polygon.com/epic-games-store-free-games-december-2026-download/",
-      "description": "The Epic Games Store is giving away a new free PC game each day until the end of the year.",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/polygon-graphic-free-game-sale-banner-epic-games.jpg",
-      "source": "Polygon",
-      "publishedAt": "2026-12-25T16:37:38.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Austin Manchester",
-      "contentId": "833775c070ff"
-    },
-    {
-      "id": "0b0e0f9bc37a",
-      "title": "Everything We Know About Avengers: Secret Wars",
-      "link": "https://www.polygon.com/avengers-secret-wars-release-date-cast-story/",
-      "description": "Marvel Studios' Avengers: Secret Wars arrives in 2027, revealing what's next for the MCU after the events of Avengers: Doomsday.",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25548889/avengers_secret_wars_logo.jpg",
-      "source": "Polygon",
-      "publishedAt": "2026-12-25T16:30:18.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Michael McWhertor",
-      "contentId": "0b0e0f9bc37a"
-    },
-    {
-      "id": "577c38c99564",
-      "title": "Christmas HN Edition?",
-      "link": "https://news.ycombinator.com/item?id=51050983",
-      "description": "67 points · 26 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-25T16:21:43.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "hmokiguess",
-      "contentId": "577c38c99564"
-    },
-    {
       "id": "4fec30262268",
       "title": "Earendil, the team behind Pi, thinks coding agents are too lonely",
       "link": "https://thenewstack.io/pi-roam-agent-multiplayer/",
@@ -607,64 +954,6 @@
       ],
       "author": "Ritoban Mukherjee",
       "contentId": "4fec30262268"
-    },
-    {
-      "id": "bb85ab653eb7",
-      "title": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
-      "link": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/",
-      "description": "7 points · 4 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-25T16:13:28.000Z",
-      "categories": [
-        "ai",
-        "programming"
-      ],
-      "author": "patrick_rtk",
-      "contentId": "bb85ab653eb7"
-    },
-    {
-      "id": "3b7bfeb98ea6",
-      "title": "Gary Larson's 10 Greatest Far Side Comics, Ranked",
-      "link": "https://www.polygon.com/best-far-side-comics-ranked-gary-larson/",
-      "description": "Gary Larson's comic strip The Far Side was at its greatest when it was really, really funny. That's why is these are his 10 best comics",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/screen-shot-2026-09-10-at-11-12-25-am.jpg",
-      "source": "Polygon",
-      "publishedAt": "2026-12-25T16:11:17.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Brian VanHooker",
-      "contentId": "3b7bfeb98ea6"
-    },
-    {
-      "id": "1f761625e138",
-      "title": "The Witcher 3 Creators Reveal Why Their Biggest Games Won't Ever Be Truly Finished",
-      "link": "https://www.polygon.com/witcher-3-ongoing-game-interview-cdpr/",
-      "description": "The Witcher 3: Wild Hunt won Best Ongoing Game at the 2026 Game Awards. CDPR tells Polygon how the studio approaches always-on development.",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/tw3re_launch_character_close_up_geralt_pc_16x9_clean.png",
-      "source": "Polygon",
-      "publishedAt": "2026-12-25T16:00:17.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Ari Notis",
-      "contentId": "1f761625e138"
-    },
-    {
-      "id": "b6e88a239882",
-      "title": "Inference Cooperative is AI under users' control",
-      "link": "https://docs.inference.coop/",
-      "description": "106 points · 32 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-25T15:49:54.000Z",
-      "categories": [
-        "ai",
-        "programming"
-      ],
-      "author": "ntnsndr",
-      "contentId": "b6e88a239882"
     },
     {
       "id": "e5f56fa3b2ca",
@@ -683,24 +972,8 @@
       "contentId": "e5f56fa3b2ca"
     },
     {
-      "id": "4f2ac1f04158",
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "link": "https://news.ycombinator.com/item?id=51050528",
-      "description": "",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-25T15:34:21.000Z",
-      "categories": [
-        "ai",
-        "cybersecurity",
-        "science"
-      ],
-      "author": "dmitriisn",
-      "contentId": "4f2ac1f04158"
-    },
-    {
       "id": "68e14a848357",
-      "title": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make — video demonstrates large contraption downing four quadcopters",
+      "title": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make",
       "link": "https://www.tomshardware.com/tech-industry/drones/homemade-1-640ft-range-microwave-drone-defense-system-costs-just-usd270-to-make-video-demonstrates-large-contraption-downing-four-quadcopters",
       "description": "Tech Ingredients democratizes drone defense with a homemade drone killer that costs around $270 in total to put together.",
       "thumbnail": "https://cdn.mos.cms.futurecdn.net/ZAKr5P477BEHmzgL45dSdM-1920-80.jpg",
@@ -726,49 +999,6 @@
       ],
       "author": "Lawrence Abrams",
       "contentId": "4a3ad37d1c0f"
-    },
-    {
-      "id": "5b7690be3abe",
-      "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
-      "link": "https://news.ycombinator.com/item?id=51050386",
-      "description": "42 points · 38 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-25T15:19:36.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "fandorin",
-      "contentId": "5b7690be3abe"
-    },
-    {
-      "id": "87f267ce2ad8",
-      "title": "Say Goodbye to Brad Pitt’s 123-Minute Sci-Fi Masterpiece on Netflix",
-      "link": "https://www.polygon.com/brad-pitt-space-sci-fi-movie-leaving-netflix/",
-      "description": "This beautiful space movie is a somber exploration of human connection.",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mv5bnjg1nwu0zgytzmvlys00nge2lwfhn2mty2njogm1zwjhy2jkxkeyxkfqcgc-_v1_.jpg",
-      "source": "Polygon",
-      "publishedAt": "2026-12-25T15:00:17.000Z",
-      "categories": [
-        "science",
-        "gaming"
-      ],
-      "author": "Debopriyaa Dutta",
-      "contentId": "87f267ce2ad8"
-    },
-    {
-      "id": "b25959b30f75",
-      "title": "5 Wild ‘Avengers: Doomsday’ Theories Marvel Fans Desperately Want to Believe",
-      "link": "https://www.polygon.com/avengers-doomsday-secret-wars-fan-theories-hopium/",
-      "description": "From Rune King Thor to Loki’s master plan, these five Avengers: Doomsday fan theories offer hope for Avengers: Secret Wars.",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/magneto-doomsday-1.jpg",
-      "source": "Polygon",
-      "publishedAt": "2026-12-25T15:00:17.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Ryan Epps",
-      "contentId": "b25959b30f75"
     },
     {
       "id": "3c21bdf97546",
@@ -828,30 +1058,14 @@
       "contentId": "b59e7d4d7825"
     },
     {
-      "id": "c61199643eed",
-      "title": "Found a backdoor on my NixOS laptop",
-      "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-      "description": "337 points · 210 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-25T14:59:10.000Z",
-      "categories": [
-        "hardware",
-        "programming"
-      ],
-      "author": "aendruk",
-      "contentId": "c61199643eed"
-    },
-    {
       "id": "711fb810007c",
-      "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory — residents complain about black smoke and heat, but gov’t leaves judgment call to developers, others",
+      "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory",
       "link": "https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others",
       "description": "Inzai City residents are suing the private company that approved the project, arguing that these are factories and shouldn't be placed near homes.",
       "thumbnail": "https://cdn.mos.cms.futurecdn.net/SbNvBWUfbPVkt2pAPk8Ccm-1920-80.png",
       "source": "Tom's Hardware",
       "publishedAt": "2026-12-25T14:30:00.000Z",
       "categories": [
-        "programming",
         "cloud",
         "hardware"
       ],
@@ -871,51 +1085,6 @@
       ],
       "author": "Michael Potuck",
       "contentId": "03bc285d81f1"
-    },
-    {
-      "id": "4a1f19c02b49",
-      "title": "Coinbase Hack – $80M+ Stolen",
-      "link": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
-      "description": "180 points · 34 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-25T14:24:43.000Z",
-      "categories": [
-        "cybersecurity",
-        "programming"
-      ],
-      "author": "frostbyte64",
-      "contentId": "4a1f19c02b49"
-    },
-    {
-      "id": "62eea42033cc",
-      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-      "link": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
-      "description": "47 points · 9 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-25T14:05:26.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "vegetable",
-      "contentId": "62eea42033cc"
-    },
-    {
-      "id": "3edf8d050480",
-      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
-      "link": "https://github.com/cl3m/swift-native",
-      "description": "",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-25T14:02:29.000Z",
-      "categories": [
-        "ai",
-        "programming",
-        "hardware"
-      ],
-      "author": "cl3m",
-      "contentId": "3edf8d050480"
     },
     {
       "id": "90aff02431b9",
@@ -949,34 +1118,6 @@
       "contentId": "47a8843f1f8f"
     },
     {
-      "id": "158d7f830852",
-      "title": "The 11 Best RPGs Under $20 in the Steam Winter Sale",
-      "link": "https://www.polygon.com/best-rpgs-under-20-steam-winter-sale/",
-      "description": "From Disco Elysium to Cyberpunk 2077, these 11 RPGs in the Steam Winter Sale cost under $20 and can fill your holiday break and then some",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/persona-5-royal-gang.webp",
-      "source": "Polygon",
-      "publishedAt": "2026-12-25T14:00:17.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Rebecca Corgan",
-      "contentId": "158d7f830852"
-    },
-    {
-      "id": "76f2ede4a432",
-      "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
-      "link": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
-      "description": "48 points · 5 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-25T14:00:12.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "drchiu",
-      "contentId": "76f2ede4a432"
-    },
-    {
       "id": "cf890c362a4b",
       "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
       "link": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
@@ -1003,20 +1144,6 @@
       ],
       "author": "Rachel Weber",
       "contentId": "81b07ff39fce"
-    },
-    {
-      "id": "ff7027e9247b",
-      "title": "The Grug Brained Developer (2022)",
-      "link": "https://grugbrain.dev/",
-      "description": "420 points · 140 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-25T13:35:44.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "tosh",
-      "contentId": "ff7027e9247b"
     },
     {
       "id": "9df0c3a7cd3a",
@@ -1095,20 +1222,6 @@
       "contentId": "42a9502f83e5"
     },
     {
-      "id": "10b88bd0c758",
-      "title": "France suspends online fine payments after ANSSI confirms compromise",
-      "link": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
-      "description": "101 points · 25 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-25T12:52:34.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "Michael_Kantor",
-      "contentId": "10b88bd0c758"
-    },
-    {
       "id": "54b5490e5ea2",
       "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings",
       "link": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
@@ -1122,20 +1235,6 @@
       ],
       "author": "Jowi Morales",
       "contentId": "54b5490e5ea2"
-    },
-    {
-      "id": "6cc9546165bd",
-      "title": "Star Trek: Picard Showrunner Officially Admits Star Trek: Legacy May Have Missed Its Window",
-      "link": "https://www.polygon.com/star-trek-picard-terry-matalas-interview-patrcick-stewart-legacy-hbo/",
-      "description": "Star Trek: Picard showrunner Terry Matalas says the undeveloped Legacy series may never happen following the death of Patrick Stewart",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22836091/picard_season_2_evil_picard.jpg",
-      "source": "Polygon",
-      "publishedAt": "2026-12-25T12:30:17.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Willa Rowe",
-      "contentId": "6cc9546165bd"
     },
     {
       "id": "d0a4efe35006",
@@ -2952,20 +3051,6 @@
       "contentId": "0052d10a6a37"
     },
     {
-      "id": "8921d9d00217",
-      "title": "Tesla makes its first Cybercab delivery to an external customer",
-      "link": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
-      "description": "Tesla delivered its first Cybercab for personal use, a bit more than a month after it started taking orders.",
-      "thumbnail": "https://www.engadget.com/img/gallery/tesla-makes-its-first-cybercab-delivery-to-an-external-customer/l-intro-1798104342.jpg",
-      "source": "Engadget",
-      "publishedAt": "2026-12-24T09:29:46.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "staff@engadget.com (Mariella Moon)",
-      "contentId": "8921d9d00217"
-    },
-    {
       "id": "6d938dfcbf34",
       "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
@@ -3191,20 +3276,6 @@
       "author": "Jamshir Qureshi"
     },
     {
-      "id": "6b57f37b36ef",
-      "title": "California Weighs $2.5M Waymo Fine Over Transporting Minors",
-      "link": "https://www.cnet.com/roadshow/automobiles/california-proposed-waymo-fine-transporting-minors-in-robotaxi/",
-      "description": "State regulators say Waymo has run afoul of rules prohibiting robotaxi trips for unaccompanied riders under 18.",
-      "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/ace52b13-e59e-44ee-b68d-dcfa84f01798.png",
-      "source": "CNET",
-      "publishedAt": "2026-12-23T21:41:55.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Antuan Goodwin",
-      "contentId": "6b57f37b36ef"
-    },
-    {
       "id": "8d68c5f84ed9",
       "title": "Here’s every Emmy, Grammy, Oscar, and Tony Apple TV won in 2026",
       "link": "https://9to5mac.com/2026/12/23/heres-every-emmy-grammy-oscar-and-tony-apple-tv-won-in-2026/",
@@ -3273,22 +3344,6 @@
       ],
       "author": "Bill Toulas",
       "contentId": "32a326985973"
-    },
-    {
-      "id": "ce97e054bdb7",
-      "title": "iOS 27.4 release date: Here’s when to expect new iPhone features",
-      "link": "https://9to5mac.com/2026/12/23/ios-27-4-release-date-heres-when-to-expect-new-iphone-features/",
-      "description": "iOS 27.4 is coming soon as the next major iPhone update, here’s when to expect the new software’s public release. more…",
-      "thumbnail": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/ios-27-4-icon-dark-fi.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-23T19:45:07.000Z",
-      "categories": [
-        "programming",
-        "hardware",
-        "mobile"
-      ],
-      "author": "Ryan Christoffel",
-      "contentId": "ce97e054bdb7"
     },
     {
       "id": "7d2d7bf04609",
@@ -3484,165 +3539,104 @@
       ],
       "author": "Casey Crownhart",
       "contentId": "77f2236660bf"
-    },
-    {
-      "id": "c400439ee7c4",
-      "title": "See the data behind our investigation of deaths at the border",
-      "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "description": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information co",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AP22270725694999.jpg?resize=1200,600",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-23T17:00:00.000Z",
-      "categories": [
-        "privacy",
-        "ai"
-      ],
-      "author": "James O'Donnell",
-      "contentId": "c400439ee7c4"
-    },
-    {
-      "id": "394918179be1",
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "description": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agent",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-23T17:00:00.000Z",
-      "categories": [
-        "privacy",
-        "ai"
-      ],
-      "author": "Lillian Perlmutter, James O'Donnell",
-      "contentId": "394918179be1"
-    },
-    {
-      "id": "1118a48abfb9",
-      "title": "Claude Opus 5.6 vs. Opus 5.5: Anthropic said it’s substantially better, so we tested it",
-      "link": "https://thenewstack.io/claude-opus-5-6-tested/",
-      "description": "Anthropic launched Claude Opus 5.6 on Monday, December 21st, calling it a substantial improvement over Claude Opus 5.5. With what The post Claude Opus 5.6 vs. Opus 5.5: Anthropic said it’s substantially better, so we tested it appeared first on The New Stack .",
-      "thumbnail": "https://cdn.thenewstack.io/media/2026/12/5e612391-alghozy-yx1cnb_mb1e-unsplash-1024x779.jpg",
-      "source": "The New Stack",
-      "publishedAt": "2026-12-23T17:00:00.000Z",
-      "categories": [
-        "ai",
-        "programming"
-      ],
-      "author": "Jessica Wachtel",
-      "contentId": "1118a48abfb9"
-    },
-    {
-      "id": "19aad4bd7cd5",
-      "title": "Mind the gap: Closing the AI trust gap for developers",
-      "link": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
-      "description": "Developer trust is synonymous with a willingness to deploy AI-generated code to production systems with minimal human review, as well as assurance that AI tools aren’t introducing unacceptable risks and technical debt that will burden you down the line.",
-      "thumbnail": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/2b91cb6c6784765415373bfd00ceba147404ecb4-12000x6293.jpg?rect=7,0,11987,6293&w=1200&h=630&auto=format",
-      "source": "Stack Overflow Blog",
-      "publishedAt": "2026-12-23T16:59:22.000Z",
-      "categories": [
-        "ai",
-        "programming",
-        "business"
-      ],
-      "author": "Eira May",
-      "contentId": "19aad4bd7cd5"
     }
   ],
   "github": [
     {
+      "name": "Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 18084,
+      "starsToday": 950,
+      "url": "https://github.com/Thysrael/Horizon"
+    },
+    {
       "name": "ccch1mneyyy/dsh-Go",
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
-      "stars": 77355,
-      "starsToday": 2386,
+      "stars": 77676,
+      "starsToday": 2375,
       "url": "https://github.com/ccch1mneyyy/dsh-Go"
     },
     {
       "name": "google-gemini/demolab",
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
-      "stars": 10040,
-      "starsToday": 882,
+      "stars": 10207,
+      "starsToday": 870,
       "url": "https://github.com/google-gemini/demolab"
     },
     {
       "name": "alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars": 61192,
-      "starsToday": 455,
+      "stars": 61275,
+      "starsToday": 469,
       "url": "https://github.com/alibaba/open-code-review"
     },
     {
       "name": "mlflow/mlflow",
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
-      "stars": 30240,
-      "starsToday": 95,
+      "stars": 30314,
+      "starsToday": 69,
       "url": "https://github.com/mlflow/mlflow"
     },
     {
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
-      "stars": 171476,
-      "starsToday": 1963,
+      "stars": 171790,
+      "starsToday": 1962,
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
     },
     {
       "name": "kalil0321/reverse-api-engineer",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
-      "stars": 11229,
-      "starsToday": 1522,
+      "stars": 11564,
+      "starsToday": 1504,
       "url": "https://github.com/kalil0321/reverse-api-engineer"
     },
     {
       "name": "Gamer92000/echo-dot-assist",
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
-      "stars": 3652,
-      "starsToday": 293,
+      "stars": 3768,
+      "starsToday": 281,
       "url": "https://github.com/Gamer92000/echo-dot-assist"
     },
     {
       "name": "ccch1mneyyy/dsh-TUI",
       "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
       "language": "TypeScript",
-      "stars": 9602,
-      "starsToday": 55,
+      "stars": 9668,
+      "starsToday": 83,
       "url": "https://github.com/ccch1mneyyy/dsh-TUI"
     },
     {
       "name": "pydantic/monty",
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
-      "stars": 10137,
-      "starsToday": 281,
+      "stars": 10223,
+      "starsToday": 294,
       "url": "https://github.com/pydantic/monty"
     },
     {
       "name": "armanlife/arman-vpn-client",
       "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "language": "Go",
-      "stars": 2369,
-      "starsToday": 396,
+      "stars": 2491,
+      "starsToday": 340,
       "url": "https://github.com/armanlife/arman-vpn-client"
     },
     {
       "name": "thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "stars": 25796,
-      "starsToday": 301,
+      "stars": 26024,
+      "starsToday": 354,
       "url": "https://github.com/thesysdev/openui"
-    },
-    {
-      "name": "BerriAI/litellm",
-      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-      "language": "Python",
-      "stars": 66000,
-      "starsToday": 267,
-      "url": "https://github.com/BerriAI/litellm"
     }
   ],
   "podcasts": [
