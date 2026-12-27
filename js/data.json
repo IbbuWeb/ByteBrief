@@ -1,6 +1,36 @@
 {
-  "generatedAt": "2026-12-26T21:52:06.438Z",
+  "generatedAt": "2026-12-27T05:48:14.447Z",
   "articles": [
+    {
+      "title": "The Dark Side of China’s Perfect Cars",
+      "link": "https://www.youtube.com/watch?v=awjlMCCdqXw",
+      "source": "Mrwhosetheboss",
+      "category": "mobile",
+      "categories": [
+        "mobile"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "1mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/awjlMCCdqXw/hq720.jpg",
+      "videoId": "awjlMCCdqXw",
+      "views": 27000000,
+      "video": true
+    },
+    {
+      "title": "Why GTA 6 is a Bigger Deal Than You Think",
+      "link": "https://www.youtube.com/watch?v=NrF4mkTmuTU",
+      "source": "Mrwhosetheboss",
+      "category": "mobile",
+      "categories": [
+        "mobile"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "1mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/NrF4mkTmuTU/hq720.jpg",
+      "videoId": "NrF4mkTmuTU",
+      "views": 15000000,
+      "video": true
+    },
     {
       "title": "Why the Internet is Dying.",
       "link": "https://www.youtube.com/watch?v=QGIY1frbVik",
@@ -9,11 +39,11 @@
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-10T11:22:37.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "2w ago",
       "thumbnail": "https://i.ytimg.com/vi/QGIY1frbVik/hq720.jpg",
       "videoId": "QGIY1frbVik",
-      "views": 11248741,
+      "views": 11000000,
       "video": true
     },
     {
@@ -24,26 +54,26 @@
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-06T20:48:09.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "2w ago",
       "thumbnail": "https://i.ytimg.com/vi/m4sSThxGQL4/hq720.jpg",
       "videoId": "m4sSThxGQL4",
-      "views": 9401921,
+      "views": 9400000,
       "video": true
     },
     {
-      "title": "How many times I've been asked for a free phone.",
-      "link": "https://www.youtube.com/watch?v=KfLqv_aqybY",
+      "title": "The iPhone Duo’s Bizarre Comeback",
+      "link": "https://www.youtube.com/watch?v=SyLzrF7LeUY",
       "source": "Mrwhosetheboss",
       "category": "mobile",
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-11-26T12:53:54.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/KfLqv_aqybY/hq720.jpg",
-      "videoId": "KfLqv_aqybY",
-      "views": 7407860,
+      "publishedAt": null,
+      "publishedLabel": "1mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/SyLzrF7LeUY/hq720.jpg",
+      "videoId": "SyLzrF7LeUY",
+      "views": 7100000,
       "video": true
     },
     {
@@ -54,11 +84,26 @@
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-19T02:11:29.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "8d ago",
       "thumbnail": "https://i.ytimg.com/vi/565uU9YEP18/hq720.jpg",
       "videoId": "565uU9YEP18",
-      "views": 6274919,
+      "views": 6300000,
+      "video": true
+    },
+    {
+      "title": "Welcome to MKBHQ! The Ultimate Video Studio Tour",
+      "link": "https://www.youtube.com/watch?v=ZvqYNSnsIDY",
+      "source": "Marques Brownlee",
+      "category": "mobile",
+      "categories": [
+        "mobile"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "4w ago",
+      "thumbnail": "https://i.ytimg.com/vi/ZvqYNSnsIDY/hq720.jpg",
+      "videoId": "ZvqYNSnsIDY",
+      "views": 5500000,
       "video": true
     },
     {
@@ -69,11 +114,11 @@
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-16T22:47:30.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "10d ago",
       "thumbnail": "https://i.ytimg.com/vi/FKPw0JcmFrE/hq720.jpg",
       "videoId": "FKPw0JcmFrE",
-      "views": 5052919,
+      "views": 5000000,
       "video": true
     },
     {
@@ -84,11 +129,26 @@
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-04T11:12:01.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "3w ago",
       "thumbnail": "https://i.ytimg.com/vi/qzK2hSTWCZU/hq720.jpg",
       "videoId": "qzK2hSTWCZU",
-      "views": 4878508,
+      "views": 4800000,
+      "video": true
+    },
+    {
+      "title": "I've Been Keeping This A Secret",
+      "link": "https://www.youtube.com/watch?v=-Cd_JmKG1SM",
+      "source": "Marques Brownlee",
+      "category": "mobile",
+      "categories": [
+        "mobile"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "1mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/-Cd_JmKG1SM/hq720.jpg",
+      "videoId": "-Cd_JmKG1SM",
+      "views": 4600000,
       "video": true
     },
     {
@@ -99,11 +159,26 @@
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-23T21:05:39.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "3d ago",
       "thumbnail": "https://i.ytimg.com/vi/UuPoIBXOttw/hq720.jpg",
       "videoId": "UuPoIBXOttw",
-      "views": 3562542,
+      "views": 3600000,
+      "video": true
+    },
+    {
+      "title": "The NVIDIA Scandal Goes Deeper than You Think",
+      "link": "https://www.youtube.com/watch?v=PptRrzYY61w",
+      "source": "ColdFusion",
+      "category": "tech",
+      "categories": [
+        "tech"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "1mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/PptRrzYY61w/hq720.jpg",
+      "videoId": "PptRrzYY61w",
+      "views": 2900000,
       "video": true
     },
     {
@@ -118,7 +193,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/aPqG5OIbiJo/hq720.jpg",
       "videoId": "aPqG5OIbiJo",
-      "views": 2640152,
+      "views": 2664815,
       "video": true
     },
     {
@@ -133,7 +208,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/kQf7sUyjQ_o/hq720.jpg",
       "videoId": "kQf7sUyjQ_o",
-      "views": 2614246,
+      "views": 2615749,
       "video": true
     },
     {
@@ -144,11 +219,11 @@
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-23T11:13:38.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "3d ago",
       "thumbnail": "https://i.ytimg.com/vi/7OFVKTmT1pI/hq720.jpg",
       "videoId": "7OFVKTmT1pI",
-      "views": 2570580,
+      "views": 2600000,
       "video": true
     },
     {
@@ -163,22 +238,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/I0wufgGa6VI/hq720.jpg",
       "videoId": "I0wufgGa6VI",
-      "views": 2465959,
-      "video": true
-    },
-    {
-      "title": "10Gbps!",
-      "link": "https://www.youtube.com/watch?v=E-LHnS-93Do",
-      "source": "Marques Brownlee",
-      "category": "mobile",
-      "categories": [
-        "mobile"
-      ],
-      "publishedAt": "2026-12-09T19:40:07.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/E-LHnS-93Do/hq720.jpg",
-      "videoId": "E-LHnS-93Do",
-      "views": 2366100,
+      "views": 2488292,
       "video": true
     },
     {
@@ -193,7 +253,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/04MpTEsSTHE/hq720.jpg",
       "videoId": "04MpTEsSTHE",
-      "views": 1971888,
+      "views": 1982057,
       "video": true
     },
     {
@@ -208,7 +268,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/gDui2Yjezmo/hq720.jpg",
       "videoId": "gDui2Yjezmo",
-      "views": 1861268,
+      "views": 1863064,
       "video": true
     },
     {
@@ -223,7 +283,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/JQ9DVTD6fGw/hq720.jpg",
       "videoId": "JQ9DVTD6fGw",
-      "views": 1730035,
+      "views": 1730936,
       "video": true
     },
     {
@@ -234,41 +294,11 @@
       "categories": [
         "tech"
       ],
-      "publishedAt": "2026-11-30T13:56:53.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "3w ago",
       "thumbnail": "https://i.ytimg.com/vi/HogW-SBsYE4/hq720.jpg",
       "videoId": "HogW-SBsYE4",
-      "views": 1552619,
-      "video": true
-    },
-    {
-      "title": "Is Your Phone SPYING On You?",
-      "link": "https://www.youtube.com/watch?v=gz1WB2BJuXQ",
-      "source": "Mrwhosetheboss",
-      "category": "mobile",
-      "categories": [
-        "mobile"
-      ],
-      "publishedAt": "2026-12-09T11:26:51.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/gz1WB2BJuXQ/hq720.jpg",
-      "videoId": "gz1WB2BJuXQ",
-      "views": 1541248,
-      "video": true
-    },
-    {
-      "title": "Every Other Laptop is WEAK",
-      "link": "https://www.youtube.com/watch?v=EfQBoVmV-Xw",
-      "source": "Linus Tech Tips",
-      "category": "hardware",
-      "categories": [
-        "hardware"
-      ],
-      "publishedAt": "2026-12-19T17:02:56.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/EfQBoVmV-Xw/hq720.jpg",
-      "videoId": "EfQBoVmV-Xw",
-      "views": 1433211,
+      "views": 1500000,
       "video": true
     },
     {
@@ -279,41 +309,11 @@
       "categories": [
         "tech"
       ],
-      "publishedAt": "2026-11-28T12:38:43.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "4w ago",
       "thumbnail": "https://i.ytimg.com/vi/qV-JDd4V41k/hq720.jpg",
       "videoId": "qV-JDd4V41k",
-      "views": 1408537,
-      "video": true
-    },
-    {
-      "title": "Santa IS Real",
-      "link": "https://www.youtube.com/watch?v=_9Jn2j6tcO0",
-      "source": "Marques Brownlee",
-      "category": "mobile",
-      "categories": [
-        "mobile"
-      ],
-      "publishedAt": "2026-12-21T22:27:23.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/_9Jn2j6tcO0/hq720.jpg",
-      "videoId": "_9Jn2j6tcO0",
-      "views": 1345068,
-      "video": true
-    },
-    {
-      "title": "Ai has gone too far this time…",
-      "link": "https://www.youtube.com/watch?v=8aDW-BJerdg",
-      "source": "Linus Tech Tips",
-      "category": "hardware",
-      "categories": [
-        "hardware"
-      ],
-      "publishedAt": "2026-12-17T23:36:22.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/8aDW-BJerdg/hq720.jpg",
-      "videoId": "8aDW-BJerdg",
-      "views": 1222383,
+      "views": 1400000,
       "video": true
     },
     {
@@ -324,11 +324,41 @@
       "categories": [
         "hardware"
       ],
-      "publishedAt": "2026-12-22T17:06:33.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "4d ago",
       "thumbnail": "https://i.ytimg.com/vi/Vp3NE0XldBk/hq720.jpg",
       "videoId": "Vp3NE0XldBk",
-      "views": 1212639,
+      "views": 1200000,
+      "video": true
+    },
+    {
+      "title": "Something Strange is Going on With NVIDIA",
+      "link": "https://www.youtube.com/watch?v=UWvObtGg6Rk",
+      "source": "ColdFusion",
+      "category": "tech",
+      "categories": [
+        "tech"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "1mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/UWvObtGg6Rk/hq720.jpg",
+      "videoId": "UWvObtGg6Rk",
+      "views": 1100000,
+      "video": true
+    },
+    {
+      "title": "Hi Sam Altman, I’m Back",
+      "link": "https://www.youtube.com/watch?v=AOaLcLb3pEw",
+      "source": "Linus Tech Tips",
+      "category": "hardware",
+      "categories": [
+        "hardware"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "12h ago",
+      "thumbnail": "https://i.ytimg.com/vi/AOaLcLb3pEw/hq720.jpg",
+      "videoId": "AOaLcLb3pEw",
+      "views": 1000000,
       "video": true
     },
     {
@@ -339,11 +369,11 @@
       "categories": [
         "hardware"
       ],
-      "publishedAt": "2026-12-21T17:14:35.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "5d ago",
       "thumbnail": "https://i.ytimg.com/vi/Jhg45kqunuE/hq720.jpg",
       "videoId": "Jhg45kqunuE",
-      "views": 894593,
+      "views": 899000,
       "video": true
     },
     {
@@ -354,11 +384,11 @@
       "categories": [
         "tech"
       ],
-      "publishedAt": "2026-12-16T16:16:22.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "10d ago",
       "thumbnail": "https://i.ytimg.com/vi/x30_deipx-w/hq720.jpg",
       "videoId": "x30_deipx-w",
-      "views": 772470,
+      "views": 774000,
       "video": true
     },
     {
@@ -369,11 +399,11 @@
       "categories": [
         "tech"
       ],
-      "publishedAt": "2026-12-23T20:24:38.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "3d ago",
       "thumbnail": "https://i.ytimg.com/vi/31-bhwAcNe0/hq720.jpg",
       "videoId": "31-bhwAcNe0",
-      "views": 606947,
+      "views": 620000,
       "video": true
     },
     {
@@ -384,11 +414,11 @@
       "categories": [
         "hardware"
       ],
-      "publishedAt": "2026-12-23T17:01:26.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "3d ago",
       "thumbnail": "https://i.ytimg.com/vi/Teld-6wky0I/hq720.jpg",
       "videoId": "Teld-6wky0I",
-      "views": 569031,
+      "views": 584000,
       "video": true
     },
     {
@@ -403,7 +433,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/U0vZGrnEKIo/hq720.jpg",
       "videoId": "U0vZGrnEKIo",
-      "views": 555287,
+      "views": 564189,
       "video": true
     },
     {
@@ -418,38 +448,440 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/BO2xMRIo_CQ/hq720.jpg",
       "videoId": "BO2xMRIo_CQ",
-      "views": 453654,
+      "views": 455059,
       "video": true
     },
     {
-      "title": "Sign In or Die",
-      "link": "https://www.youtube.com/watch?v=PijivuxggzU",
-      "source": "TechLinked",
-      "category": "tech",
-      "categories": [
-        "tech"
-      ],
-      "publishedAt": "2026-12-19T01:29:38.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/PijivuxggzU/hq720.jpg",
-      "videoId": "PijivuxggzU",
-      "views": 452147,
-      "video": true
-    },
-    {
-      "title": "Hi Sam Altman, I’m Back",
-      "link": "https://www.youtube.com/watch?v=AOaLcLb3pEw",
-      "source": "Linus Tech Tips",
-      "category": "hardware",
+      "id": "22b3dae18198",
+      "title": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
+      "link": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box/",
+      "description": "Apple is bringing blind boxes to its New Year sale in Japan. Starting January 2, Apple will sell a limited-edition Daruma AirTag case from Native Union for ¥3,800 (about $23.50). You won’t know which of the six designs you bought until you open the box. more…",
+      "thumbnail": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/daruma-airtag-cases-japan-wide.png?w=1600",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-27T04:47:59.000Z",
       "categories": [
         "hardware"
       ],
-      "publishedAt": "2026-12-26T17:45:30.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/AOaLcLb3pEw/hq720.jpg",
-      "videoId": "AOaLcLb3pEw",
-      "views": 377852,
-      "video": true
+      "author": "Zac Hall",
+      "contentId": "22b3dae18198"
+    },
+    {
+      "id": "48fbd8e1370b",
+      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "link": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "description": "9 points · 2 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-27T04:36:46.000Z",
+      "categories": [
+        "science",
+        "programming"
+      ],
+      "author": "JDDunn9",
+      "contentId": "48fbd8e1370b"
+    },
+    {
+      "id": "271add791d1f",
+      "title": "New Model Decay",
+      "link": "https://jeremycai.com/writing/new-model-decay",
+      "description": "22 points · 15 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-27T04:25:33.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "jjeremycai",
+      "contentId": "271add791d1f"
+    },
+    {
+      "id": "319ab42324ca",
+      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+      "link": "https://osaidefense.org/",
+      "description": "17 points · 2 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-27T04:16:32.000Z",
+      "categories": [
+        "ai",
+        "programming"
+      ],
+      "author": "simonpure",
+      "contentId": "319ab42324ca"
+    },
+    {
+      "id": "f31af8f65bc4",
+      "title": "3 Elite Movies To Watch on Netflix This Weekend",
+      "link": "https://www.polygon.com/elite-movies-watch-netflix-weekend/",
+      "description": "Check out these promising movie titles on the popular streaming service.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/la-bola-negra-still-4-1116x628.jpg",
+      "source": "Polygon",
+      "publishedAt": "2026-12-27T04:13:17.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Debopriyaa Dutta",
+      "contentId": "f31af8f65bc4"
+    },
+    {
+      "id": "ad268cda06aa",
+      "title": "Parrot – Find tests that pass without testing anything",
+      "link": "https://github.com/ghassan-gaidi/parrot",
+      "description": "12 points · 0 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-27T04:11:48.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "gg2574",
+      "contentId": "ad268cda06aa"
+    },
+    {
+      "id": "b703fd06f8d3",
+      "title": "Dither is a programming language for creative coding",
+      "link": "https://dither-lang.netlify.app/",
+      "description": "21 points · 2 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-27T03:57:34.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "droidjj",
+      "contentId": "b703fd06f8d3"
+    },
+    {
+      "id": "6e499354eb9d",
+      "title": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
+      "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "description": "23 points · 15 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-27T03:47:52.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "gmays",
+      "contentId": "6e499354eb9d"
+    },
+    {
+      "id": "246d2978ac98",
+      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Sunday, Dec. 27, #825",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-27-puzzle-825/",
+      "description": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #825 on Sunday, Dec. 27, then all four answers.",
+      "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
+      "source": "CNET",
+      "publishedAt": "2026-12-27T03:32:52.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "Gael Cooper",
+      "contentId": "246d2978ac98"
+    },
+    {
+      "id": "1ca575cdee2d",
+      "title": "Today’s NYT Strands Hints, Spangram and Answers for Sunday, Dec. 27, #1029",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-27-puzzle-1029/",
+      "description": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1029 on Sunday, Dec. 27.",
+      "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
+      "source": "CNET",
+      "publishedAt": "2026-12-27T02:57:33.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "Gael Cooper",
+      "contentId": "1ca575cdee2d"
+    },
+    {
+      "id": "b15171f5b90e",
+      "title": "Screen refresh led engineer to open wrong valve in $95M Shell explosion [pdf]",
+      "link": "https://www.csb.gov/assets/1/20/shell_investigation_report_publication.pdf",
+      "description": "14 points · 1 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-27T02:56:20.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "Jimmc414",
+      "contentId": "b15171f5b90e"
+    },
+    {
+      "id": "af9ca7a55eaa",
+      "title": "Ask HN: How Would AI Smell?",
+      "link": "https://news.ycombinator.com/item?id=51069669",
+      "description": "51 points · 50 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-27T02:48:26.000Z",
+      "categories": [
+        "ai",
+        "hardware",
+        "programming"
+      ],
+      "author": "alexgyurov",
+      "contentId": "af9ca7a55eaa"
+    },
+    {
+      "id": "2f49e16af757",
+      "title": "Today’s NYT Connections Hints and Answers for Sunday, Dec. 27, #1295",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-27-puzzle-1295/",
+      "description": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1295 on Sunday, Dec. 27, then all four answers.",
+      "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
+      "source": "CNET",
+      "publishedAt": "2026-12-27T02:47:21.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "Gael Cooper",
+      "contentId": "2f49e16af757"
+    },
+    {
+      "id": "4f3ff73bb275",
+      "title": "Netflix Officially Confirms New Twilight Series for Two Seasons",
+      "link": "https://www.polygon.com/twilight-netflix-new-series-midnight-sun/",
+      "description": "Midnight Sun, the retelling of Twilight from Edward Cullen's point of view, is coming to Netflix as a two-season animated series.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23286244/Twilight_main.jpeg",
+      "source": "Polygon",
+      "publishedAt": "2026-12-27T02:45:17.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Ashely Claudino",
+      "contentId": "4f3ff73bb275"
+    },
+    {
+      "id": "26288f9d9619",
+      "title": "Show HN: An ESP32 Car Gauge",
+      "link": "https://github.com/zhengnanli/round-gauge",
+      "description": "39 points · 12 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-27T02:35:48.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "subtlemuffins",
+      "contentId": "26288f9d9619"
+    },
+    {
+      "id": "8c13ed7382b1",
+      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+      "link": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "description": "43 points · 9 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-27T02:28:47.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "fivebuckshop",
+      "contentId": "8c13ed7382b1"
+    },
+    {
+      "id": "b70c11647f25",
+      "title": "Today’s NYT Wordle Hints, Answer and Help for Sunday, Dec. 27, #2017",
+      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-27-puzzle-2017/",
+      "description": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2017 on Sunday, Dec. 27, then the answer, plus yesterday’s word.",
+      "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
+      "source": "CNET",
+      "publishedAt": "2026-12-27T02:14:09.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "Gael Cooper",
+      "contentId": "b70c11647f25"
+    },
+    {
+      "id": "ef60eebcce93",
+      "title": "Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry",
+      "link": "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on/",
+      "description": "Belkin is now offering two new semi solid state batteries for your iPhone. There’s one 10,000mAh offering with a USB-C port for charging. The second is a 5,000mAh MagSafe offering , which offers 15W Qi2 charging. Both come in much lighter than you’d expect, and both offer premium aluminum builds tha",
+      "thumbnail": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/DSC03234.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-27T02:12:34.000Z",
+      "categories": [
+        "hardware"
+      ],
+      "author": "Michael Burkhardt",
+      "contentId": "ef60eebcce93"
+    },
+    {
+      "id": "cb6ded174756",
+      "title": "Don't waste your money by making the wrong PC upgrades",
+      "link": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/",
+      "description": "Certain PC hardware upgrades just aren't worth it because they don't necessarily deliver the meaningful benefits and enhancements you'd expect.",
+      "thumbnail": "https://www.engadget.com/img/gallery/dont-waste-your-money-by-making-the-wrong-pc-upgrades/l-intro-1797616414.jpg",
+      "source": "Engadget",
+      "publishedAt": "2026-12-27T01:30:00.000Z",
+      "categories": [
+        "hardware",
+        "tech"
+      ],
+      "author": "staff@engadget.com (Roger Fingas)",
+      "contentId": "cb6ded174756"
+    },
+    {
+      "id": "0d5db2259158",
+      "title": "11 Ways Star Wars Proved It’s Far From Dead in 2026",
+      "link": "https://www.polygon.com/star-wars-2026-best-movies-shows-books-series/",
+      "description": "Star Wars may not be the juggernaut it used to be, but as 2026 proves, Lucasfilm is still capable of delivering wins for a galaxy far, far away.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/star-wars-1977-uk-poster-detail.jpg",
+      "source": "Polygon",
+      "publishedAt": "2026-12-27T01:01:17.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Aimee Hart",
+      "contentId": "0d5db2259158"
+    },
+    {
+      "id": "1ac3c3811428",
+      "title": "How to block apps from using mobile data on your Android phone",
+      "link": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/",
+      "description": "If the apps on your Android phone are driving up your mobile data bill, you have options for limiting it. Sometimes, you can turn off data usage entirely.",
+      "thumbnail": "https://www.engadget.com/img/gallery/how-to-block-apps-from-using-mobile-data-on-your-android-phone/l-intro-1797635585.jpg",
+      "source": "Engadget",
+      "publishedAt": "2026-12-27T01:00:00.000Z",
+      "categories": [
+        "hardware",
+        "mobile",
+        "tech"
+      ],
+      "author": "staff@engadget.com (Nimrod Aldea)",
+      "contentId": "1ac3c3811428"
+    },
+    {
+      "id": "fcdc3b6c8790",
+      "title": "Stop using your cheap smart plugs — they could be a security risk",
+      "link": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk/",
+      "description": "Cheap smart plugs often have vulnerabilities that create back doors to your home network. Here are some things to check.",
+      "thumbnail": "https://www.engadget.com/img/gallery/stop-using-your-cheap-smart-plugs-they-could-be-a-security-risk/l-intro-1797883452.jpg",
+      "source": "Engadget",
+      "publishedAt": "2026-12-27T00:30:00.000Z",
+      "categories": [
+        "cybersecurity",
+        "tech"
+      ],
+      "author": "staff@engadget.com (Jonny Evans)",
+      "contentId": "fcdc3b6c8790"
+    },
+    {
+      "id": "867f491fe783",
+      "title": "10 devices that can be powered by an Ethernet cable",
+      "link": "https://www.engadget.com/2352438/devices-you-can-power-with-ethernet/",
+      "description": "If there's no power outlet available in a spot of your home, using a Power over Ethernet device can be an easier solution.",
+      "thumbnail": "https://www.engadget.com/img/gallery/10-devices-that-can-be-powered-by-an-ethernet-cable/l-intro-1797278431.jpg",
+      "source": "Engadget",
+      "publishedAt": "2026-12-27T00:15:00.000Z",
+      "categories": [
+        "hardware",
+        "tech"
+      ],
+      "author": "staff@engadget.com (Courtney Holt)",
+      "contentId": "867f491fe783"
+    },
+    {
+      "id": "a7368cc5f6ac",
+      "title": "Is it safe to leave LED lights on 24/7?",
+      "link": "https://www.engadget.com/2353087/is-it-safe-leave-led-lights-on-24-7/",
+      "description": "Modern bulbs are a big upgrade over the old incandescent kind. Here's how LEDs work and what to consider before you let one burn day and night.",
+      "thumbnail": "https://www.engadget.com/img/gallery/is-it-safe-to-leave-led-lights-on-247/l-intro-1797880882.jpg",
+      "source": "Engadget",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "staff@engadget.com (Nimrod Aldea)",
+      "contentId": "a7368cc5f6ac"
+    },
+    {
+      "id": "8d7dec03eca3",
+      "title": "The QR code iPhone and Android feature most people probably overlook",
+      "link": "https://www.engadget.com/2353159/wifi-sharing-qr-code-feature-android-iphone/",
+      "description": "Your Android or iPhone can generate a QR code that you can then place around your house or text to your friends to make your life a little more simple.",
+      "thumbnail": "https://www.engadget.com/img/gallery/the-qr-code-iphone-and-android-feature-most-people-probably-overlook/l-intro-1797881989.jpg",
+      "source": "Engadget",
+      "publishedAt": "2026-12-26T23:30:00.000Z",
+      "categories": [
+        "programming",
+        "hardware",
+        "mobile"
+      ],
+      "author": "staff@engadget.com (Filipe Espósito)",
+      "contentId": "8d7dec03eca3"
+    },
+    {
+      "id": "4bc9c7aa43fc",
+      "title": "The Art of the Holzhausen",
+      "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+      "description": "50 points · 10 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-26T23:19:56.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "flannery",
+      "contentId": "4bc9c7aa43fc"
+    },
+    {
+      "id": "eac44abbded9",
+      "title": "Forget New Releases, Nicolas Cage's Crime Thriller Is Winning Netflix Right Now",
+      "link": "https://www.polygon.com/nicolas-cage-the-retirement-plan-netflix-success/",
+      "description": "Nicolas Cage has plenty of movies that deserved better. And one has found streaming success on Netflix.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-retirement-plan.jpg",
+      "source": "Polygon",
+      "publishedAt": "2026-12-26T23:00:17.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Rachel Leishman",
+      "contentId": "eac44abbded9"
+    },
+    {
+      "id": "adc6f7c203f1",
+      "title": "3 things to consider when buying a new Samsung phone",
+      "link": "https://www.engadget.com/2352901/new-samsung-phone-things-to-consider-when-buying/",
+      "description": "Samsung phones don't tend to disappoint, but there are a few specs worth looking at, depending on how you typically use a phone.",
+      "thumbnail": "https://www.engadget.com/img/gallery/3-things-to-consider-when-buying-a-new-samsung-phone/l-intro-1797877408.jpg",
+      "source": "Engadget",
+      "publishedAt": "2026-12-26T22:30:00.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "staff@engadget.com (Roger Fingas)",
+      "contentId": "adc6f7c203f1"
+    },
+    {
+      "id": "f8f4060b4b7d",
+      "title": "The Best Deals Today: Metroid Ravenous, Dragon Quest XI S, The Art of Splatoon 3, and More",
+      "link": "https://www.ign.com/articles/best-deals-for-december-26-2026",
+      "description": "",
+      "thumbnail": "https://assets-prd.ignimgs.com/2022/09/06/splatoon-3-1662492917051.jpg",
+      "source": "IGN",
+      "publishedAt": "2026-12-26T22:16:49.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Noah Hunter",
+      "contentId": "f8f4060b4b7d"
+    },
+    {
+      "id": "d8c19c12ec73",
+      "title": "Apple will let you customize its products — here's how to do it",
+      "link": "https://www.engadget.com/2352898/apple-product-customization-guide/",
+      "description": "Which Apple items can you get engraved?",
+      "thumbnail": "https://www.engadget.com/img/gallery/apple-will-let-you-customize-its-products-heres-how-to-do-it/l-intro-1797601947.jpg",
+      "source": "Engadget",
+      "publishedAt": "2026-12-26T22:00:00.000Z",
+      "categories": [
+        "hardware",
+        "tech"
+      ],
+      "author": "staff@engadget.com (Filipe Espósito)",
+      "contentId": "d8c19c12ec73"
     },
     {
       "id": "b66efa0084b1",
@@ -499,9 +931,9 @@
     },
     {
       "id": "5147fdfd787c",
-      "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
       "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-      "description": "5 points · 0 comments",
+      "description": "143 points · 35 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-26T21:18:28.000Z",
@@ -614,7 +1046,7 @@
       "id": "a4eac8afee67",
       "title": "UK Pirate Radio – Archive of British pirate radio stations",
       "link": "https://ukpirateradio.co.uk/",
-      "description": "46 points · 2 comments",
+      "description": "164 points · 43 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-26T20:44:20.000Z",
@@ -655,20 +1087,6 @@
       "contentId": "a2713d91342c"
     },
     {
-      "id": "a6001367cfe0",
-      "title": "C/C++: Faster Than Light Compiler",
-      "link": "https://rysana.com/ftlc",
-      "description": "27 points · 16 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-26T20:23:20.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "magoghm",
-      "contentId": "a6001367cfe0"
-    },
-    {
       "id": "fc3cad5c262e",
       "title": "These older iPad models are less likely to update in 2027",
       "link": "https://www.engadget.com/2352682/older-ipad-models-less-likely-update-2027/",
@@ -685,18 +1103,18 @@
       "contentId": "fc3cad5c262e"
     },
     {
-      "id": "9b49c633a90b",
-      "title": "Microsoft Edge has a built-in feature that can read your articles out loud",
-      "link": "https://www.engadget.com/2352669/microsoft-edge-built-in-feature-read-articles-out-loud/",
-      "description": "The Read Aloud feature in Microsoft's Edge browser can make it easier to take in information, both on your computer and on your phone.",
-      "thumbnail": "https://www.engadget.com/img/gallery/microsoft-edge-has-a-built-in-feature-that-can-read-your-articles-out-loud/l-intro-1797866672.jpg",
-      "source": "Engadget",
-      "publishedAt": "2026-12-26T20:00:00.000Z",
+      "id": "dc29c70000d5",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "description": "139 points · 7 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-26T20:01:22.000Z",
       "categories": [
-        "tech"
+        "programming"
       ],
-      "author": "staff@engadget.com (Vincent Arogya)",
-      "contentId": "9b49c633a90b"
+      "author": "ndr",
+      "contentId": "dc29c70000d5"
     },
     {
       "id": "81c485e1661e",
@@ -728,64 +1146,6 @@
       "contentId": "996bd9e6c670"
     },
     {
-      "id": "15d09e7ebea7",
-      "title": "The risks of using old lithium-ion batteries you should know about",
-      "link": "https://www.engadget.com/2352666/using-old-lithium-ion-battery-risks/",
-      "description": "Batteries don't last forever.",
-      "thumbnail": "https://www.engadget.com/img/gallery/the-risks-of-using-old-lithium-ion-batteries-you-should-know-about/l-intro-1797701858.jpg",
-      "source": "Engadget",
-      "publishedAt": "2026-12-26T19:45:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "staff@engadget.com (Nimrod Aldea)",
-      "contentId": "15d09e7ebea7"
-    },
-    {
-      "id": "4711f0963414",
-      "title": "Your Roku got some nifty new features in October 2026",
-      "link": "https://www.engadget.com/2352662/roku-new-features-october-2026/",
-      "description": "The update started rolling out widely this fall.",
-      "thumbnail": "https://www.engadget.com/img/gallery/your-roku-got-some-nifty-new-features-in-october-2026/l-intro-1797781049.jpg",
-      "source": "Engadget",
-      "publishedAt": "2026-12-26T19:30:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "staff@engadget.com (Alec Hively)",
-      "contentId": "4711f0963414"
-    },
-    {
-      "id": "3e92249cd36e",
-      "title": "5 Safari alternatives for those looking to ditch Apple's web browser",
-      "link": "https://www.engadget.com/2354313/safari-alternatives-ditch-apple-browser/",
-      "description": "Safari is a solid browser, but alternatives offer better extension support, more AI features and other advantages.",
-      "thumbnail": "https://www.engadget.com/img/gallery/5-safari-alternatives-for-those-looking-to-ditch-apples-web-browser/l-intro-1797882552.jpg",
-      "source": "Engadget",
-      "publishedAt": "2026-12-26T19:15:00.000Z",
-      "categories": [
-        "ai",
-        "hardware",
-        "tech"
-      ],
-      "author": "staff@engadget.com (Robin Bea)",
-      "contentId": "3e92249cd36e"
-    },
-    {
-      "id": "6ee4a27d4f9a",
-      "title": "How Brick is supposed to help stop you from doomscrolling",
-      "link": "https://www.engadget.com/2352676/how-brick-help-stop-from-droomscrolling/",
-      "description": "For when those screen time apps just aren't cutting it.",
-      "thumbnail": "https://www.engadget.com/img/gallery/how-brick-is-supposed-to-help-stop-you-from-doomscrolling/l-intro-1796921594.jpg",
-      "source": "Engadget",
-      "publishedAt": "2026-12-26T19:15:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "staff@engadget.com (Antony Terence)",
-      "contentId": "6ee4a27d4f9a"
-    },
-    {
       "id": "5f4e48eec0e6",
       "title": "J.K. Rowling Takes a Subtle Jab at the 'Harry Potter' Movies While Praising HBO’s New Reboot",
       "link": "https://www.polygon.com/jk-rowling-jabs-the-harry-potter-movies-while-praising-hbos-new-reboot/",
@@ -798,20 +1158,6 @@
       ],
       "author": "Rachel Leishman",
       "contentId": "5f4e48eec0e6"
-    },
-    {
-      "id": "cdbf62d069eb",
-      "title": "What is Samsung's One UI Home app and do you need it?",
-      "link": "https://www.engadget.com/2352656/samsung-one-ui-home-app-explained/",
-      "description": "You may have noticed this app popping up in your battery usage report.",
-      "thumbnail": "https://www.engadget.com/img/gallery/what-is-samsungs-one-ui-home-app-and-do-you-need-it/l-intro-1797194778.jpg",
-      "source": "Engadget",
-      "publishedAt": "2026-12-26T19:00:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "staff@engadget.com (Husain Parvez)",
-      "contentId": "cdbf62d069eb"
     },
     {
       "id": "6a571e45c5b8",
@@ -827,35 +1173,6 @@
       ],
       "author": "Michael Burkhardt",
       "contentId": "6a571e45c5b8"
-    },
-    {
-      "id": "6f9bb728c0ee",
-      "title": "The One UI 9 security settings you may want to have on",
-      "link": "https://www.engadget.com/2352653/one-ui-9-security-settings-have-on/",
-      "description": "Samsung includes a good number of features that'll help make your phone more secure.",
-      "thumbnail": "https://www.engadget.com/img/gallery/the-one-ui-9-security-settings-you-may-want-to-have-on/l-intro-1796837441.jpg",
-      "source": "Engadget",
-      "publishedAt": "2026-12-26T18:45:00.000Z",
-      "categories": [
-        "cybersecurity",
-        "tech"
-      ],
-      "author": "staff@engadget.com (Max Miller)",
-      "contentId": "6f9bb728c0ee"
-    },
-    {
-      "id": "08a7716b3eb4",
-      "title": "Why doesn't SpaceX's Starship rocket have landing legs?",
-      "link": "https://www.engadget.com/2352646/why-spacex-starship-no-landing-legs/",
-      "description": "How do you 'catch' a spaceship? And how do you do it consistently?",
-      "thumbnail": "https://www.engadget.com/img/gallery/why-doesnt-spacexs-starship-rocket-have-landing-legs/l-intro-1797353302.jpg",
-      "source": "Engadget",
-      "publishedAt": "2026-12-26T18:30:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "staff@engadget.com (Jack Whitcombe)",
-      "contentId": "08a7716b3eb4"
     },
     {
       "id": "a2c63a5590a1",
@@ -902,20 +1219,6 @@
       "contentId": "2cecd07f7aaf"
     },
     {
-      "id": "f97e61c545ad",
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "description": "102 points · 30 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-26T17:35:31.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "acossta",
-      "contentId": "f97e61c545ad"
-    },
-    {
       "id": "255d61540e88",
       "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card",
       "link": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
@@ -928,22 +1231,6 @@
       ],
       "author": "Kunal Khullar",
       "contentId": "255d61540e88"
-    },
-    {
-      "id": "cba9a4f4f7ff",
-      "title": "Ask HN: How are you hoping to build a business in the AI era?",
-      "link": "https://news.ycombinator.com/item?id=51063812",
-      "description": "129 points · 149 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-26T17:23:59.000Z",
-      "categories": [
-        "ai",
-        "cybersecurity",
-        "business"
-      ],
-      "author": "shakermaker83",
-      "contentId": "cba9a4f4f7ff"
     },
     {
       "id": "99e8b596a130",
@@ -1003,62 +1290,6 @@
       "contentId": "ada30f1d438a"
     },
     {
-      "id": "975068d68d41",
-      "title": "My blog does not have DNSSEC any more",
-      "link": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
-      "description": "52 points · 21 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-26T16:48:44.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "ndr",
-      "contentId": "975068d68d41"
-    },
-    {
-      "id": "8fa88aba7f82",
-      "title": "Ask HN: What is with the whole stop reading code posts?",
-      "link": "https://news.ycombinator.com/item?id=51063238",
-      "description": "",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-26T16:42:17.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "pacarvalho",
-      "contentId": "8fa88aba7f82"
-    },
-    {
-      "id": "6da84c1b03ff",
-      "title": "8 Must-Play JRPGs For People With Real-Life Schedules",
-      "link": "https://www.polygon.com/low-commitment-jrpgs/",
-      "description": "Busy schedule, long JRPG backlog? These eight games fit short sessions with chapter breaks, adjustable battles, and easy saves.",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/chained-echoes-key-art-cropped.png",
-      "source": "Polygon",
-      "publishedAt": "2026-12-26T16:41:42.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Rebecca Corgan",
-      "contentId": "6da84c1b03ff"
-    },
-    {
-      "id": "04d4af012766",
-      "title": "007 First Light Underwent A Major Late-Development Overhaul After Disappointing Feedback",
-      "link": "https://www.polygon.com/007-first-light-development-overhaul/",
-      "description": "The social-focused gameplay sections of 007 First Light gave IO Interactive some trouble before launch, the studio told Polygon in an interview.",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/007-first-light-cast-cameos-patrick-gibson.jpg",
-      "source": "Polygon",
-      "publishedAt": "2026-12-26T16:36:33.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Tomas Franzese",
-      "contentId": "04d4af012766"
-    },
-    {
       "id": "0fd0380e6777",
       "title": "Start your AMD gaming build off right by saving $184 with this three-item bundle – speedy Ryzen 7 7800X3D CPU, 32GB V-Color DDR5-6000, and quality Asus TUF X870E motherboard at a discount",
       "link": "https://www.tomshardware.com/pc-components/start-your-amd-gaming-build-off-right-by-saving-usd184-with-this-three-item-bundle-speedy-ryzen-7-7800x3d-cpu-32gb-v-color-ddr5-6000-and-quality-asus-tuf-x870e-motherboard-at-a-discount",
@@ -1073,37 +1304,6 @@
       ],
       "author": "Joe Shields",
       "contentId": "0fd0380e6777"
-    },
-    {
-      "id": "a9af9ae6594c",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "description": "575 points · 238 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-26T16:19:19.000Z",
-      "categories": [
-        "ai",
-        "hardware",
-        "programming"
-      ],
-      "author": "ksec",
-      "contentId": "a9af9ae6594c"
-    },
-    {
-      "id": "771e6c0b0161",
-      "title": "Global Blackboard service outage due to security incident",
-      "link": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
-      "description": "103 points · 40 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-26T16:09:16.000Z",
-      "categories": [
-        "cybersecurity",
-        "programming"
-      ],
-      "author": "dwm",
-      "contentId": "771e6c0b0161"
     },
     {
       "id": "fa671f17446a",
@@ -1138,20 +1338,6 @@
       "contentId": "dd2e5da15af4"
     },
     {
-      "id": "69cc796c85dd",
-      "title": "7 Marvel Universes That Could Make ‘Avengers: Secret Wars’ the MCU’s Wildest Movie Yet",
-      "link": "https://www.polygon.com/avengers-secret-wars-battleworld-domains-map/",
-      "description": "From Marvel Zombies to Marvel 2099, these seven alternate universes could become Battleworld domains in Avengers: Secret Wars.",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/secret-wars-alex-ross.jpg",
-      "source": "Polygon",
-      "publishedAt": "2026-12-26T16:00:18.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Thomas Hindmarch",
-      "contentId": "69cc796c85dd"
-    },
-    {
       "id": "66f30a4bb19f",
       "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
       "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
@@ -1181,20 +1367,6 @@
       "contentId": "a0761b136db2"
     },
     {
-      "id": "142030027a39",
-      "title": "Did Robert Downey Jr. Just Tease A Bunch Avengers: Secret Wars Cameos?",
-      "link": "https://www.polygon.com/avengers-secret-wars-cameos-christmas-2026-tease/",
-      "description": "Doom's Christmas list sure does feature a lot of characters who didn't appear in Avengers: Doomsday",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-doctor-doom.jpeg",
-      "source": "Polygon",
-      "publishedAt": "2026-12-26T15:51:41.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Tomas Franzese",
-      "contentId": "142030027a39"
-    },
-    {
       "id": "ea306255ce7c",
       "title": "Apple finally made a touchscreen MacBook: Here’s when the rest of the lineup may follow",
       "link": "https://9to5mac.com/2026/12/26/apple-macbook-heres-when-the-rest-of-the-lineup-will-switch-to-touch/",
@@ -1207,21 +1379,6 @@
       ],
       "author": "Michael Burkhardt",
       "contentId": "ea306255ce7c"
-    },
-    {
-      "id": "b26dd95c8a71",
-      "title": "If using Opus 5.6, check your projects and skills with a different provider",
-      "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-      "description": "430 points · 202 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-26T15:33:02.000Z",
-      "categories": [
-        "ai",
-        "programming"
-      ],
-      "author": "Betelbuddy",
-      "contentId": "b26dd95c8a71"
     },
     {
       "id": "17a9de14ad22",
@@ -1251,20 +1408,6 @@
       ],
       "author": "Joe Shields",
       "contentId": "2323571011e0"
-    },
-    {
-      "id": "76ae0a6247fe",
-      "title": "Tell HN: Everyone is building something and no one is using anything",
-      "link": "https://news.ycombinator.com/item?id=51061881",
-      "description": "",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-26T15:10:46.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "thelamer",
-      "contentId": "76ae0a6247fe"
     },
     {
       "id": "36ebc8e99fdd",
@@ -1310,21 +1453,6 @@
       "contentId": "e014d94e7bb2"
     },
     {
-      "id": "c0e7367c6d10",
-      "title": "The bitter lesson of biology: Compute doesn’t always win",
-      "link": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "description": "175 points · 221 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-26T14:51:39.000Z",
-      "categories": [
-        "science",
-        "programming"
-      ],
-      "author": "JohnHammersley",
-      "contentId": "c0e7367c6d10"
-    },
-    {
       "id": "a4d4eb392296",
       "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
       "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
@@ -1356,21 +1484,6 @@
       "contentId": "62887f9519a8"
     },
     {
-      "id": "b710b3c04639",
-      "title": "We are investigating a security incident affecting the Gem platform",
-      "link": "https://status.gem.com/",
-      "description": "101 points · 64 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-26T14:28:07.000Z",
-      "categories": [
-        "cybersecurity",
-        "programming"
-      ],
-      "author": "jequals5",
-      "contentId": "b710b3c04639"
-    },
-    {
       "id": "368c4cf64161",
       "title": "Apple @ Work: The password you type twice a week is the weakest security link on your Mac",
       "link": "https://9to5mac.com/2026/12/26/the-password-you-type-twice-a-week-is-the-weakest-link-on-your-mac/",
@@ -1384,21 +1497,6 @@
       ],
       "author": "Bradley C",
       "contentId": "368c4cf64161"
-    },
-    {
-      "id": "21b7aca2df56",
-      "title": "Ask HN: Why are phone networks not compromised yet?",
-      "link": "https://news.ycombinator.com/item?id=51061126",
-      "description": "151 points · 137 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-26T14:04:54.000Z",
-      "categories": [
-        "cybersecurity",
-        "programming"
-      ],
-      "author": "ilumanty",
-      "contentId": "21b7aca2df56"
     },
     {
       "id": "2b0e4f6e1f98",
@@ -1488,20 +1586,6 @@
       ],
       "author": "Anton Shilov",
       "contentId": "f724b1bbdb3f"
-    },
-    {
-      "id": "6d574da462dd",
-      "title": "Simpler, Faster, Alternative to Nix",
-      "link": "https://namios.dev/",
-      "description": "284 points · 139 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-26T13:08:10.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "kunnbb",
-      "contentId": "6d574da462dd"
     },
     {
       "id": "10518a08aec7",
@@ -2474,34 +2558,6 @@
       "contentId": "3885afb2609c"
     },
     {
-      "id": "706cded1f942",
-      "title": "Today’s NYT Strands Hints, Spangram and Answers for Friday, Dec. 25, #1027",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-25-puzzle-1027/",
-      "description": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands No. 1,027 on Friday, Dec. 25, plus yesterday’s answers.",
-      "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
-      "source": "CNET",
-      "publishedAt": "2026-12-24T22:00:23.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Jon Reed",
-      "contentId": "706cded1f942"
-    },
-    {
-      "id": "9c99667919ee",
-      "title": "Today’s NYT Connections Hints and Answers for Friday, Dec. 25, #1293",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-25-puzzle-1293/",
-      "description": "Need a Connections hint today? Get a hint for each color group in NYT Connections No. 1,293 on Friday, Dec. 25, then all four answers.",
-      "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
-      "source": "CNET",
-      "publishedAt": "2026-12-24T22:00:23.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Jon Reed",
-      "contentId": "9c99667919ee"
-    },
-    {
       "id": "0220fc34a733",
       "title": "Avengers: Doomsday Directors Have an Off-Screen Explanation for Doctor Doom's Failed Experiment",
       "link": "https://www.ign.com/articles/avengers-doomsday-directors-have-an-off-screen-explanation-for-doctor-dooms-failed-experiment",
@@ -2695,22 +2751,6 @@
       "contentId": "e797f67b0b2f"
     },
     {
-      "id": "56304ad28e1e",
-      "title": "You Don’t Need AI to Fix Your Stupid Smart TV",
-      "link": "https://www.cnet.com/tech/home-entertainment/using-ai-to-vibe-code-your-tv-is-stupid/",
-      "description": "Features like ads and tracking in TV interfaces are annoying, but AI is not the answer.",
-      "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/Dont-Use-AI-for-Googl-TV-Malte-Mueller-Tfilm.jpg",
-      "source": "CNET",
-      "publishedAt": "2026-12-24T18:58:14.000Z",
-      "categories": [
-        "ai",
-        "privacy",
-        "tech"
-      ],
-      "author": "Geoffrey Morrison",
-      "contentId": "56304ad28e1e"
-    },
-    {
       "id": "a455038dc9b1",
       "title": "Save 20% on Select eGift Cards for the Perfect Last-Minute Gift",
       "link": "https://www.ign.com/articles/egift-card-deals-december-2026",
@@ -2781,20 +2821,6 @@
       ],
       "author": "Eric Song",
       "contentId": "0b9bb51fbf41"
-    },
-    {
-      "id": "b75eb2bb78cb",
-      "title": "Apple Watch gets new fitness-focused ad: ‘Quitting is comfortable. Don’t give in.’",
-      "link": "https://9to5mac.com/2026/12/24/apple-watch-gets-new-fitness-focused-ad-quitting-is-comfortable-dont-give-in/",
-      "description": "Apple is getting a head start on New Year’s resolutions with a new video promoting the Apple Watch Series 12 ( $309, reg. $399 ). The emphasis this time is on sticking with your fitness goals throughout the year. more…",
-      "thumbnail": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-watch-series-12-watchos-27-2-music.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-24T18:08:37.000Z",
-      "categories": [
-        "hardware"
-      ],
-      "author": "Zac Hall",
-      "contentId": "b75eb2bb78cb"
     },
     {
       "id": "dd87d41dc2fa",
@@ -2947,20 +2973,6 @@
       "contentId": "8c513e220469"
     },
     {
-      "id": "375723648f33",
-      "title": "Today’s Top Deals: 007 First Light, Sony WH-1000XM6 Headphones, Up to 20% Off Select eGift Cards, and More.",
-      "link": "https://www.ign.com/articles/best-deals-for-december-24-2026",
-      "description": "Discover last-minute gifts and more deals worth grabbing before the day is over.",
-      "thumbnail": "https://assets-prd.ignimgs.com/2026/12/24/untitled-design-23-1798128498534.png",
-      "source": "IGN",
-      "publishedAt": "2026-12-24T16:20:00.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Danielle Abraham",
-      "contentId": "375723648f33"
-    },
-    {
       "id": "221d5fba85d4",
       "title": "Why tech made us feel insane this year",
       "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
@@ -2974,20 +2986,6 @@
       ],
       "author": "Amanda Silberling",
       "contentId": "221d5fba85d4"
-    },
-    {
-      "id": "5eb9ec060cf4",
-      "title": "Congress Passes Bill Banning Death and War Bets on Prediction Markets",
-      "link": "https://www.cnet.com/news/politics/congress-passes-bill-banning-death-and-war-bets-on-prediction-markets/",
-      "description": "The bill is still waiting for President Donald Trump’s signature.",
-      "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/unnamed_4101e1.webp",
-      "source": "CNET",
-      "publishedAt": "2026-12-24T15:45:36.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Omar Gallaga",
-      "contentId": "5eb9ec060cf4"
     },
     {
       "id": "954120f73ea1",
@@ -3123,22 +3121,6 @@
       ],
       "author": "Avram Piltch",
       "contentId": "43f16e6a8142"
-    },
-    {
-      "id": "c743fc973555",
-      "title": "Smart glasses backlash continues, with ban ahead of Apple Glasses launch",
-      "link": "https://9to5mac.com/2026/12/24/smart-glasses-backlash-continues-with-ban-ahead-of-apple-glasses-launch/",
-      "description": "The privacy -based backlash against smart glasses continues, with one European country imposing an immediate ban on the sale of Meta glasses , and other countries likely to follow. With growing concerns about privacy abuses, it now seems near-certain that Apple Glasses will not have the ability to e",
-      "thumbnail": "https://9to5mac.com/wp-content/uploads/sites/6/2026/04/apple-glasses-02.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-24T13:22:14.000Z",
-      "categories": [
-        "hardware",
-        "cybersecurity",
-        "privacy"
-      ],
-      "author": "Ben Lovejoy",
-      "contentId": "c743fc973555"
     },
     {
       "id": "8c55ea5399f5",
@@ -3534,6 +3516,20 @@
         "programming"
       ],
       "author": "Jamshir Qureshi"
+    },
+    {
+      "id": "213f4ab6d70f",
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "description": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+      "thumbnail": "https://www.bleepstatic.com/content/hl-images/2026/12/23/casio.jpg",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-23T20:56:29.000Z",
+      "categories": [
+        "cybersecurity"
+      ],
+      "author": "Bill Toulas",
+      "contentId": "213f4ab6d70f"
     }
   ],
   "github": [
@@ -3541,96 +3537,96 @@
       "name": "Thysrael/Horizon",
       "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars": 19482,
-      "starsToday": 1295,
+      "stars": 19896,
+      "starsToday": 1276,
       "url": "https://github.com/Thysrael/Horizon"
     },
     {
       "name": "0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
-      "stars": 7974,
-      "starsToday": 519,
+      "stars": 8212,
+      "starsToday": 512,
       "url": "https://github.com/0x0funky/agent-sprite-forge"
     },
     {
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
-      "stars": 172888,
-      "starsToday": 1280,
+      "stars": 173247,
+      "starsToday": 1299,
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
     },
     {
       "name": "google/or-tools",
       "description": "Google's Operations Research tools:",
       "language": "C++",
-      "stars": 15234,
-      "starsToday": 247,
+      "stars": 15454,
+      "starsToday": 207,
       "url": "https://github.com/google/or-tools"
     },
     {
       "name": "kalil0321/reverse-api-engineer",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
-      "stars": 12761,
-      "starsToday": 1377,
+      "stars": 13203,
+      "starsToday": 1380,
       "url": "https://github.com/kalil0321/reverse-api-engineer"
     },
     {
       "name": "anthropics/claude-code-action",
       "description": "",
       "language": "TypeScript",
-      "stars": 10987,
-      "starsToday": 251,
+      "stars": 11073,
+      "starsToday": 253,
       "url": "https://github.com/anthropics/claude-code-action"
     },
     {
       "name": "thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "stars": 26719,
-      "starsToday": 910,
+      "stars": 26959,
+      "starsToday": 938,
       "url": "https://github.com/thesysdev/openui"
     },
     {
       "name": "alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars": 61845,
-      "starsToday": 437,
+      "stars": 61981,
+      "starsToday": 433,
       "url": "https://github.com/alibaba/open-code-review"
     },
     {
       "name": "google-gemini/demolab",
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
-      "stars": 10731,
-      "starsToday": 736,
+      "stars": 10884,
+      "starsToday": 740,
       "url": "https://github.com/google-gemini/demolab"
     },
     {
       "name": "future-agi/future-agi",
       "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
       "language": "Python",
-      "stars": 6428,
-      "starsToday": 698,
+      "stars": 6602,
+      "starsToday": 906,
       "url": "https://github.com/future-agi/future-agi"
     },
     {
       "name": "sergebulaev/linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "language": "Python",
-      "stars": 7209,
-      "starsToday": 214,
+      "stars": 7395,
+      "starsToday": 71,
       "url": "https://github.com/sergebulaev/linkedin-skills"
     },
     {
       "name": "meta/astryx",
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
-      "stars": 37800,
-      "starsToday": 230,
+      "stars": 37904,
+      "starsToday": 183,
       "url": "https://github.com/meta/astryx"
     }
   ],
