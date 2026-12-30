@@ -1,6 +1,36 @@
 {
-  "generatedAt": "2026-12-29T23:41:17.233Z",
+  "generatedAt": "2026-12-30T06:33:25.273Z",
   "articles": [
+    {
+      "title": "The Dark Side of China’s Perfect Cars",
+      "link": "https://www.youtube.com/watch?v=awjlMCCdqXw",
+      "source": "Mrwhosetheboss",
+      "category": "mobile",
+      "categories": [
+        "mobile"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "1mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/awjlMCCdqXw/hq720.jpg",
+      "videoId": "awjlMCCdqXw",
+      "views": 27000000,
+      "video": true
+    },
+    {
+      "title": "Why GTA 6 is a Bigger Deal Than You Think",
+      "link": "https://www.youtube.com/watch?v=NrF4mkTmuTU",
+      "source": "Mrwhosetheboss",
+      "category": "mobile",
+      "categories": [
+        "mobile"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "1mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/NrF4mkTmuTU/hq720.jpg",
+      "videoId": "NrF4mkTmuTU",
+      "views": 15000000,
+      "video": true
+    },
     {
       "title": "Why the Internet is Dying.",
       "link": "https://www.youtube.com/watch?v=QGIY1frbVik",
@@ -9,11 +39,11 @@
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-10T11:22:37.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "2w ago",
       "thumbnail": "https://i.ytimg.com/vi/QGIY1frbVik/hq720.jpg",
       "videoId": "QGIY1frbVik",
-      "views": 11645230,
+      "views": 11000000,
       "video": true
     },
     {
@@ -28,7 +58,22 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/m4sSThxGQL4/hq720.jpg",
       "videoId": "m4sSThxGQL4",
-      "views": 9489517,
+      "views": 9496893,
+      "video": true
+    },
+    {
+      "title": "The iPhone Duo’s Bizarre Comeback",
+      "link": "https://www.youtube.com/watch?v=SyLzrF7LeUY",
+      "source": "Mrwhosetheboss",
+      "category": "mobile",
+      "categories": [
+        "mobile"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "1mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/SyLzrF7LeUY/hq720.jpg",
+      "videoId": "SyLzrF7LeUY",
+      "views": 7100000,
       "video": true
     },
     {
@@ -43,7 +88,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/565uU9YEP18/hq720.jpg",
       "videoId": "565uU9YEP18",
-      "views": 6572507,
+      "views": 6592389,
       "video": true
     },
     {
@@ -58,7 +103,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/FKPw0JcmFrE/hq720.jpg",
       "videoId": "FKPw0JcmFrE",
-      "views": 5219144,
+      "views": 5231061,
       "video": true
     },
     {
@@ -69,11 +114,11 @@
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-04T11:12:01.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "3w ago",
       "thumbnail": "https://i.ytimg.com/vi/qzK2hSTWCZU/hq720.jpg",
       "videoId": "qzK2hSTWCZU",
-      "views": 4934874,
+      "views": 4900000,
       "video": true
     },
     {
@@ -88,22 +133,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/UuPoIBXOttw/hq720.jpg",
       "videoId": "UuPoIBXOttw",
-      "views": 4037859,
-      "video": true
-    },
-    {
-      "title": "Foldable Phones Should Have Failed. Why Didn’t They?",
-      "link": "https://www.youtube.com/watch?v=7OFVKTmT1pI",
-      "source": "Mrwhosetheboss",
-      "category": "mobile",
-      "categories": [
-        "mobile"
-      ],
-      "publishedAt": "2026-12-23T11:13:38.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/7OFVKTmT1pI/hq720.jpg",
-      "videoId": "7OFVKTmT1pI",
-      "views": 2821500,
+      "views": 4063163,
       "video": true
     },
     {
@@ -118,7 +148,22 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/aPqG5OIbiJo/hq720.jpg",
       "videoId": "aPqG5OIbiJo",
-      "views": 2797461,
+      "views": 2803227,
+      "video": true
+    },
+    {
+      "title": "Foldable Phones Should Have Failed. Why Didn’t They?",
+      "link": "https://www.youtube.com/watch?v=7OFVKTmT1pI",
+      "source": "Mrwhosetheboss",
+      "category": "mobile",
+      "categories": [
+        "mobile"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "6d ago",
+      "thumbnail": "https://i.ytimg.com/vi/7OFVKTmT1pI/hq720.jpg",
+      "videoId": "7OFVKTmT1pI",
+      "views": 2800000,
       "video": true
     },
     {
@@ -133,7 +178,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/kQf7sUyjQ_o/hq720.jpg",
       "videoId": "kQf7sUyjQ_o",
-      "views": 2629713,
+      "views": 2630174,
       "video": true
     },
     {
@@ -148,7 +193,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/I0wufgGa6VI/hq720.jpg",
       "videoId": "I0wufgGa6VI",
-      "views": 2565349,
+      "views": 2572637,
       "video": true
     },
     {
@@ -163,7 +208,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/E-LHnS-93Do/hq720.jpg",
       "videoId": "E-LHnS-93Do",
-      "views": 2448732,
+      "views": 2453460,
       "video": true
     },
     {
@@ -178,7 +223,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/AOaLcLb3pEw/hq720.jpg",
       "videoId": "AOaLcLb3pEw",
-      "views": 2346828,
+      "views": 2374546,
       "video": true
     },
     {
@@ -193,7 +238,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/04MpTEsSTHE/hq720.jpg",
       "videoId": "04MpTEsSTHE",
-      "views": 2043028,
+      "views": 2046068,
       "video": true
     },
     {
@@ -208,7 +253,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/gDui2Yjezmo/hq720.jpg",
       "videoId": "gDui2Yjezmo",
-      "views": 1882123,
+      "views": 1884065,
       "video": true
     },
     {
@@ -223,22 +268,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/JQ9DVTD6fGw/hq720.jpg",
       "videoId": "JQ9DVTD6fGw",
-      "views": 1736426,
-      "video": true
-    },
-    {
-      "title": "Is Your Phone SPYING On You?",
-      "link": "https://www.youtube.com/watch?v=gz1WB2BJuXQ",
-      "source": "Mrwhosetheboss",
-      "category": "mobile",
-      "categories": [
-        "mobile"
-      ],
-      "publishedAt": "2026-12-09T11:26:51.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/gz1WB2BJuXQ/hq720.jpg",
-      "videoId": "gz1WB2BJuXQ",
-      "views": 1571055,
+      "views": 1736722,
       "video": true
     },
     {
@@ -253,7 +283,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/HogW-SBsYE4/hq720.jpg",
       "videoId": "HogW-SBsYE4",
-      "views": 1564362,
+      "views": 1565243,
       "video": true
     },
     {
@@ -268,7 +298,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/_9Jn2j6tcO0/hq720.jpg",
       "videoId": "_9Jn2j6tcO0",
-      "views": 1413772,
+      "views": 1417344,
       "video": true
     },
     {
@@ -283,7 +313,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/Vp3NE0XldBk/hq720.jpg",
       "videoId": "Vp3NE0XldBk",
-      "views": 1309007,
+      "views": 1314856,
       "video": true
     },
     {
@@ -298,7 +328,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/Jhg45kqunuE/hq720.jpg",
       "videoId": "Jhg45kqunuE",
-      "views": 941984,
+      "views": 944766,
       "video": true
     },
     {
@@ -313,52 +343,22 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/x30_deipx-w/hq720.jpg",
       "videoId": "x30_deipx-w",
-      "views": 793895,
+      "views": 795540,
       "video": true
     },
     {
-      "title": "Inside the $6.3 Billion Heist That Shook Crypto",
-      "link": "https://www.youtube.com/watch?v=31-bhwAcNe0",
-      "source": "ColdFusion",
-      "category": "tech",
+      "title": "Can We Trust an AI Proof of the Riemann Hypothesis? - Computerphile",
+      "link": "https://www.youtube.com/watch?v=2xupbb_ULxg",
+      "source": "Computerphile",
+      "category": "programming",
       "categories": [
-        "tech"
+        "programming"
       ],
-      "publishedAt": "2026-12-23T20:24:38.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/31-bhwAcNe0/hq720.jpg",
-      "videoId": "31-bhwAcNe0",
-      "views": 700511,
-      "video": true
-    },
-    {
-      "title": "Each Robot Gets Crazier",
-      "link": "https://www.youtube.com/watch?v=Teld-6wky0I",
-      "source": "Linus Tech Tips",
-      "category": "hardware",
-      "categories": [
-        "hardware"
-      ],
-      "publishedAt": "2026-12-23T17:01:26.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/Teld-6wky0I/hq720.jpg",
-      "videoId": "Teld-6wky0I",
-      "views": 665267,
-      "video": true
-    },
-    {
-      "title": "We all saw this coming",
-      "link": "https://www.youtube.com/watch?v=U0vZGrnEKIo",
-      "source": "TechLinked",
-      "category": "tech",
-      "categories": [
-        "tech"
-      ],
-      "publishedAt": "2026-12-24T02:08:20.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/U0vZGrnEKIo/hq720.jpg",
-      "videoId": "U0vZGrnEKIo",
-      "views": 607832,
+      "publishedAt": null,
+      "publishedLabel": "3w ago",
+      "thumbnail": "https://i.ytimg.com/vi/2xupbb_ULxg/hq720.jpg",
+      "videoId": "2xupbb_ULxg",
+      "views": 737000,
       "video": true
     },
     {
@@ -373,7 +373,67 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/zjON__Yeak0/hq720.jpg",
       "videoId": "zjON__Yeak0",
-      "views": 473818,
+      "views": 709910,
+      "video": true
+    },
+    {
+      "title": "What's With All The Outages?",
+      "link": "https://www.youtube.com/watch?v=wuY2I_Ll_iA",
+      "source": "TechLinked",
+      "category": "tech",
+      "categories": [
+        "tech"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "2w ago",
+      "thumbnail": "https://i.ytimg.com/vi/wuY2I_Ll_iA/hq720.jpg",
+      "videoId": "wuY2I_Ll_iA",
+      "views": 706000,
+      "video": true
+    },
+    {
+      "title": "Inside the $6.3 Billion Heist That Shook Crypto",
+      "link": "https://www.youtube.com/watch?v=31-bhwAcNe0",
+      "source": "ColdFusion",
+      "category": "tech",
+      "categories": [
+        "tech"
+      ],
+      "publishedAt": "2026-12-23T20:24:38.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/31-bhwAcNe0/hq720.jpg",
+      "videoId": "31-bhwAcNe0",
+      "views": 704865,
+      "video": true
+    },
+    {
+      "title": "Each Robot Gets Crazier",
+      "link": "https://www.youtube.com/watch?v=Teld-6wky0I",
+      "source": "Linus Tech Tips",
+      "category": "hardware",
+      "categories": [
+        "hardware"
+      ],
+      "publishedAt": "2026-12-23T17:01:26.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/Teld-6wky0I/hq720.jpg",
+      "videoId": "Teld-6wky0I",
+      "views": 669854,
+      "video": true
+    },
+    {
+      "title": "We all saw this coming",
+      "link": "https://www.youtube.com/watch?v=U0vZGrnEKIo",
+      "source": "TechLinked",
+      "category": "tech",
+      "categories": [
+        "tech"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "6d ago",
+      "thumbnail": "https://i.ytimg.com/vi/U0vZGrnEKIo/hq720.jpg",
+      "videoId": "U0vZGrnEKIo",
+      "views": 609000,
       "video": true
     },
     {
@@ -384,72 +444,305 @@
       "categories": [
         "tech"
       ],
-      "publishedAt": "2026-12-22T00:08:29.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "8d ago",
       "thumbnail": "https://i.ytimg.com/vi/BO2xMRIo_CQ/hq720.jpg",
       "videoId": "BO2xMRIo_CQ",
-      "views": 466475,
+      "views": 467000,
       "video": true
     },
     {
-      "title": "Sign In or Die",
-      "link": "https://www.youtube.com/watch?v=PijivuxggzU",
-      "source": "TechLinked",
-      "category": "tech",
+      "id": "434efb255fd6",
+      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+      "description": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte",
+      "thumbnail": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/geminids_puer.jpg?w=2048&h=2048&fit=clip",
+      "source": "NASA Breaking News",
+      "publishedAt": "2026-12-30T05:05:00.000Z",
+      "categories": [
+        "science"
+      ],
+      "author": null,
+      "contentId": "434efb255fd6"
+    },
+    {
+      "id": "f50d4f962dde",
+      "title": "Counting Down to 2027: Two",
+      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+      "description": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
+      "thumbnail": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353.jpg?w=1440&h=1600&fit=clip",
+      "source": "NASA Breaking News",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "categories": [
+        "science"
+      ],
+      "author": null,
+      "contentId": "f50d4f962dde"
+    },
+    {
+      "id": "5d15ba3af120",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "description": "95 points · 40 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T04:39:27.000Z",
+      "categories": [
+        "ai",
+        "programming"
+      ],
+      "author": "fireflysentinel",
+      "contentId": "5d15ba3af120"
+    },
+    {
+      "id": "87084163fac4",
+      "title": "6 Modern Fantasy Books That Rival The Lord of the Rings",
+      "link": "https://www.polygon.com/6-modern-fantasy-books-like-lord-of-the-rings/",
+      "description": "From Brandon Sanderson's sprawling epics to ambitious new fantasy worlds, these six series give The Lord of the Rings a run for its money.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/lotr-saruman-dc6c2ed0a427672f640da37cc7c83f26.jpg",
+      "source": "Polygon",
+      "publishedAt": "2026-12-30T04:03:42.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Ryan Epps",
+      "contentId": "87084163fac4"
+    },
+    {
+      "id": "6f14132216f5",
+      "title": "France's National Assembly website defaced",
+      "link": "https://www.assemblee-nationale.fr/",
+      "description": "79 points · 15 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T04:01:11.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "LelouBil",
+      "contentId": "6f14132216f5"
+    },
+    {
+      "id": "7b91e58084be",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "description": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+      "source": "BBC Technology",
+      "publishedAt": "2026-12-30T03:43:45.000Z",
+      "categories": [
+        "ai",
+        "programming",
+        "cybersecurity"
+      ],
+      "author": null,
+      "contentId": "7b91e58084be"
+    },
+    {
+      "id": "fdf0b9c6a473",
+      "title": "Today’s NYT Mini Crossword Answers for Wednesday, Dec. 30",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-30-2026/",
+      "description": "Need a NYT Mini Crossword answer today? We’ve got every answer for the Mini Crossword on Wednesday, Dec. 30.",
+      "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/50d61b9b-1c76-4678-9a92-f6eca531f4a8.jpg",
+      "source": "CNET",
+      "publishedAt": "2026-12-30T03:12:35.000Z",
       "categories": [
         "tech"
       ],
-      "publishedAt": "2026-12-19T01:29:38.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/PijivuxggzU/hq720.jpg",
-      "videoId": "PijivuxggzU",
-      "views": 458121,
-      "video": true
+      "author": "Gael Cooper",
+      "contentId": "fdf0b9c6a473"
     },
     {
-      "title": "Every big tech story of 2026 but I don't respect your time | Christmas Special",
-      "link": "https://www.youtube.com/watch?v=TQv-VaBpuqk",
-      "source": "TechLinked",
-      "category": "tech",
+      "id": "a75c8874588b",
+      "title": "Meta’s AI chief Alexandr Wang said humans are ‘retards’ and predicted they’ll soon become ‘obsolete’",
+      "link": "https://siliconangle.com/2026/12/29/metas-ai-chief-alexandr-wang-said-humans-are-retards-and-predicted-theyll-soon-become-obsolete/",
+      "description": "Meta Platforms Inc. Chief AI Officer Alexandr Wang has found himself in hot water after being recorded privately telling a meeting of startup founders that humans are “retards” next to artificial intelligence technology. He also warned that AI could ultimately render humans “obsolete.” “Humans are s",
+      "thumbnail": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-30-09-11-39.png",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-30T02:13:26.000Z",
+      "categories": [
+        "ai",
+        "startups",
+        "tech"
+      ],
+      "author": "Mike Wheatley",
+      "contentId": "a75c8874588b"
+    },
+    {
+      "id": "f09e21f58cf9",
+      "title": "Congress calls on top tech CEOs to testify on AI regulation",
+      "link": "https://siliconangle.com/2026/12/29/congress-calls-on-top-tech-ceos-to-testify-on-ai-regulation/",
+      "description": "Dario Amodei, Sam Altman and Elon Musk are among a number of chief executives of top American artificial intelligence companies who have been called to testify before Congress on Feb. 9, as Democratic lawmakers push for increased regulation of the industry. Alphabet Inc.’s Sundar Pichai and Meta Pla",
+      "thumbnail": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-09-14-08-37-28.png",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-30T02:02:42.000Z",
+      "categories": [
+        "ai",
+        "tech"
+      ],
+      "author": "Mike Wheatley",
+      "contentId": "f09e21f58cf9"
+    },
+    {
+      "id": "88eae2c5c08f",
+      "title": "SpaceX seeks regulatory approval for new lunar satellite constellation",
+      "link": "https://siliconangle.com/2026/12/29/spacex-seeks-regulatory-approval-for-new-lunar-satellite-constellation/",
+      "description": "SpaceX Corp. is developing a new satellite constellation intended to move data between the Earth and the moon. The company outlined Lunarlink, as the planned network is called, in a Monday regulatory filing. The document states that Lunarlink’s design mostly complies with existing space rules and Sp",
+      "thumbnail": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/SpaceX.png",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-30T01:18:31.000Z",
+      "categories": [
+        "science",
+        "tech"
+      ],
+      "author": "Maria Deutscher",
+      "contentId": "88eae2c5c08f"
+    },
+    {
+      "id": "3935416eb397",
+      "title": "ChatGPT is not your friend",
+      "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "description": "163 points · 176 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T01:09:28.000Z",
+      "categories": [
+        "ai",
+        "programming"
+      ],
+      "author": "ykgoon",
+      "contentId": "3935416eb397"
+    },
+    {
+      "id": "715cab93cd19",
+      "title": "5 Hilarious ‘Peanuts’ Comics Starring Snoopy as an Ice Skater",
+      "link": "https://www.polygon.com/5-best-peanuts-snoopy-ice-skating/",
+      "description": "In Charles Schulz’s Peanuts comics, Snoopy the dog was portrayed as an expert ice-skater. Here are five great examples",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-23-at-1-47-22-pm.png",
+      "source": "Polygon",
+      "publishedAt": "2026-12-30T01:00:21.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Brian VanHooker",
+      "contentId": "715cab93cd19"
+    },
+    {
+      "id": "389669dad3c9",
+      "title": "How to block any website on Chrome",
+      "link": "https://www.engadget.com/2355973/how-to-block-websites-on-chrome/",
+      "description": "The internet can be dangerous, and sometimes the only way to keep the threat at bay is to block certain sites outright. Here's how to do that in Chrome.",
+      "thumbnail": "https://www.engadget.com/img/gallery/how-to-block-any-website-on-chrome/l-intro-1798008677.jpg",
+      "source": "Engadget",
+      "publishedAt": "2026-12-30T01:00:00.000Z",
+      "categories": [
+        "tech",
+        "cybersecurity"
+      ],
+      "author": "staff@engadget.com (Jack Peachey)",
+      "contentId": "389669dad3c9"
+    },
+    {
+      "id": "eaa130e97ec8",
+      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Wednesday, Dec. 30, #828",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-30-puzzle-828/",
+      "description": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #828 on Wednesday, Dec. 30, then all four answers.",
+      "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
+      "source": "CNET",
+      "publishedAt": "2026-12-30T00:42:22.000Z",
       "categories": [
         "tech"
       ],
-      "publishedAt": "2026-12-26T00:09:41.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/TQv-VaBpuqk/hq720.jpg",
-      "videoId": "TQv-VaBpuqk",
-      "views": 318372,
-      "video": true
+      "author": "Gael Cooper",
+      "contentId": "eaa130e97ec8"
     },
     {
-      "title": "Are we blocking chips or not?",
-      "link": "https://www.youtube.com/watch?v=zJ9SMUfj66A",
-      "source": "TechLinked",
-      "category": "tech",
+      "id": "97ecd65aa4af",
+      "title": "Apple rolls out age confirmation for new Apple Accounts in California",
+      "link": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/",
+      "description": "Earlier this month, Apple detailed its plans to comply with new age assurance legislation taking effect in California. In a new support document published today, the company has officially revealed more information — and says that changes take effect today. more…",
+      "thumbnail": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/Apple-Park.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-30T00:14:24.000Z",
       "categories": [
+        "hardware"
+      ],
+      "author": "Chance Miller",
+      "contentId": "97ecd65aa4af"
+    },
+    {
+      "id": "fe00794231f4",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "description": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "thumbnail": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-30T00:02:26.000Z",
+      "categories": [
+        "ai",
+        "startups"
+      ],
+      "author": "Connie Loizos",
+      "contentId": "fe00794231f4"
+    },
+    {
+      "id": "63c3ea300ebd",
+      "title": "The reason why some USB ports are white",
+      "link": "https://www.engadget.com/2354142/reason-why-usb-ports-white/",
+      "description": "Older USB hardware plays by different rules, and one clue on its connector reveals that. Learn to read the sign, where it misleads and how to confirm the rest.",
+      "thumbnail": "https://www.engadget.com/img/gallery/the-reason-why-some-usb-ports-are-white/l-intro-1797005346.jpg",
+      "source": "Engadget",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "categories": [
+        "hardware",
         "tech"
       ],
-      "publishedAt": "2026-12-17T01:11:19.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/zJ9SMUfj66A/hq720.jpg",
-      "videoId": "zJ9SMUfj66A",
-      "views": 287531,
-      "video": true
+      "author": "staff@engadget.com (Robin Bea)",
+      "contentId": "63c3ea300ebd"
     },
     {
-      "title": "The BEST phone of 2026 is...",
-      "link": "https://www.youtube.com/watch?v=JubXeaZX2gs",
-      "source": "Android Authority",
-      "category": "mobile",
+      "id": "6b57204454d9",
+      "title": "What New Reports Tell Us About Apple’s 2027 iPhone Lineup",
+      "link": "https://www.cnet.com/tech/mobile/iphone-2027-details/",
+      "description": "The iPhone 20 display could get a major upgrade as Apple marks the device’s 20th anniversary.",
+      "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-1235391605.jpg",
+      "source": "CNET",
+      "publishedAt": "2026-12-29T23:58:32.000Z",
       "categories": [
-        "mobile"
+        "hardware",
+        "mobile",
+        "tech"
       ],
-      "publishedAt": "2026-12-16T14:00:00.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/JubXeaZX2gs/hq720.jpg",
-      "videoId": "JubXeaZX2gs",
-      "views": 102627,
-      "video": true
+      "author": "Alex Valdes",
+      "contentId": "6b57204454d9"
+    },
+    {
+      "id": "f6ab3f0c8e53",
+      "title": "Michael C. Hall Had to Stop Watching Dexter: Original Sin Because It Was 'Weird' to See Someone Imitating Him",
+      "link": "https://www.ign.com/articles/michael-c-hall-had-to-stop-watching-dexter-original-sin-because-it-was-weird-to-see-someone-imitating-him",
+      "description": "Dexter actor Michael C. Hall has revealed that he stopped watching prequel series Dexter: Original Sin because it was too \"weird\" to see someone else imitating him.",
+      "thumbnail": "https://assets-prd.ignimgs.com/2024/12/10/g5sv25jfupxg-1733862042450.jpg",
+      "source": "IGN",
+      "publishedAt": "2026-12-29T23:38:26.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Cade Onder",
+      "contentId": "f6ab3f0c8e53"
+    },
+    {
+      "id": "46ddb5d571c3",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "description": "226 points · 20 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-29T23:33:38.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "notfried",
+      "contentId": "46ddb5d571c3"
     },
     {
       "id": "5138f338ef81",
@@ -465,6 +758,22 @@
       ],
       "author": "Justine Calma",
       "contentId": "5138f338ef81"
+    },
+    {
+      "id": "ed22300eca76",
+      "title": "Google cries thief as attacker steals code from two AI models",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+      "description": "The FBI is reportedly on the case",
+      "thumbnail": "https://image.theregister.com/?imageId=5318585&width=800",
+      "source": "The Register",
+      "publishedAt": "2026-12-29T23:24:30.000Z",
+      "categories": [
+        "ai",
+        "programming",
+        "tech"
+      ],
+      "author": "Matt Rosoff",
+      "contentId": "ed22300eca76"
     },
     {
       "id": "9edc766aefd1",
@@ -499,6 +808,20 @@
       "contentId": "64ebc72ed8fe"
     },
     {
+      "id": "cba016d78057",
+      "title": "GTA 6 Lawsuit Documents Reveal Rockstar Emails to Actor Suing Over Boobie Ike Likeness",
+      "link": "https://www.ign.com/articles/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness",
+      "description": "Court documents have shone new light on actor George Anthony Richardson's lawsuit with Rockstar Games over the character Boobie Ike in GTA 6.",
+      "thumbnail": "https://assets-prd.ignimgs.com/2026/12/29/officialscreenshots-gtavi-promotionalwebsite-boobieike-ss2-1798583538406.jpg",
+      "source": "IGN",
+      "publishedAt": "2026-12-29T23:22:11.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Cade Onder",
+      "contentId": "cba016d78057"
+    },
+    {
       "id": "31d102868141",
       "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
       "link": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
@@ -511,6 +834,22 @@
       ],
       "author": null,
       "contentId": "31d102868141"
+    },
+    {
+      "id": "25f97456d413",
+      "title": "An attacker copied Gemini 4 code from a Google test environment. Here are 3 security checks for yours.",
+      "link": "https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours",
+      "description": "Google said Tuesday that an attacker copied code from versions of two widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. The intrusion took place on Dec. 24 and 25 in a standalone cloud testing environment hosting Gemini models. Read more",
+      "thumbnail": "https://images.ctfassets.net/jdtwqhzvc2n1/7kyseuAq8fNIBZse6s3URF/0c59d4720ecfc7b81ac936714865bbe0/Gemini_Generated_Image_c6229279044ae9c2.jpeg?w=1200&q=80",
+      "source": "VentureBeat",
+      "publishedAt": "2026-12-29T23:15:51.000Z",
+      "categories": [
+        "ai",
+        "programming",
+        "cybersecurity"
+      ],
+      "author": "louiswcolumbus@gmail.com (Louis Columbus)",
+      "contentId": "25f97456d413"
     },
     {
       "id": "b39e4ac5f8a6",
@@ -686,7 +1025,7 @@
       "id": "a94292768676",
       "title": "Why is everyone making the same game?",
       "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-      "description": "110 points · 32 comments",
+      "description": "457 points · 324 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-29T22:09:08.000Z",
@@ -755,9 +1094,9 @@
     },
     {
       "id": "5f3bfd0ce70c",
-      "title": "String operations are evil, pick a better data structure instead",
+      "title": "String operations are evil",
       "link": "https://boppreh.com/strings",
-      "description": "36 points · 12 comments",
+      "description": "139 points · 65 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-29T21:29:12.000Z",
@@ -766,22 +1105,6 @@
       ],
       "author": "BoppreH",
       "contentId": "5f3bfd0ce70c"
-    },
-    {
-      "id": "6b57204454d9",
-      "title": "What New Reports Tell Us About Apple’s 2027 iPhone Lineup",
-      "link": "https://www.cnet.com/tech/mobile/iphone-2027-details/",
-      "description": "The iPhone 20 display could get a major upgrade as Apple marks the device’s 20th anniversary.",
-      "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-1235391605.jpg",
-      "source": "CNET",
-      "publishedAt": "2026-12-29T21:20:37.000Z",
-      "categories": [
-        "hardware",
-        "mobile",
-        "tech"
-      ],
-      "author": "Alex Valdes",
-      "contentId": "6b57204454d9"
     },
     {
       "id": "4641534f2683",
@@ -888,20 +1211,6 @@
       "contentId": "56e8cb00fd18"
     },
     {
-      "id": "287051e99f4d",
-      "title": "Simulation of Gravitation",
-      "link": "https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/",
-      "description": "14 points · 0 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-29T21:01:40.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "ibobev",
-      "contentId": "287051e99f4d"
-    },
-    {
       "id": "f1bd4557e8d4",
       "title": "How long is a new Samsung Galaxy phone actually supposed to last?",
       "link": "https://www.engadget.com/2355966/how-long-should-samsung-galaxy-phone-last/",
@@ -980,7 +1289,7 @@
       "id": "e14ef341ecf1",
       "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
       "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-      "description": "119 points · 21 comments",
+      "description": "209 points · 33 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-29T20:17:47.000Z",
@@ -991,20 +1300,6 @@
       ],
       "author": "agusnicco",
       "contentId": "e14ef341ecf1"
-    },
-    {
-      "id": "8d67147f55b6",
-      "title": "How Postgres Gets Developed",
-      "link": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
-      "description": "18 points · 1 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-29T20:16:18.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "craigkerstiens",
-      "contentId": "8d67147f55b6"
     },
     {
       "id": "9228559bb965",
@@ -1040,7 +1335,7 @@
       "id": "ed1854ceff03",
       "title": "5.4M Solar Panels",
       "link": "https://tech.marksblogg.com/american-solar-farms-v3.html",
-      "description": "61 points · 20 comments",
+      "description": "102 points · 47 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-29T20:13:52.000Z",
@@ -1082,7 +1377,7 @@
       "id": "8aff43deddca",
       "title": "A 26-year-old glibc bug that gives you root without a password",
       "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "description": "519 points · 186 comments",
+      "description": "964 points · 394 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-29T20:01:30.000Z",
@@ -1216,7 +1511,7 @@
       "id": "398585670b88",
       "title": "We have forgotten that privacy is a means, not a goal [video]",
       "link": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-      "description": "117 points · 47 comments",
+      "description": "190 points · 100 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-29T19:14:09.000Z",
@@ -1230,9 +1525,9 @@
     },
     {
       "id": "bf0067a8e875",
-      "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+      "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
       "link": "https://pentester.ca/blog/troomi",
-      "description": "61 points · 15 comments",
+      "description": "156 points · 56 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-29T19:11:52.000Z",
@@ -1536,20 +1831,6 @@
       "contentId": "1137dfbedfff"
     },
     {
-      "id": "f676811c1bd3",
-      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
-      "link": "https://github.com/kpdyer/dualcoll",
-      "description": "127 points · 13 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-29T17:38:47.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "kpdyer",
-      "contentId": "f676811c1bd3"
-    },
-    {
       "id": "de9a5778989f",
       "title": "Samsung adds hearing aid features to some Galaxy Buds models in the US",
       "link": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/",
@@ -1715,7 +1996,7 @@
       "id": "4f53580b8f23",
       "title": "TexFont: A font that typesets LaTeX",
       "link": "https://theblazehen.github.io/texfont/",
-      "description": "30 points · 7 comments",
+      "description": "92 points · 13 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-29T17:13:12.000Z",
@@ -1743,7 +2024,7 @@
       "id": "afa079acf892",
       "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
       "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "description": "104 points · 6 comments",
+      "description": "260 points · 33 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-29T17:06:32.000Z",
@@ -1768,20 +2049,6 @@
       ],
       "author": "Fernando Silva",
       "contentId": "abd6beafaf3c"
-    },
-    {
-      "id": "7150bfff4c8d",
-      "title": "Review: Fox’s ‘Baywatch’ Reboot Is a Glorious Throwback to a Lost Era of Television",
-      "link": "https://www.polygon.com/baywatch-2027-fox-review-stephen-amell/",
-      "description": "Stephen Amell leads Fox's Baywatch revival, an entertainingly cheesy procedural that finds charm in its simplicity and sincerity.",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/baywatchgrouppic.jpg",
-      "source": "Polygon",
-      "publishedAt": "2026-12-29T17:00:21.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Terry Terrones",
-      "contentId": "7150bfff4c8d"
     },
     {
       "id": "054229fcae05",
@@ -1817,7 +2084,7 @@
       "id": "9d770bc14e48",
       "title": "Europe's Electricity, Live",
       "link": "https://380kv.eu/",
-      "description": "523 points · 219 comments",
+      "description": "653 points · 274 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-29T16:56:17.000Z",
@@ -1826,21 +2093,6 @@
       ],
       "author": "plurby",
       "contentId": "9d770bc14e48"
-    },
-    {
-      "id": "42475c813c38",
-      "title": "Marbles on Stream Dev Defiant in the Face of AI Backlash",
-      "link": "https://www.ign.com/articles/marbles-on-stream-dev-defiant-in-the-face-of-ai-backlash",
-      "description": "A beloved indie game known as Marbles on Stream is getting slammed for using AI, but its creator is doubling down.",
-      "thumbnail": "https://assets-prd.ignimgs.com/2026/12/29/marbles-on-stream-1798561064578.jpg",
-      "source": "IGN",
-      "publishedAt": "2026-12-29T16:55:07.000Z",
-      "categories": [
-        "ai",
-        "gaming"
-      ],
-      "author": "Cade Onder",
-      "contentId": "42475c813c38"
     },
     {
       "id": "e463e6b5288f",
@@ -1919,20 +2171,6 @@
       "contentId": "739dd3f2351d"
     },
     {
-      "id": "c1761349393f",
-      "title": "Small, quirky, needy: building language models from scratch [video]",
-      "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "description": "227 points · 24 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-29T16:30:26.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "freelaptops",
-      "contentId": "c1761349393f"
-    },
-    {
       "id": "82d1f36800bd",
       "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
       "link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
@@ -1962,21 +2200,6 @@
       "contentId": "18d9a8ac89f1"
     },
     {
-      "id": "db9b99f89faa",
-      "title": "Epic Games Store Gives Away Gripping Crafting Survival Game for 24 Hours",
-      "link": "https://www.polygon.com/the-survivalists-epic-games-store-free-holiday-offer/",
-      "description": "Today's freebie on the Epic Games Store is The Survivalists, a fun crafting survival game by The Escapists developer Team17.",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-survivalists-steam.jpg",
-      "source": "Polygon",
-      "publishedAt": "2026-12-29T16:27:31.000Z",
-      "categories": [
-        "programming",
-        "gaming"
-      ],
-      "author": "Ashely Claudino",
-      "contentId": "db9b99f89faa"
-    },
-    {
       "id": "13ba79bf2e95",
       "title": "New Home Screen changes in the works for iPhone, per leak",
       "link": "https://9to5mac.com/2026/12/29/new-home-screen-changes-in-the-works-for-iphone-per-leak/",
@@ -1990,21 +2213,6 @@
       ],
       "author": "Ryan Christoffel",
       "contentId": "13ba79bf2e95"
-    },
-    {
-      "id": "34f1e5e718b6",
-      "title": "Today’s Top Deals: Apple Watch Series 12, Thrustmaster T248 X Racing Wheel, and MTG x Marvel Collector’s Commander Decks",
-      "link": "https://www.ign.com/articles/best-deals-for-december-29-2026",
-      "description": "Check out other discounts on a gaming headset, a $100 PlayStation Gift Card, adjustable dumbbells, and more.",
-      "thumbnail": "https://assets-prd.ignimgs.com/2026/12/29/untitled-design-23-1798560160419.png",
-      "source": "IGN",
-      "publishedAt": "2026-12-29T16:25:00.000Z",
-      "categories": [
-        "hardware",
-        "gaming"
-      ],
-      "author": "Danielle Abraham",
-      "contentId": "34f1e5e718b6"
     },
     {
       "id": "28ac9ecaed9f",
@@ -2035,20 +2243,6 @@
       "contentId": "7499833cc40e"
     },
     {
-      "id": "c77740055558",
-      "title": "What is the difference between a serial port and a parallel port?",
-      "link": "https://www.engadget.com/2354740/serial-port-vs-parallel-port-differences/",
-      "description": "Both serial and parallel ports were common in the early days of personal computing, but one of them has since evolved and remains in use today.",
-      "thumbnail": "https://www.engadget.com/img/gallery/what-is-the-difference-between-a-serial-port-and-a-parallel-port/l-intro-1797974240.jpg",
-      "source": "Engadget",
-      "publishedAt": "2026-12-29T16:15:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "staff@engadget.com (Roger Fingas)",
-      "contentId": "c77740055558"
-    },
-    {
       "id": "151ecae523cf",
       "title": "Securing Android's network connections for the quantum era",
       "link": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era",
@@ -2063,22 +2257,6 @@
       ],
       "author": "Bram Bonné https://developer.android.com/blog/authors/bram-bonne",
       "contentId": "151ecae523cf"
-    },
-    {
-      "id": "61f619191d1c",
-      "title": "Google says a hacker stole code from two of its Gemini AI models",
-      "link": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
-      "description": "It's unclear exactly what the attacker obtained.",
-      "thumbnail": "https://www.engadget.com/img/gallery/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/l-intro-1798560401.jpg",
-      "source": "Engadget",
-      "publishedAt": "2026-12-29T16:10:24.000Z",
-      "categories": [
-        "ai",
-        "programming",
-        "cybersecurity"
-      ],
-      "author": "staff@engadget.com (Igor Bonifacic)",
-      "contentId": "61f619191d1c"
     },
     {
       "id": "a07c06082d51",
@@ -2715,6 +2893,20 @@
       "contentId": "b7214479d87c"
     },
     {
+      "id": "234acefc53c0",
+      "title": "Getting Government Contracts Is the New Government Efficiency",
+      "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
+      "description": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
+      "thumbnail": "https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg",
+      "source": "Wired",
+      "publishedAt": "2026-12-29T11:00:00.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "Vittoria Elliott",
+      "contentId": "234acefc53c0"
+    },
+    {
       "id": "b7ffc00cd6dc",
       "title": "Get Ready for AI in Your Brain",
       "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
@@ -2729,20 +2921,6 @@
       ],
       "author": "Emily Mullin",
       "contentId": "b7ffc00cd6dc"
-    },
-    {
-      "id": "234acefc53c0",
-      "title": "Getting Government Contracts Is the New Government Efficiency",
-      "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
-      "description": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
-      "thumbnail": "https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg",
-      "source": "Wired",
-      "publishedAt": "2026-12-29T11:00:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Vittoria Elliott",
-      "contentId": "234acefc53c0"
     },
     {
       "id": "22c0bd4be3e8",
@@ -2802,34 +2980,6 @@
       ],
       "author": "Gael Cooper",
       "contentId": "56fb1eacf694"
-    },
-    {
-      "id": "39e38280c7f1",
-      "title": "Today’s NYT Connections Hints and Answers for Tuesday, Dec. 29, #1297",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-29-puzzle-1297/",
-      "description": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1297 on Tuesday, Dec. 29, then all four answers.",
-      "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
-      "source": "CNET",
-      "publishedAt": "2026-12-29T10:16:19.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Gael Cooper",
-      "contentId": "39e38280c7f1"
-    },
-    {
-      "id": "f53d85f5b928",
-      "title": "Today’s NYT Strands Hints, Spangram and Answers for Tuesday, Dec. 29, #1031",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-29-puzzle-1031/",
-      "description": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1031 on Tuesday, Dec. 29.",
-      "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
-      "source": "CNET",
-      "publishedAt": "2026-12-29T10:13:44.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Gael Cooper",
-      "contentId": "f53d85f5b928"
     },
     {
       "id": "2da11bd7f9c4",
@@ -3168,22 +3318,6 @@
       "contentId": "d98d15f21a0a"
     },
     {
-      "id": "35e2d42c74ff",
-      "title": "Researchers take control of Amazon’s Health AI assistant with plain-English prompts",
-      "link": "https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts/",
-      "description": "Security researchers at agentic artificial intelligence security startup Rein Security Inc. have detailed how they managed to take control of Amazon.com Inc.’s Health AI assistant, a tool patients use to access their medical records and prescriptions, largely through plain-English prompts. Though Am",
-      "thumbnail": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/reinsecamazonhealth.png",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-12-28T22:40:15.000Z",
-      "categories": [
-        "ai",
-        "startups",
-        "cybersecurity"
-      ],
-      "author": "Duncan Riley",
-      "contentId": "35e2d42c74ff"
-    },
-    {
       "id": "a5afb46d3620",
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
       "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
@@ -3213,20 +3347,6 @@
       ],
       "author": "Amanda Caswell",
       "contentId": "549f467ac05a"
-    },
-    {
-      "id": "4b28a9de8cd3",
-      "title": "Department of Defense removes potential Apple memory supplier from military blocklist",
-      "link": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/",
-      "description": "The DoD today confirmed its decision to remove Chinese memory maker CXMT from its list of Chinese military companies. Here’s what that could mean for Apple’s RAM supply. more…",
-      "thumbnail": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/China-now-even-less-likely-to-solve-Apples-memory-crunch.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-28T22:15:19.000Z",
-      "categories": [
-        "hardware"
-      ],
-      "author": "Marcus Mendes",
-      "contentId": "4b28a9de8cd3"
     },
     {
       "id": "44b89d9f6b0b",
@@ -3394,21 +3514,6 @@
       "contentId": "0f71c03a3190"
     },
     {
-      "id": "3407162b6942",
-      "title": "Understanding OpenAI’s Skydive: It’s a copilot seat, not an autopilot",
-      "link": "https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot/",
-      "description": "OpenAI Group PBC recently made artificial intelligence news not with a new model but by launching Skydive, an AI agent fast enough to watch. Though the news made a lot of headlines, it’s important to understand what Skydive is good for and what it’s not. The short version is that Skydive is a new in",
-      "thumbnail": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/skydive.png",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-12-28T18:54:02.000Z",
-      "categories": [
-        "ai",
-        "tech"
-      ],
-      "author": "Zeus Kerravala",
-      "contentId": "3407162b6942"
-    },
-    {
       "id": "bb81fb25d570",
       "title": "OpenSSH packed more than a year’s worth of changes into 10 weeks — with help from AI",
       "link": "https://thenewstack.io/openssh-ai-vulnerability-scanner/",
@@ -3467,111 +3572,6 @@
       ],
       "author": null,
       "contentId": "610a3842738a"
-    },
-    {
-      "id": "8202280d6528",
-      "title": "Everything We Know About the US Attack on Cuba",
-      "link": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/",
-      "description": "Washington says it destroyed an arsenal of drones that threatened its territory; Cuba denies having weapons capable of attacking the United States and has severed diplomatic relations.",
-      "thumbnail": "https://media.wired.com/photos/6b328292e0fbc6f7a7cbe48a/master/pass/GettyImages-2310987012.jpg",
-      "source": "Wired",
-      "publishedAt": "2026-12-28T16:53:15.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Manuel de León",
-      "contentId": "8202280d6528"
-    },
-    {
-      "id": "c2fe418a0037",
-      "title": "Human code review may not survive 2027",
-      "link": "https://thenewstack.io/human-code-review-2027/",
-      "description": "AI agents now write code faster than people can read it. Engineering leaders expect automated checks to take over, leaving humans to decide what's worth building. The post Human code review may not survive 2027 appeared first on The New Stack .",
-      "thumbnail": "https://cdn.thenewstack.io/media/2026/12/d5021721-tai-bui-grcmd1fvucy-unsplash-1024x683.jpg",
-      "source": "The New Stack",
-      "publishedAt": "2026-12-28T16:01:00.000Z",
-      "categories": [
-        "ai",
-        "programming"
-      ],
-      "author": "Frederic Lardinois",
-      "contentId": "c2fe418a0037"
-    },
-    {
-      "id": "00eef003903e",
-      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
-      "link": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
-      "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "thumbnail": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-28T16:00:00.000Z",
-      "categories": [
-        "startups"
-      ],
-      "author": "Julie Bort",
-      "contentId": "00eef003903e"
-    },
-    {
-      "id": "f02b72afedb9",
-      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-      "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
-      "description": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on T",
-      "thumbnail": "https://blog.github.com/media/blog/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/legacy-dns.png",
-      "source": "GitHub Blog",
-      "publishedAt": "2026-12-28T16:00:00.000Z",
-      "categories": [
-        "programming",
-        "opensource"
-      ],
-      "author": "Fabian Aguilar Gomez",
-      "contentId": "f02b72afedb9"
-    },
-    {
-      "id": "9f189192657b",
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "description": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
-      "thumbnail": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Mistral-AI.jpg",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-28T15:45:22.000Z",
-      "categories": [
-        "ai",
-        "cybersecurity"
-      ],
-      "author": "Sergiu Gatlan",
-      "contentId": "9f189192657b"
-    },
-    {
-      "id": "1f716324e265",
-      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-      "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
-      "description": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
-      "thumbnail": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/csda/images/image%20(9).png?w=1800&h=1030&fit=clip",
-      "source": "NASA Breaking News",
-      "publishedAt": "2026-12-28T15:25:51.000Z",
-      "categories": [
-        "startups",
-        "business",
-        "science"
-      ],
-      "author": null,
-      "contentId": "1f716324e265"
-    },
-    {
-      "id": "90f9ffd6b604",
-      "title": "Anthropic removes Claude app system scanner after privacy backlash",
-      "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-      "description": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
-      "thumbnail": "https://www.bleepstatic.com/content/hl-images/2026/10/12/anthropic.jpg",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-28T15:23:54.000Z",
-      "categories": [
-        "ai",
-        "hardware",
-        "cybersecurity"
-      ],
-      "author": "Bill Toulas",
-      "contentId": "90f9ffd6b604"
     }
   ],
   "github": [
@@ -3579,88 +3579,88 @@
       "name": "0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
-      "stars": 12948,
-      "starsToday": 2028,
+      "stars": 13667,
+      "starsToday": 2086,
       "url": "https://github.com/0x0funky/agent-sprite-forge"
     },
     {
       "name": "BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 30329,
-      "starsToday": 2514,
+      "stars": 30835,
+      "starsToday": 2508,
       "url": "https://github.com/BitterSecurity/Decepticon"
     },
     {
       "name": "Thysrael/Horizon",
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars": 23736,
-      "starsToday": 1223,
+      "stars": 24106,
+      "starsToday": 1197,
       "url": "https://github.com/Thysrael/Horizon"
     },
     {
       "name": "thisnick/agent-wechat",
       "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "language": "Rust",
-      "stars": 5098,
-      "starsToday": 1875,
+      "stars": 5454,
+      "starsToday": 1877,
       "url": "https://github.com/thisnick/agent-wechat"
     },
     {
       "name": "shinyobjectz/raea",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "language": "TypeScript",
-      "stars": 7732,
-      "starsToday": 222,
+      "stars": 8238,
+      "starsToday": 295,
       "url": "https://github.com/shinyobjectz/raea"
     },
     {
       "name": "infiniflow/ragflow",
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "language": "Go",
-      "stars": 96647,
-      "starsToday": 273,
+      "stars": 96841,
+      "starsToday": 280,
       "url": "https://github.com/infiniflow/ragflow"
     },
     {
       "name": "Panniantong/Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
-      "stars": 130204,
-      "starsToday": 1682,
+      "stars": 130672,
+      "starsToday": 1676,
       "url": "https://github.com/Panniantong/Agent-Reach"
     },
     {
       "name": "mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 360743,
-      "starsToday": 1073,
+      "stars": 361261,
+      "starsToday": 1134,
       "url": "https://github.com/mattpocock/skills"
     },
     {
       "name": "pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
-      "stars": 132974,
-      "starsToday": 528,
+      "stars": 133264,
+      "starsToday": 561,
       "url": "https://github.com/pbakaus/impeccable"
     },
     {
       "name": "HeyPuter/everything",
       "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
       "language": "JavaScript",
-      "stars": 17412,
-      "starsToday": 865,
+      "stars": 18027,
+      "starsToday": 692,
       "url": "https://github.com/HeyPuter/everything"
     },
     {
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 277489,
-      "starsToday": 365,
+      "stars": 277700,
+      "starsToday": 390,
       "url": "https://github.com/NousResearch/hermes-agent"
     }
   ],
