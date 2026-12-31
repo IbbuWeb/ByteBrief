@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:38:59.655Z",
+  "generatedAt": "2026-12-31T06:25:37.010Z",
   "articles": [
     {
       "title": "Why the Internet is Dying.",
@@ -13,7 +13,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/QGIY1frbVik/hq720.jpg",
       "videoId": "QGIY1frbVik",
-      "views": 11732321,
+      "views": 11751880,
       "video": true
     },
     {
@@ -24,11 +24,11 @@
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-06T20:48:09.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "3w ago",
       "thumbnail": "https://i.ytimg.com/vi/m4sSThxGQL4/hq720.jpg",
       "videoId": "m4sSThxGQL4",
-      "views": 9516364,
+      "views": 9500000,
       "video": true
     },
     {
@@ -39,11 +39,26 @@
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-19T02:11:29.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "12d ago",
       "thumbnail": "https://i.ytimg.com/vi/565uU9YEP18/hq720.jpg",
       "videoId": "565uU9YEP18",
-      "views": 6652703,
+      "views": 6600000,
+      "video": true
+    },
+    {
+      "title": "Welcome to MKBHQ! The Ultimate Video Studio Tour",
+      "link": "https://www.youtube.com/watch?v=ZvqYNSnsIDY",
+      "source": "Marques Brownlee",
+      "category": "mobile",
+      "categories": [
+        "mobile"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "1mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/ZvqYNSnsIDY/hq720.jpg",
+      "videoId": "ZvqYNSnsIDY",
+      "views": 5600000,
       "video": true
     },
     {
@@ -54,11 +69,11 @@
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-16T22:47:30.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "2w ago",
       "thumbnail": "https://i.ytimg.com/vi/FKPw0JcmFrE/hq720.jpg",
       "videoId": "FKPw0JcmFrE",
-      "views": 5266262,
+      "views": 5200000,
       "video": true
     },
     {
@@ -73,7 +88,22 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/qzK2hSTWCZU/hq720.jpg",
       "videoId": "qzK2hSTWCZU",
-      "views": 4948958,
+      "views": 4952277,
+      "video": true
+    },
+    {
+      "title": "I've Been Keeping This A Secret",
+      "link": "https://www.youtube.com/watch?v=-Cd_JmKG1SM",
+      "source": "Marques Brownlee",
+      "category": "mobile",
+      "categories": [
+        "mobile"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "1mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/-Cd_JmKG1SM/hq720.jpg",
+      "videoId": "-Cd_JmKG1SM",
+      "views": 4600000,
       "video": true
     },
     {
@@ -84,56 +114,11 @@
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-23T21:05:39.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "7d ago",
       "thumbnail": "https://i.ytimg.com/vi/UuPoIBXOttw/hq720.jpg",
       "videoId": "UuPoIBXOttw",
-      "views": 4137221,
-      "video": true
-    },
-    {
-      "title": "Foldable Phones Should Have Failed. Why Didn’t They?",
-      "link": "https://www.youtube.com/watch?v=7OFVKTmT1pI",
-      "source": "Mrwhosetheboss",
-      "category": "mobile",
-      "categories": [
-        "mobile"
-      ],
-      "publishedAt": "2026-12-23T11:13:38.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/7OFVKTmT1pI/hq720.jpg",
-      "videoId": "7OFVKTmT1pI",
-      "views": 2864225,
-      "video": true
-    },
-    {
-      "title": "Anthropic's best model now comes with a very long naughty list...",
-      "link": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
-      "source": "Fireship",
-      "category": "programming",
-      "categories": [
-        "programming"
-      ],
-      "publishedAt": "2026-12-22T20:12:56.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/aPqG5OIbiJo/hq720.jpg",
-      "videoId": "aPqG5OIbiJo",
-      "views": 2818476,
-      "video": true
-    },
-    {
-      "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
-      "link": "https://www.youtube.com/watch?v=kQf7sUyjQ_o",
-      "source": "Fireship",
-      "category": "programming",
-      "categories": [
-        "programming"
-      ],
-      "publishedAt": "2026-12-14T17:44:23.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/kQf7sUyjQ_o/hq720.jpg",
-      "videoId": "kQf7sUyjQ_o",
-      "views": 2632098,
+      "views": 4100000,
       "video": true
     },
     {
@@ -148,7 +133,52 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/teAo0VKibww/hq720.jpg",
       "videoId": "teAo0VKibww",
-      "views": 2599753,
+      "views": 3560492,
+      "video": true
+    },
+    {
+      "title": "Foldable Phones Should Have Failed. Why Didn’t They?",
+      "link": "https://www.youtube.com/watch?v=7OFVKTmT1pI",
+      "source": "Mrwhosetheboss",
+      "category": "mobile",
+      "categories": [
+        "mobile"
+      ],
+      "publishedAt": "2026-12-23T11:13:38.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/7OFVKTmT1pI/hq720.jpg",
+      "videoId": "7OFVKTmT1pI",
+      "views": 2871478,
+      "video": true
+    },
+    {
+      "title": "Anthropic's new model is here... can it beat Gemini 4 and Astra?",
+      "link": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
+      "source": "Fireship",
+      "category": "programming",
+      "categories": [
+        "programming"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "8d ago",
+      "thumbnail": "https://i.ytimg.com/vi/aPqG5OIbiJo/hq720.jpg",
+      "videoId": "aPqG5OIbiJo",
+      "views": 2800000,
+      "video": true
+    },
+    {
+      "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
+      "link": "https://www.youtube.com/watch?v=kQf7sUyjQ_o",
+      "source": "Fireship",
+      "category": "programming",
+      "categories": [
+        "programming"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "2w ago",
+      "thumbnail": "https://i.ytimg.com/vi/kQf7sUyjQ_o/hq720.jpg",
+      "videoId": "kQf7sUyjQ_o",
+      "views": 2600000,
       "video": true
     },
     {
@@ -159,26 +189,11 @@
       "categories": [
         "programming"
       ],
-      "publishedAt": "2026-12-18T17:06:49.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "12d ago",
       "thumbnail": "https://i.ytimg.com/vi/I0wufgGa6VI/hq720.jpg",
       "videoId": "I0wufgGa6VI",
-      "views": 2587539,
-      "video": true
-    },
-    {
-      "title": "10Gbps!",
-      "link": "https://www.youtube.com/watch?v=E-LHnS-93Do",
-      "source": "Marques Brownlee",
-      "category": "mobile",
-      "categories": [
-        "mobile"
-      ],
-      "publishedAt": "2026-12-09T19:40:07.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/E-LHnS-93Do/hq720.jpg",
-      "videoId": "E-LHnS-93Do",
-      "views": 2467779,
+      "views": 2500000,
       "video": true
     },
     {
@@ -189,11 +204,11 @@
       "categories": [
         "hardware"
       ],
-      "publishedAt": "2026-12-26T17:45:30.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "4d ago",
       "thumbnail": "https://i.ytimg.com/vi/AOaLcLb3pEw/hq720.jpg",
       "videoId": "AOaLcLb3pEw",
-      "views": 2432947,
+      "views": 2400000,
       "video": true
     },
     {
@@ -204,11 +219,11 @@
       "categories": [
         "programming"
       ],
-      "publishedAt": "2026-12-21T20:12:46.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "9d ago",
       "thumbnail": "https://i.ytimg.com/vi/04MpTEsSTHE/hq720.jpg",
       "videoId": "04MpTEsSTHE",
-      "views": 2054829,
+      "views": 2000000,
       "video": true
     },
     {
@@ -219,11 +234,11 @@
       "categories": [
         "programming"
       ],
-      "publishedAt": "2026-12-16T21:15:00.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "2w ago",
       "thumbnail": "https://i.ytimg.com/vi/gDui2Yjezmo/hq720.jpg",
       "videoId": "gDui2Yjezmo",
-      "views": 1889336,
+      "views": 1800000,
       "video": true
     },
     {
@@ -234,11 +249,11 @@
       "categories": [
         "programming"
       ],
-      "publishedAt": "2026-12-11T18:08:20.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "2w ago",
       "thumbnail": "https://i.ytimg.com/vi/JQ9DVTD6fGw/hq720.jpg",
       "videoId": "JQ9DVTD6fGw",
-      "views": 1737753,
+      "views": 1700000,
       "video": true
     },
     {
@@ -253,7 +268,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/gz1WB2BJuXQ/hq720.jpg",
       "videoId": "gz1WB2BJuXQ",
-      "views": 1582193,
+      "views": 1584754,
       "video": true
     },
     {
@@ -268,37 +283,82 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/HogW-SBsYE4/hq720.jpg",
       "videoId": "HogW-SBsYE4",
-      "views": 1567354,
+      "views": 1567918,
       "video": true
     },
     {
-      "title": "Santa IS Real",
-      "link": "https://www.youtube.com/watch?v=_9Jn2j6tcO0",
-      "source": "Marques Brownlee",
-      "category": "mobile",
-      "categories": [
-        "mobile"
-      ],
-      "publishedAt": "2026-12-21T22:27:23.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/_9Jn2j6tcO0/hq720.jpg",
-      "videoId": "_9Jn2j6tcO0",
-      "views": 1427831,
-      "video": true
-    },
-    {
-      "title": "This Cooler is Impossible",
-      "link": "https://www.youtube.com/watch?v=Vp3NE0XldBk",
-      "source": "Linus Tech Tips",
+      "title": "The NEW MacBook Pro - First Impressions",
+      "link": "https://www.youtube.com/watch?v=gHZ7JYPOd1M",
+      "source": "Dave2D",
       "category": "hardware",
       "categories": [
         "hardware"
       ],
-      "publishedAt": "2026-12-22T17:06:33.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/Vp3NE0XldBk/hq720.jpg",
-      "videoId": "Vp3NE0XldBk",
-      "views": 1324457,
+      "publishedAt": null,
+      "publishedLabel": "2mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/gHZ7JYPOd1M/hq720.jpg",
+      "videoId": "gHZ7JYPOd1M",
+      "views": 1500000,
+      "video": true
+    },
+    {
+      "title": "The Laptop for 71% of People",
+      "link": "https://www.youtube.com/watch?v=ZedAs9P7yE8",
+      "source": "Dave2D",
+      "category": "hardware",
+      "categories": [
+        "hardware"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "2mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/ZedAs9P7yE8/hq720.jpg",
+      "videoId": "ZedAs9P7yE8",
+      "views": 1400000,
+      "video": true
+    },
+    {
+      "title": "iPhone 18 Pro Max Review - Apple's Hyping The Wrong Thing",
+      "link": "https://www.youtube.com/watch?v=eHYaESEzFHc",
+      "source": "Dave2D",
+      "category": "hardware",
+      "categories": [
+        "hardware"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "3mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/eHYaESEzFHc/hq720.jpg",
+      "videoId": "eHYaESEzFHc",
+      "views": 1300000,
+      "video": true
+    },
+    {
+      "title": "2026 Mac Mini - CRAZY FAST! (M5 Pro / M5 Ultra)",
+      "link": "https://www.youtube.com/watch?v=dDVsNmiSzwQ",
+      "source": "Dave2D",
+      "category": "hardware",
+      "categories": [
+        "hardware"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "3mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/dDVsNmiSzwQ/hq720.jpg",
+      "videoId": "dDVsNmiSzwQ",
+      "views": 1200000,
+      "video": true
+    },
+    {
+      "title": "iPhone Duo Review - \"Apple Knows Best\"",
+      "link": "https://www.youtube.com/watch?v=1vj_AHonNdA",
+      "source": "Dave2D",
+      "category": "hardware",
+      "categories": [
+        "hardware"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "2mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/1vj_AHonNdA/hq720.jpg",
+      "videoId": "1vj_AHonNdA",
+      "views": 1100000,
       "video": true
     },
     {
@@ -309,11 +369,26 @@
       "categories": [
         "hardware"
       ],
-      "publishedAt": "2026-12-29T17:06:33.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "1d ago",
       "thumbnail": "https://i.ytimg.com/vi/zjON__Yeak0/hq720.jpg",
       "videoId": "zjON__Yeak0",
-      "views": 989627,
+      "views": 1000000,
+      "video": true
+    },
+    {
+      "title": "MacBook Pro OLED Review - Is Touch ACTUALLY Useful?",
+      "link": "https://www.youtube.com/watch?v=m8lhB9qFhYo",
+      "source": "Dave2D",
+      "category": "hardware",
+      "categories": [
+        "hardware"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "1mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/m8lhB9qFhYo/hq720.jpg",
+      "videoId": "m8lhB9qFhYo",
+      "views": 943000,
       "video": true
     },
     {
@@ -328,7 +403,22 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/x30_deipx-w/hq720.jpg",
       "videoId": "x30_deipx-w",
-      "views": 798684,
+      "views": 799619,
+      "video": true
+    },
+    {
+      "title": "Can We Trust an AI Proof of the Riemann Hypothesis? - Computerphile",
+      "link": "https://www.youtube.com/watch?v=2xupbb_ULxg",
+      "source": "Computerphile",
+      "category": "programming",
+      "categories": [
+        "programming"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "3w ago",
+      "thumbnail": "https://i.ytimg.com/vi/2xupbb_ULxg/hq720.jpg",
+      "videoId": "2xupbb_ULxg",
+      "views": 740000,
       "video": true
     },
     {
@@ -343,7 +433,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/31-bhwAcNe0/hq720.jpg",
       "videoId": "31-bhwAcNe0",
-      "views": 715532,
+      "views": 718151,
       "video": true
     },
     {
@@ -354,102 +444,279 @@
       "categories": [
         "hardware"
       ],
-      "publishedAt": "2026-12-23T17:01:26.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "7d ago",
       "thumbnail": "https://i.ytimg.com/vi/Teld-6wky0I/hq720.jpg",
       "videoId": "Teld-6wky0I",
-      "views": 680757,
+      "views": 684000,
       "video": true
     },
     {
-      "title": "We all saw this coming",
-      "link": "https://www.youtube.com/watch?v=U0vZGrnEKIo",
-      "source": "TechLinked",
-      "category": "tech",
+      "id": "489bf7d77d5f",
+      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "link": "https://www.hallattorneys.com/dockets/anthropic",
+      "description": "20 points · 0 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T05:56:02.000Z",
+      "categories": [
+        "ai",
+        "cybersecurity",
+        "privacy"
+      ],
+      "author": "sdko",
+      "contentId": "489bf7d77d5f"
+    },
+    {
+      "id": "4cde75a1bd59",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+      "source": "BBC Technology",
+      "publishedAt": "2026-12-31T05:26:06.000Z",
+      "categories": [
+        "cybersecurity",
+        "business",
+        "tech"
+      ],
+      "author": null,
+      "contentId": "4cde75a1bd59"
+    },
+    {
+      "id": "48f3c7af93f9",
+      "title": "Trump signs Death Bets Act banning prediction market wagers on wars and death",
+      "link": "https://www.engadget.com/2360764/trump-signs-death-bets-act/",
+      "description": "The The Death Bets Act has been signed into law.",
+      "thumbnail": "https://www.engadget.com/img/gallery/trump-signs-bill-banning-prediction-market-bets-on-deaths-and-wars-into-law/l-intro-1798693155.jpg",
+      "source": "Engadget",
+      "publishedAt": "2026-12-31T05:06:20.000Z",
+      "categories": [
+        "business",
+        "tech"
+      ],
+      "author": "staff@engadget.com (Mariella Moon)",
+      "contentId": "48f3c7af93f9"
+    },
+    {
+      "id": "8337508a83b9",
+      "title": "APOD: 2026 December 31 – A Year of Launches",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+      "description": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writ",
+      "thumbnail": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg?w=2000&h=2048&fit=clip",
+      "source": "NASA Breaking News",
+      "publishedAt": "2026-12-31T05:05:00.000Z",
+      "categories": [
+        "science"
+      ],
+      "author": null,
+      "contentId": "8337508a83b9"
+    },
+    {
+      "id": "ffa7db686790",
+      "title": "Counting Down to 2027: One",
+      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+      "description": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
+      "thumbnail": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--one/countdownone_oli_20240907.jpg?w=1440&h=1600&fit=clip",
+      "source": "NASA Breaking News",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "categories": [
+        "cloud",
+        "science"
+      ],
+      "author": null,
+      "contentId": "ffa7db686790"
+    },
+    {
+      "id": "390e8a7e6904",
+      "title": "Request Your Claude Data",
+      "link": "https://declauding.org/",
+      "description": "155 points · 16 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T04:22:03.000Z",
+      "categories": [
+        "ai",
+        "programming"
+      ],
+      "author": "leventhorizon",
+      "contentId": "390e8a7e6904"
+    },
+    {
+      "id": "fd300681f36a",
+      "title": "We live in a poorly written sci-fi movie",
+      "link": "https://galshaya.com/sci-fi",
+      "description": "73 points · 20 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T04:10:11.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "galshaya",
+      "contentId": "fd300681f36a"
+    },
+    {
+      "id": "9857f012a9cb",
+      "title": "SK hynix to procure almost $7B worth of advanced chipmaking equipment from ASML",
+      "link": "https://siliconangle.com/2026/12/30/sk-hynix-to-procure-almost-7b-worth-of-advanced-chipmaking-equipment-from-asml/",
+      "description": "South Korean chip giant SK hynix Inc. said today it intends to splurge around $6.954 billion on new chipmaking equipment from Netherlands-based ASML Holding N.V. over the next two years. The investment, announced in a regulatory filing, will reportedly enable it to expand its manufacturing capacity",
+      "thumbnail": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/SK-hynix.png",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-31T02:45:52.000Z",
+      "categories": [
+        "hardware",
+        "tech"
+      ],
+      "author": "Mike Wheatley",
+      "contentId": "9857f012a9cb"
+    },
+    {
+      "id": "3d4ec5ca5d69",
+      "title": "Trump signs the DEATH BETS Act, outlawing prediction markets on war, terrorism and people dying",
+      "link": "https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying/",
+      "description": "U.S. President Donald Trump today put his signature on a bipartisan bill that outlaws prediction markets from accepting wagers on outcomes relating to war, terrorism, assassinations, U.S. military activities or anyone’s death. The DEATH BETS Act, an acronym for the Discouraging Exploitative Assassin",
+      "thumbnail": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-31-08-56-03.png",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-31T01:57:20.000Z",
       "categories": [
         "tech"
       ],
-      "publishedAt": "2026-12-24T02:08:20.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/U0vZGrnEKIo/hq720.jpg",
-      "videoId": "U0vZGrnEKIo",
-      "views": 617194,
-      "video": true
+      "author": "Mike Wheatley",
+      "contentId": "3d4ec5ca5d69"
     },
     {
-      "title": "The models are losing their minds",
-      "link": "https://www.youtube.com/watch?v=BO2xMRIo_CQ",
-      "source": "TechLinked",
-      "category": "tech",
+      "id": "b8248b618db0",
+      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "description": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
+      "source": "BBC Technology",
+      "publishedAt": "2026-12-31T01:52:39.000Z",
       "categories": [
+        "cybersecurity",
         "tech"
       ],
-      "publishedAt": "2026-12-22T00:08:29.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/BO2xMRIo_CQ/hq720.jpg",
-      "videoId": "BO2xMRIo_CQ",
-      "views": 469525,
-      "video": true
+      "author": null,
+      "contentId": "b8248b618db0"
     },
     {
-      "title": "Sign In or Die",
-      "link": "https://www.youtube.com/watch?v=PijivuxggzU",
-      "source": "TechLinked",
-      "category": "tech",
+      "id": "717001f836da",
+      "title": "Snap will pay $350M+, make app changes to settle child safety investigation",
+      "link": "https://siliconangle.com/2026/12/30/snap-will-pay-350m-make-app-changes-to-settle-child-safety-investigation/",
+      "description": "Snap Inc. will pay at least $350 million and improve Snapchat’s user protections to end a child safety investigation into the app. The agreement, which was announced today, comes about two months after the company settled a child safety lawsuit brought by two users. The investigation into Snapchat w",
+      "thumbnail": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Snapchat.png",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-31T01:36:25.000Z",
       "categories": [
+        "tech",
+        "mobile"
+      ],
+      "author": "Maria Deutscher",
+      "contentId": "717001f836da"
+    },
+    {
+      "id": "9fcadfbba58d",
+      "title": "Computer, Please",
+      "link": "https://computerplease.dev/",
+      "description": "124 points · 38 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T01:19:32.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "handfuloflight",
+      "contentId": "9fcadfbba58d"
+    },
+    {
+      "id": "771d88f4ff6f",
+      "title": "Russia reportedly threatened to target Starlink satellites over drone strikes",
+      "link": "https://siliconangle.com/2026/12/30/russia-reportedly-threatened-to-target-starlink-satellites-over-drone-strikes/",
+      "description": "Senior Kremlin officials privately warned Space Exploration Technologies Corp. Chief Executive Elon Musk that they could target his Starlink satellites if he continued allowing Ukraine to use the service to support drone strikes against Russian troops, the Wall Street Journal reported this week. Mos",
+      "thumbnail": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-31-08-16-30.png",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-31T01:17:44.000Z",
+      "categories": [
+        "science",
         "tech"
       ],
-      "publishedAt": "2026-12-19T01:29:38.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/PijivuxggzU/hq720.jpg",
-      "videoId": "PijivuxggzU",
-      "views": 459845,
-      "video": true
+      "author": "Mike Wheatley",
+      "contentId": "771d88f4ff6f"
     },
     {
-      "title": "Every big tech story of 2026 but I don't respect your time | Christmas Special",
-      "link": "https://www.youtube.com/watch?v=TQv-VaBpuqk",
-      "source": "TechLinked",
-      "category": "tech",
+      "id": "f2293ae1b3c7",
+      "title": "The Baseus 20,000mAh 100W Power Bank With Dual USB-C Cables Drops to Just $33.29",
+      "link": "https://www.ign.com/articles/baseus-20000mah-100w-power-bank-deal-december-2026",
+      "description": "High capacity and high output at an affordable price.",
+      "thumbnail": "https://assets-prd.ignimgs.com/2026/12/30/baseuspowerbank20000-1798666744059.jpg",
+      "source": "IGN",
+      "publishedAt": "2026-12-31T01:15:00.000Z",
       "categories": [
-        "tech"
+        "gaming"
       ],
-      "publishedAt": "2026-12-26T00:09:41.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/TQv-VaBpuqk/hq720.jpg",
-      "videoId": "TQv-VaBpuqk",
-      "views": 328703,
-      "video": true
+      "author": "Eric Song",
+      "contentId": "f2293ae1b3c7"
     },
     {
-      "title": "How did this AI NAS Raise $1,340,000 on Kickstarter?",
-      "link": "https://www.youtube.com/watch?v=YYoHDQBxdXk",
-      "source": "Linus Tech Tips",
-      "category": "hardware",
+      "id": "30b54bd9c8ee",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "description": "364 points · 89 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T01:14:32.000Z",
       "categories": [
+        "ai",
+        "programming"
+      ],
+      "author": "devy",
+      "contentId": "30b54bd9c8ee"
+    },
+    {
+      "id": "a431e1a6dc88",
+      "title": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts",
+      "link": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/",
+      "description": "37signals today confirmed that someone accessed details from about 76,000 accounts across its products using an internal key the company mistakenly published in public code. Here are the details. more…",
+      "thumbnail": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/37signals.jpg?quality=82&strip=all&w=1600",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-31T01:04:52.000Z",
+      "categories": [
+        "cybersecurity",
         "hardware"
       ],
-      "publishedAt": "2026-12-30T17:00:20.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/YYoHDQBxdXk/hq720.jpg",
-      "videoId": "YYoHDQBxdXk",
-      "views": 319553,
-      "video": true
+      "author": "Marcus Mendes",
+      "contentId": "a431e1a6dc88"
     },
     {
-      "title": "Are we blocking chips or not?",
-      "link": "https://www.youtube.com/watch?v=zJ9SMUfj66A",
-      "source": "TechLinked",
-      "category": "tech",
+      "id": "e6a25d224b96",
+      "title": "244,000 stars, just 28 commits: GitHub’s 10 hottest projects of 2026 are all about AI agents",
+      "link": "https://thenewstack.io/github-stars-ai-agents/",
+      "description": "2026 was a momentous year for open source software, with the rise of AI agents fundamentally changing how software is The post 244,000 stars, just 28 commits: GitHub’s 10 hottest projects of 2026 are all about AI agents appeared first on The New Stack .",
+      "thumbnail": "https://cdn.thenewstack.io/media/2026/12/7d56bce8-depot-visual-rozmlqwaie4-unsplash-1024x614.jpg",
+      "source": "The New Stack",
+      "publishedAt": "2026-12-31T00:16:29.000Z",
       "categories": [
-        "tech"
+        "ai",
+        "programming",
+        "opensource"
       ],
-      "publishedAt": "2026-12-17T01:11:19.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/zJ9SMUfj66A/hq720.jpg",
-      "videoId": "zJ9SMUfj66A",
-      "views": 288012,
-      "video": true
+      "author": "Paul Sawers",
+      "contentId": "e6a25d224b96"
+    },
+    {
+      "id": "fc9d454d653b",
+      "title": "Doctor Doom Actor From Unreleased Fantastic Four Movie Calls for Its Release Following Avengers: Doomsday",
+      "link": "https://www.ign.com/articles/doctor-doom-actor-from-unreleased-fantastic-four-movie-calls-for-its-release-following-avengers-doomsday",
+      "description": "Joseph Culp, the first actor to bring Doctor Doom to life on the big screen, has called on Marvel to officially release the shelved Fantastic Four movie from Roger Corman now that Avengers: Doomsday has hit theaters.",
+      "thumbnail": "https://assets-prd.ignimgs.com/2026/12/30/90s-fantastic-four-1798672310829.jpg",
+      "source": "IGN",
+      "publishedAt": "2026-12-31T00:06:38.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Cade Onder",
+      "contentId": "fc9d454d653b"
     },
     {
       "id": "94e45b656f54",
@@ -556,9 +823,9 @@
     },
     {
       "id": "2518023afbab",
-      "title": "How to Install Anubis on SteamOS",
+      "title": "How to install Anubis on SteamOS",
       "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-      "description": "16 points · 5 comments",
+      "description": "79 points · 34 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-30T23:00:52.000Z",
@@ -616,20 +883,6 @@
       "contentId": "2cfac61e5097"
     },
     {
-      "id": "4b5698cbcecc",
-      "title": "A Forge for Fossil Repositories",
-      "link": "https://zeitforge.app/r/dmestas/quarry",
-      "description": "4 points · 0 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-30T22:50:20.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "generichuman",
-      "contentId": "4b5698cbcecc"
-    },
-    {
       "id": "17e4ad41f0b5",
       "title": "The Blood of Dawnwalker’s Timer Is Here To Stay, but It Could Look Very Different in Future Games",
       "link": "https://www.polygon.com/the-blood-of-dawnwalker-timer-mechnic-rebel-wolves-interview-goty-talks/",
@@ -647,7 +900,7 @@
       "id": "b3d738b4e099",
       "title": "NIST – Cryptographic Algorithm Transitions",
       "link": "https://csrc.nist.gov/projects/crypto-transitions",
-      "description": "89 points · 14 comments",
+      "description": "472 points · 309 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-30T22:47:32.000Z",
@@ -674,18 +927,33 @@
       "contentId": "22494c23da08"
     },
     {
-      "id": "23389019f2c5",
-      "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
-      "link": "https://arxiv.org/abs/2612.40127",
-      "description": "26 points · 3 comments",
+      "id": "8b9d9b013408",
+      "title": "Pirates of the Caribbean 6 Will Reportedly See Johnny Depp Return as Jack Sparrow in Smaller but 'Essential' Role",
+      "link": "https://www.ign.com/articles/pirates-of-the-caribbean-6-will-reportedly-see-johnny-depp-return-as-jack-sparrow-in-smaller-but-essential-role",
+      "description": "Having made his movie comeback in Ebenezer, Johnny Deep is reportedly in talks to star alongside Margot Robbie in Pirates of the Caribbean 6, but Jack Sparrow's role will be smaller than usual.",
+      "thumbnail": "https://assets1.ignimgs.com/2017/09/24/depp-1506294420009.jpeg",
+      "source": "IGN",
+      "publishedAt": "2026-12-30T22:47:06.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Cade Onder",
+      "contentId": "8b9d9b013408"
+    },
+    {
+      "id": "bdf720e9f5a3",
+      "title": "Running Windows NT on a PlayStation 2",
+      "link": "https://rgsilva.com/blog/ps2-nt/",
+      "description": "72 points · 49 comments",
       "thumbnail": null,
       "source": "Hacker News",
-      "publishedAt": "2026-12-30T22:34:47.000Z",
+      "publishedAt": "2026-12-30T22:37:27.000Z",
       "categories": [
+        "gaming",
         "programming"
       ],
-      "author": "stinger",
-      "contentId": "23389019f2c5"
+      "author": "zdw",
+      "contentId": "bdf720e9f5a3"
     },
     {
       "id": "3edaa08335e7",
@@ -704,25 +972,10 @@
       "contentId": "3edaa08335e7"
     },
     {
-      "id": "ca3d1452191e",
-      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-      "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-      "description": "93 points · 23 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-30T22:10:02.000Z",
-      "categories": [
-        "science",
-        "programming"
-      ],
-      "author": "ledoge",
-      "contentId": "ca3d1452191e"
-    },
-    {
       "id": "babbf24b7bcf",
       "title": "BBB(3, 3) > 10 ↑↑↑ 3",
       "link": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-      "description": "48 points · 8 comments",
+      "description": "146 points · 44 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-30T22:09:49.000Z",
@@ -803,35 +1056,6 @@
       ],
       "author": "Eric Song",
       "contentId": "1ebeb2bfcb21"
-    },
-    {
-      "id": "7cf1e042a0e8",
-      "title": "Cryptography's Main-Character-Syndrome Problem",
-      "link": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
-      "description": "81 points · 14 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-30T21:55:29.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "upofadown",
-      "contentId": "7cf1e042a0e8"
-    },
-    {
-      "id": "3d5b7500a50f",
-      "title": "AI is taking away my vacation",
-      "link": "https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation",
-      "description": "7 points · 0 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-30T21:55:23.000Z",
-      "categories": [
-        "ai",
-        "programming"
-      ],
-      "author": "surplus2889",
-      "contentId": "3d5b7500a50f"
     },
     {
       "id": "3631be1019ee",
@@ -1023,9 +1247,9 @@
     },
     {
       "id": "0b0c51291f08",
-      "title": "RSS is the best social media network/platform/protocol, here's why",
+      "title": "RSS is the modern web at a more sensible pace",
       "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-      "description": "255 points · 90 comments",
+      "description": "371 points · 149 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-30T20:12:23.000Z",
@@ -1055,7 +1279,7 @@
       "id": "c141d6cfdb6e",
       "title": "Terminal Graphics Kit",
       "link": "https://www.tgk.dev/",
-      "description": "72 points · 38 comments",
+      "description": "143 points · 78 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-30T19:51:05.000Z",
@@ -1110,20 +1334,6 @@
       "contentId": "7e0d7d89fa86"
     },
     {
-      "id": "7579feb52268",
-      "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
-      "link": "https://massr.net/maths/two-synthetic-rh/",
-      "description": "72 points · 49 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-30T19:38:51.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "Immediate-Paper",
-      "contentId": "7579feb52268"
-    },
-    {
       "id": "4ce2cb845c8f",
       "title": "Marvel's Ghost Rider Reboot Officially Casts Its Villain",
       "link": "https://www.polygon.com/marvels-ghost-rider-reboot-officialy-casts-its-villain/",
@@ -1136,20 +1346,6 @@
       ],
       "author": "Willa Rowe",
       "contentId": "4ce2cb845c8f"
-    },
-    {
-      "id": "a2c79f09049c",
-      "title": "Past Imperfect: The art of telling the full story",
-      "link": "https://yalereview.org/article/yiyun-li-past-imperfect",
-      "description": "33 points · 5 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-30T19:22:42.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "NaOH",
-      "contentId": "a2c79f09049c"
     },
     {
       "id": "495b3cf36960",
@@ -1180,34 +1376,6 @@
       "contentId": "5947510c79ad"
     },
     {
-      "id": "9845a7a80348",
-      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
-      "link": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
-      "description": "47 points · 24 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-30T19:16:35.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "jjeremycai",
-      "contentId": "9845a7a80348"
-    },
-    {
-      "id": "f3d75005970b",
-      "title": "My Dinner with Rasputin (1924)",
-      "link": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
-      "description": "45 points · 15 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-30T19:16:23.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "firefax",
-      "contentId": "f3d75005970b"
-    },
-    {
       "id": "e75e409540a6",
       "title": "Save $100 Off the Apple Watch Series 12 and Kickstart Your New Years Fitness Resolution",
       "link": "https://www.ign.com/articles/apple-watch-series-12-deal-new-years-resolution-2026",
@@ -1235,21 +1403,6 @@
       ],
       "author": "Alexandra Walker",
       "contentId": "8b187759e9aa"
-    },
-    {
-      "id": "e1754d2ca619",
-      "title": "Ask HN: Which Linux distros are your favs?",
-      "link": "https://news.ycombinator.com/item?id=51122670",
-      "description": "58 points · 111 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-30T19:03:14.000Z",
-      "categories": [
-        "opensource",
-        "programming"
-      ],
-      "author": "herokaizer",
-      "contentId": "e1754d2ca619"
     },
     {
       "id": "03452bf9ea22",
@@ -1295,6 +1448,20 @@
       ],
       "author": "Monica J White",
       "contentId": "6dff8df7b10a"
+    },
+    {
+      "id": "dfba3efbb9b9",
+      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+      "link": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+      "description": "80 points · 30 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T18:58:40.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "coloneltcb",
+      "contentId": "dfba3efbb9b9"
     },
     {
       "id": "bc499828f597",
@@ -1513,6 +1680,20 @@
       "contentId": "14f4ded11d3c"
     },
     {
+      "id": "fbb3bad57950",
+      "title": "Down the USB-C rabbit hole",
+      "link": "https://chuck.is/usb-c/",
+      "description": "379 points · 229 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T17:21:28.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "speckx",
+      "contentId": "fbb3bad57950"
+    },
+    {
       "id": "1da40fad4080",
       "title": "A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram changed the license.",
       "link": "https://thenewstack.io/telegram-tinyasr-apache-license/",
@@ -1590,6 +1771,20 @@
       "contentId": "d371e1f015dd"
     },
     {
+      "id": "b0b7249c7416",
+      "title": "Ladybird is now available for Windows",
+      "link": "https://ladybird.org/posts/windows-alpha/",
+      "description": "1051 points · 489 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T16:50:14.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "frabjoused",
+      "contentId": "b0b7249c7416"
+    },
+    {
       "id": "d07bf9262430",
       "title": "2026 Apple year in review",
       "link": "https://9to5mac.com/2026/12/30/happy-hour-623/",
@@ -1604,20 +1799,6 @@
       ],
       "author": "Chance Miller",
       "contentId": "d07bf9262430"
-    },
-    {
-      "id": "320b41e01d95",
-      "title": "YouTuber Travels to Real Key Lento and Meets GTA 6 NPCs While Touring Iconic Locations",
-      "link": "https://www.ign.com/articles/youtuber-travels-to-real-key-lento-meets-gta-6-npcs",
-      "description": "YouTuber The Scenic Gamer went to Key Largo in Florida, which is what GTA 6’s first chapter area, Key Lento, is based on. As well as visiting what looks like Jason’s stilted seafront house, the YouTuber saw the marina and the Rusty Anchor bar, which looks exactly the same as it does in-game.",
-      "thumbnail": "https://assets-prd.ignimgs.com/2026/12/30/j-house-1798649043956.png",
-      "source": "IGN",
-      "publishedAt": "2026-12-30T16:46:39.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Kirk McKeand",
-      "contentId": "320b41e01d95"
     },
     {
       "id": "7da3bf2cda7f",
@@ -1663,6 +1844,20 @@
       ],
       "author": "Matt Safford",
       "contentId": "97526d95efd4"
+    },
+    {
+      "id": "250f6ed88829",
+      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "link": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "description": "302 points · 140 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T16:38:42.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "Tomte",
+      "contentId": "250f6ed88829"
     },
     {
       "id": "a1e43c342345",
@@ -1750,20 +1945,6 @@
       ],
       "author": "Brandon Hill",
       "contentId": "08b2d1ec4f2e"
-    },
-    {
-      "id": "6405f73b16a9",
-      "title": "Today’s Top Deals: SCUF Envision Pro v2 Controller, Samsung 27\" 5K Dual Mode Gaming Monitor, and 50% Off Hardcover Books",
-      "link": "https://www.ign.com/articles/best-deals-for-december-30-2026",
-      "description": "Take advantage of these year-end savings before they’re gone.",
-      "thumbnail": "https://assets-prd.ignimgs.com/2026/12/30/untitled-design-23-1798645624491.png",
-      "source": "IGN",
-      "publishedAt": "2026-12-30T16:00:00.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Danielle Abraham",
-      "contentId": "6405f73b16a9"
     },
     {
       "id": "ca3ad27f1995",
@@ -2029,20 +2210,6 @@
       ],
       "author": "Ryan Donovan",
       "contentId": "049205a965d4"
-    },
-    {
-      "id": "e706260b5dc9",
-      "title": "Resident Evil Has Ruled Horror Gaming for 30 Years by Always Being Ahead of the Curve",
-      "link": "https://www.ign.com/articles/resident-evil-has-ruled-horror-gaming-for-30-years-by-always-being-ahead-of-the-curve",
-      "description": "Resident Evil has been the king of horror gaming, console generation after console generation, by always staying ahead of what gamers would crave from horror.",
-      "thumbnail": "https://assets-prd.ignimgs.com/2026/12/17/re-4-leon-1797519202490.jpg",
-      "source": "IGN",
-      "publishedAt": "2026-12-30T15:00:00.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Matt Purslow",
-      "contentId": "e706260b5dc9"
     },
     {
       "id": "1dd445fa8b7c",
@@ -2569,21 +2736,6 @@
       "contentId": "f2b3d8e3501d"
     },
     {
-      "id": "3569eadd151d",
-      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
-      "link": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
-      "description": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
-      "thumbnail": "https://media.wired.com/photos/6b2ab503b2b59eb4429987ae/master/pass/Trump-UAP-Roundup-Science.jpg",
-      "source": "Wired",
-      "publishedAt": "2026-12-30T11:30:00.000Z",
-      "categories": [
-        "tech",
-        "science"
-      ],
-      "author": "Nathaniel Janowitz",
-      "contentId": "3569eadd151d"
-    },
-    {
       "id": "8a1313597e85",
       "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
       "link": "https://www.wired.com/story/best-pet-hair-vacuums/",
@@ -2597,6 +2749,21 @@
       ],
       "author": "Molly Higgins",
       "contentId": "8a1313597e85"
+    },
+    {
+      "id": "3569eadd151d",
+      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
+      "link": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
+      "description": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
+      "thumbnail": "https://media.wired.com/photos/6b2ab503b2b59eb4429987ae/master/pass/Trump-UAP-Roundup-Science.jpg",
+      "source": "Wired",
+      "publishedAt": "2026-12-30T11:30:00.000Z",
+      "categories": [
+        "tech",
+        "science"
+      ],
+      "author": "Nathaniel Janowitz",
+      "contentId": "3569eadd151d"
     },
     {
       "id": "308169f4c25b",
@@ -3200,21 +3367,6 @@
       "contentId": "a1ef2229990f"
     },
     {
-      "id": "b0262e27c222",
-      "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
-      "link": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
-      "description": "He also described the company's previous AI work as a \"s**t show.\"",
-      "thumbnail": "https://www.engadget.com/img/gallery/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/l-intro-1798584488.jpg",
-      "source": "Engadget",
-      "publishedAt": "2026-12-29T22:49:58.000Z",
-      "categories": [
-        "ai",
-        "tech"
-      ],
-      "author": "staff@engadget.com (Karissa Bell)",
-      "contentId": "b0262e27c222"
-    },
-    {
       "id": "f8c877cc7fa4",
       "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
@@ -3245,22 +3397,6 @@
       "contentId": "5a96c9fb766c"
     },
     {
-      "id": "4314b8dadd6f",
-      "title": "26-year-old GNU C Library bug can give local users root on most major Linux distributions",
-      "link": "https://siliconangle.com/2026/12/29/26-year-old-gnu-c-library-bug-can-give-local-users-root-on-most-major-linux-distributions/",
-      "description": "Researchers at vulnerability patching startup Wakefield today published details of a 26-year-old bug in the GNU C Library that can give a local user root access on most major Linux distributions through standard “set user identification” programs such as su. Tracked as CVE-2026-136270, the bug was p",
-      "thumbnail": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/glibclinuxbug.png",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-12-29T22:28:07.000Z",
-      "categories": [
-        "startups",
-        "cybersecurity",
-        "opensource"
-      ],
-      "author": "Duncan Riley",
-      "contentId": "4314b8dadd6f"
-    },
-    {
       "id": "93174e17c77f",
       "title": "Anthropic Disables System-Scanning Software on Claude Apps",
       "link": "https://www.cnet.com/tech/services-and-software/anthropic-disables-system-scanning-software-on-claude-apps/",
@@ -3277,21 +3413,6 @@
       "contentId": "93174e17c77f"
     },
     {
-      "id": "4641534f2683",
-      "title": "WhatsApp testing easier way to find recent photos, videos and links on iPhone",
-      "link": "https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone/",
-      "description": "Select users on WhatsApp’s TestFlight beta can now access a new hub that centralizes recently received photos, videos, and links across all of their conversations. Here are the details. more…",
-      "thumbnail": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-03.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-29T21:16:50.000Z",
-      "categories": [
-        "hardware",
-        "mobile"
-      ],
-      "author": "Marcus Mendes",
-      "contentId": "4641534f2683"
-    },
-    {
       "id": "563251f0e3fa",
       "title": "NASA Awards Program Analysis, Support Services Contract",
       "link": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
@@ -3304,21 +3425,6 @@
       ],
       "author": "Lauren E. Low",
       "contentId": "563251f0e3fa"
-    },
-    {
-      "id": "a0bfd5e216f3",
-      "title": "Israel, China reportedly doubling down on military robots",
-      "link": "https://siliconangle.com/2026/12/29/israel-china-reportedly-doubling-down-on-military-robots/",
-      "description": "Two recent reports have shed new light on efforts by Israel and China to procure military robots. Israeli tech publication CTech reported late Monday that the country’s military is setting up a dedicated robots branch. The group will oversee an effort to speed up the pace at which autonomous systems",
-      "thumbnail": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/unsplash-2.jpg",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-12-29T21:03:30.000Z",
-      "categories": [
-        "tech",
-        "ai"
-      ],
-      "author": "Maria Deutscher",
-      "contentId": "a0bfd5e216f3"
     },
     {
       "id": "24c4af7aadfd",
@@ -3455,109 +3561,6 @@
       ],
       "author": "Frederic Lardinois",
       "contentId": "8cf716d00a51"
-    },
-    {
-      "id": "495c66001270",
-      "title": "Meeting the Moment: A Better Internet, Not a Smaller One",
-      "link": "https://www.eff.org/deeplinks/2026/12/meeting-moment-better-internet-not-smaller-one",
-      "description": "This year, an unprecedented wave of proposals threatened to make the internet smaller, more surveilled, and less free. EFF fought back. The internet is where we learn, organize, and build community. Yet, across the world, lawmakers and corporations have pushed to wall off the open web in the name of",
-      "thumbnail": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_free_speech.jpg",
-      "source": "EFF Updates",
-      "publishedAt": "2026-12-29T17:27:16.000Z",
-      "categories": [
-        "privacy"
-      ],
-      "author": "Rindala Alajaji",
-      "contentId": "495c66001270"
-    },
-    {
-      "id": "aafcdfcb8a4b",
-      "title": "Meeting the Moment: How EFF Defended The Right To Speak Out Online",
-      "link": "https://www.eff.org/deeplinks/2026/12/meeting-moment-how-eff-defended-right-speak-out-online",
-      "description": "This year, we saw unprecedented attacks on our rights to speak out. EFF fought back to protect all internet users’ free speech, including cases where people were targeted for criticizing the government, documenting immigration enforcement in the U.S., and speaking truth to power anonymously. This ba",
-      "thumbnail": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_transparency.jpg",
-      "source": "EFF Updates",
-      "publishedAt": "2026-12-29T17:26:53.000Z",
-      "categories": [
-        "privacy"
-      ],
-      "author": "Aaron Mackey",
-      "contentId": "aafcdfcb8a4b"
-    },
-    {
-      "id": "e0c9be6c4d94",
-      "title": "OpenCode 2.7 changes what AI agents can do even when shell access is blocked",
-      "link": "https://thenewstack.io/opencode-code-mode-api/",
-      "description": "Anomaly is the company behind an open source AI coding agent called OpenCode, which introduced on Tuesday, a new permission The post OpenCode 2.7 changes what AI agents can do even when shell access is blocked appeared first on The New Stack .",
-      "thumbnail": "https://cdn.thenewstack.io/media/2026/12/19c33d22-milhad-67peepejqic-unsplash-1024x724.jpg",
-      "source": "The New Stack",
-      "publishedAt": "2026-12-29T17:26:10.000Z",
-      "categories": [
-        "ai",
-        "programming",
-        "opensource"
-      ],
-      "author": "Amanda Caswell",
-      "contentId": "e0c9be6c4d94"
-    },
-    {
-      "id": "d194e34f33ae",
-      "title": "How to back up and recover your Windows PC for free: 9 built-in tools to try",
-      "link": "https://www.zdnet.com/tech/windows-pc-backup-recovery-tools-best-options/",
-      "description": "Regularly backing up your PC is always important. But how to navigate Windows’ confusing array of built-in options? Here’s my best advice.",
-      "thumbnail": "https://www.zdnet.com/wp-content/uploads/sites/3/Figure-Top-The-many-ways-to-back-up-and-recover-your-Windows-PC-and-which-ones-to-use.jpg",
-      "source": "ZDNet",
-      "publishedAt": "2026-12-29T17:19:05.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Lance Whitney",
-      "contentId": "d194e34f33ae"
-    },
-    {
-      "id": "1876f83fdf54",
-      "title": "Robbyant raises $890M to build a general-purpose robot ‘brain’",
-      "link": "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/",
-      "description": "Chinese embodied robotics artificial intelligence company Shanghai Ant Robby Technology Co. Ltd., best known as Robbyant, late Monday announced it has raised 6 million yuan, aabout $890 million, to develop more intelligent robot “brains.” According to the announcement, the Series A funding round att",
-      "thumbnail": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/robbyant-r2.png",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-12-29T17:15:06.000Z",
-      "categories": [
-        "ai",
-        "hardware",
-        "startups"
-      ],
-      "author": "Kyt Dotson",
-      "contentId": "1876f83fdf54"
-    },
-    {
-      "id": "739dd3f2351d",
-      "title": "Wyoming declares state of emergency after flood of cyberattacks",
-      "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-      "description": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
-      "thumbnail": "https://www.bleepstatic.com/content/hl-images/2026/12/29/wyoming.jpg",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-29T16:32:43.000Z",
-      "categories": [
-        "cybersecurity"
-      ],
-      "author": "Bill Toulas",
-      "contentId": "739dd3f2351d"
-    },
-    {
-      "id": "18d9a8ac89f1",
-      "title": "Claude Opus 5.6 vs. Fable 5.2: Anthropic says Opus is the better coder now, so we tested it",
-      "link": "https://thenewstack.io/claude-opus-vs-fable/",
-      "description": "Last month, I tested Anthropic’s Claude Fable 5.2 against Claude Opus 5.5. They got nearly the same scores, even though The post Claude Opus 5.6 vs. Fable 5.2: Anthropic says Opus is the better coder now, so we tested it appeared first on The New Stack .",
-      "thumbnail": "https://cdn.thenewstack.io/media/2026/12/7ebb29ba-anthropic-claude-wide-shot-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg",
-      "source": "The New Stack",
-      "publishedAt": "2026-12-29T16:30:00.000Z",
-      "categories": [
-        "ai",
-        "programming"
-      ],
-      "author": "Jessica Wachtel",
-      "contentId": "18d9a8ac89f1"
     }
   ],
   "github": [
@@ -3565,96 +3568,96 @@
       "name": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 32587,
-      "starsToday": 2631,
+      "stars": 33204,
+      "starsToday": 2574,
       "url": "https://github.com/cursor/plugins"
     },
     {
       "name": "0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
-      "stars": 14729,
-      "starsToday": 2252,
+      "stars": 15114,
+      "starsToday": 2326,
       "url": "https://github.com/0x0funky/agent-sprite-forge"
     },
     {
       "name": "mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 362345,
-      "starsToday": 1703,
+      "stars": 362735,
+      "starsToday": 1689,
       "url": "https://github.com/mattpocock/skills"
     },
     {
       "name": "OpenBMB/VoxCPM",
       "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
       "language": "Python",
-      "stars": 46667,
-      "starsToday": 487,
+      "stars": 46918,
+      "starsToday": 495,
       "url": "https://github.com/OpenBMB/VoxCPM"
     },
     {
       "name": "pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
-      "stars": 133967,
-      "starsToday": 1077,
+      "stars": 134249,
+      "starsToday": 1065,
       "url": "https://github.com/pbakaus/impeccable"
     },
     {
       "name": "BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 32029,
-      "starsToday": 2028,
+      "stars": 32439,
+      "starsToday": 2052,
       "url": "https://github.com/BitterSecurity/Decepticon"
     },
     {
       "name": "infiniflow/ragflow",
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "language": "Go",
-      "stars": 97191,
-      "starsToday": 626,
+      "stars": 97350,
+      "starsToday": 635,
       "url": "https://github.com/infiniflow/ragflow"
     },
     {
       "name": "thisnick/agent-wechat",
       "description": "Paused. Updates: thisnick.me/updates",
       "language": "HTML",
-      "stars": 5772,
-      "starsToday": 978,
+      "stars": 5811,
+      "starsToday": 1024,
       "url": "https://github.com/thisnick/agent-wechat"
     },
     {
       "name": "coreyhaines31/marketingskills",
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
-      "stars": 69903,
-      "starsToday": 409,
+      "stars": 70124,
+      "starsToday": 313,
       "url": "https://github.com/coreyhaines31/marketingskills"
     },
     {
       "name": "opendatalab/MinerU",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
-      "stars": 89682,
-      "starsToday": 487,
+      "stars": 89990,
+      "starsToday": 403,
       "url": "https://github.com/opendatalab/MinerU"
     },
     {
       "name": "firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "stars": 226358,
-      "starsToday": 504,
+      "stars": 226654,
+      "starsToday": 515,
       "url": "https://github.com/firecrawl/firecrawl"
     },
     {
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 346095,
-      "starsToday": 580,
+      "stars": 346284,
+      "starsToday": 541,
       "url": "https://github.com/obra/superpowers"
     }
   ],
