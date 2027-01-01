@@ -1,6 +1,21 @@
 {
-  "generatedAt": "2026-12-31T23:38:10.574Z",
+  "generatedAt": "2027-01-01T06:57:45.651Z",
   "articles": [
+    {
+      "title": "Why GTA 6 is a Bigger Deal Than You Think",
+      "link": "https://www.youtube.com/watch?v=NrF4mkTmuTU",
+      "source": "Mrwhosetheboss",
+      "category": "mobile",
+      "categories": [
+        "mobile"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "1mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/NrF4mkTmuTU/hq720.jpg",
+      "videoId": "NrF4mkTmuTU",
+      "views": 15000000,
+      "video": true
+    },
     {
       "title": "Why the Internet is Dying.",
       "link": "https://www.youtube.com/watch?v=QGIY1frbVik",
@@ -9,11 +24,11 @@
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-10T11:22:37.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "3w ago",
       "thumbnail": "https://i.ytimg.com/vi/QGIY1frbVik/hq720.jpg",
       "videoId": "QGIY1frbVik",
-      "views": 11791398,
+      "views": 11000000,
       "video": true
     },
     {
@@ -24,11 +39,26 @@
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-06T20:48:09.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "3w ago",
       "thumbnail": "https://i.ytimg.com/vi/m4sSThxGQL4/hq720.jpg",
       "videoId": "m4sSThxGQL4",
-      "views": 9541324,
+      "views": 9500000,
+      "video": true
+    },
+    {
+      "title": "The iPhone Duo’s Bizarre Comeback",
+      "link": "https://www.youtube.com/watch?v=SyLzrF7LeUY",
+      "source": "Mrwhosetheboss",
+      "category": "mobile",
+      "categories": [
+        "mobile"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "1mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/SyLzrF7LeUY/hq720.jpg",
+      "videoId": "SyLzrF7LeUY",
+      "views": 7200000,
       "video": true
     },
     {
@@ -39,11 +69,11 @@
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-19T02:11:29.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "13d ago",
       "thumbnail": "https://i.ytimg.com/vi/565uU9YEP18/hq720.jpg",
       "videoId": "565uU9YEP18",
-      "views": 6708607,
+      "views": 6700000,
       "video": true
     },
     {
@@ -54,11 +84,26 @@
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-30T11:42:33.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "1d ago",
       "thumbnail": "https://i.ytimg.com/vi/teAo0VKibww/hq720.jpg",
       "videoId": "teAo0VKibww",
-      "views": 5354390,
+      "views": 5700000,
+      "video": true
+    },
+    {
+      "title": "Welcome to MKBHQ! The Ultimate Video Studio Tour",
+      "link": "https://www.youtube.com/watch?v=ZvqYNSnsIDY",
+      "source": "Marques Brownlee",
+      "category": "mobile",
+      "categories": [
+        "mobile"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "1mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/ZvqYNSnsIDY/hq720.jpg",
+      "videoId": "ZvqYNSnsIDY",
+      "views": 5600000,
       "video": true
     },
     {
@@ -69,11 +114,11 @@
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-16T22:47:30.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "2w ago",
       "thumbnail": "https://i.ytimg.com/vi/FKPw0JcmFrE/hq720.jpg",
       "videoId": "FKPw0JcmFrE",
-      "views": 5307784,
+      "views": 5300000,
       "video": true
     },
     {
@@ -84,11 +129,26 @@
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-04T11:12:01.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "3w ago",
       "thumbnail": "https://i.ytimg.com/vi/qzK2hSTWCZU/hq720.jpg",
       "videoId": "qzK2hSTWCZU",
-      "views": 4962172,
+      "views": 4900000,
+      "video": true
+    },
+    {
+      "title": "I've Been Keeping This A Secret",
+      "link": "https://www.youtube.com/watch?v=-Cd_JmKG1SM",
+      "source": "Marques Brownlee",
+      "category": "mobile",
+      "categories": [
+        "mobile"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "1mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/-Cd_JmKG1SM/hq720.jpg",
+      "videoId": "-Cd_JmKG1SM",
+      "views": 4600000,
       "video": true
     },
     {
@@ -99,11 +159,11 @@
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-23T21:05:39.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "8d ago",
       "thumbnail": "https://i.ytimg.com/vi/UuPoIBXOttw/hq720.jpg",
       "videoId": "UuPoIBXOttw",
-      "views": 4212014,
+      "views": 4200000,
       "video": true
     },
     {
@@ -114,41 +174,26 @@
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-23T11:13:38.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "8d ago",
       "thumbnail": "https://i.ytimg.com/vi/7OFVKTmT1pI/hq720.jpg",
       "videoId": "7OFVKTmT1pI",
-      "views": 2894253,
+      "views": 2900000,
       "video": true
     },
     {
-      "title": "Anthropic's best model now comes with a very long naughty list...",
+      "title": "Anthropic's new model is here... can it beat Gemini 4 and Astra?",
       "link": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
       "source": "Fireship",
       "category": "programming",
       "categories": [
         "programming"
       ],
-      "publishedAt": "2026-12-22T20:12:56.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "9d ago",
       "thumbnail": "https://i.ytimg.com/vi/aPqG5OIbiJo/hq720.jpg",
       "videoId": "aPqG5OIbiJo",
-      "views": 2832442,
-      "video": true
-    },
-    {
-      "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
-      "link": "https://www.youtube.com/watch?v=kQf7sUyjQ_o",
-      "source": "Fireship",
-      "category": "programming",
-      "categories": [
-        "programming"
-      ],
-      "publishedAt": "2026-12-14T17:44:23.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/kQf7sUyjQ_o/hq720.jpg",
-      "videoId": "kQf7sUyjQ_o",
-      "views": 2634063,
+      "views": 2800000,
       "video": true
     },
     {
@@ -159,11 +204,26 @@
       "categories": [
         "programming"
       ],
-      "publishedAt": "2026-12-18T17:06:49.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "13d ago",
       "thumbnail": "https://i.ytimg.com/vi/I0wufgGa6VI/hq720.jpg",
       "videoId": "I0wufgGa6VI",
-      "views": 2609600,
+      "views": 2600000,
+      "video": true
+    },
+    {
+      "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
+      "link": "https://www.youtube.com/watch?v=kQf7sUyjQ_o",
+      "source": "Fireship",
+      "category": "programming",
+      "categories": [
+        "programming"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "2w ago",
+      "thumbnail": "https://i.ytimg.com/vi/kQf7sUyjQ_o/hq720.jpg",
+      "videoId": "kQf7sUyjQ_o",
+      "views": 2600000,
       "video": true
     },
     {
@@ -174,26 +234,11 @@
       "categories": [
         "hardware"
       ],
-      "publishedAt": "2026-12-26T17:45:30.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "5d ago",
       "thumbnail": "https://i.ytimg.com/vi/AOaLcLb3pEw/hq720.jpg",
       "videoId": "AOaLcLb3pEw",
-      "views": 2486942,
-      "video": true
-    },
-    {
-      "title": "10Gbps!",
-      "link": "https://www.youtube.com/watch?v=E-LHnS-93Do",
-      "source": "Marques Brownlee",
-      "category": "mobile",
-      "categories": [
-        "mobile"
-      ],
-      "publishedAt": "2026-12-09T19:40:07.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/E-LHnS-93Do/hq720.jpg",
-      "videoId": "E-LHnS-93Do",
-      "views": 2482291,
+      "views": 2400000,
       "video": true
     },
     {
@@ -204,11 +249,11 @@
       "categories": [
         "programming"
       ],
-      "publishedAt": "2026-12-21T20:12:46.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "10d ago",
       "thumbnail": "https://i.ytimg.com/vi/04MpTEsSTHE/hq720.jpg",
       "videoId": "04MpTEsSTHE",
-      "views": 2062856,
+      "views": 2000000,
       "video": true
     },
     {
@@ -219,11 +264,11 @@
       "categories": [
         "programming"
       ],
-      "publishedAt": "2026-12-16T21:15:00.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "2w ago",
       "thumbnail": "https://i.ytimg.com/vi/gDui2Yjezmo/hq720.jpg",
       "videoId": "gDui2Yjezmo",
-      "views": 1894239,
+      "views": 1800000,
       "video": true
     },
     {
@@ -234,41 +279,101 @@
       "categories": [
         "programming"
       ],
-      "publishedAt": "2026-12-11T18:08:20.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "2w ago",
       "thumbnail": "https://i.ytimg.com/vi/JQ9DVTD6fGw/hq720.jpg",
       "videoId": "JQ9DVTD6fGw",
-      "views": 1738937,
+      "views": 1700000,
       "video": true
     },
     {
-      "title": "Is Your Phone SPYING On You?",
-      "link": "https://www.youtube.com/watch?v=gz1WB2BJuXQ",
-      "source": "Mrwhosetheboss",
-      "category": "mobile",
+      "title": "The NEW MacBook Pro - First Impressions",
+      "link": "https://www.youtube.com/watch?v=gHZ7JYPOd1M",
+      "source": "Dave2D",
+      "category": "hardware",
       "categories": [
-        "mobile"
+        "hardware"
       ],
-      "publishedAt": "2026-12-09T11:26:51.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/gz1WB2BJuXQ/hq720.jpg",
-      "videoId": "gz1WB2BJuXQ",
-      "views": 1589519,
+      "publishedAt": null,
+      "publishedLabel": "2mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/gHZ7JYPOd1M/hq720.jpg",
+      "videoId": "gHZ7JYPOd1M",
+      "views": 1500000,
       "video": true
     },
     {
-      "title": "Santa IS Real",
-      "link": "https://www.youtube.com/watch?v=_9Jn2j6tcO0",
-      "source": "Marques Brownlee",
-      "category": "mobile",
+      "title": "Volkswagen is in Serious Crisis",
+      "link": "https://www.youtube.com/watch?v=HogW-SBsYE4",
+      "source": "ColdFusion",
+      "category": "tech",
       "categories": [
-        "mobile"
+        "tech"
       ],
-      "publishedAt": "2026-12-21T22:27:23.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/_9Jn2j6tcO0/hq720.jpg",
-      "videoId": "_9Jn2j6tcO0",
-      "views": 1437362,
+      "publishedAt": null,
+      "publishedLabel": "1mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/HogW-SBsYE4/hq720.jpg",
+      "videoId": "HogW-SBsYE4",
+      "views": 1500000,
+      "video": true
+    },
+    {
+      "title": "The Laptop for 71% of People",
+      "link": "https://www.youtube.com/watch?v=ZedAs9P7yE8",
+      "source": "Dave2D",
+      "category": "hardware",
+      "categories": [
+        "hardware"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "2mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/ZedAs9P7yE8/hq720.jpg",
+      "videoId": "ZedAs9P7yE8",
+      "views": 1400000,
+      "video": true
+    },
+    {
+      "title": "Why Xbox is Dying",
+      "link": "https://www.youtube.com/watch?v=qV-JDd4V41k",
+      "source": "ColdFusion",
+      "category": "tech",
+      "categories": [
+        "tech"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "1mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/qV-JDd4V41k/hq720.jpg",
+      "videoId": "qV-JDd4V41k",
+      "views": 1400000,
+      "video": true
+    },
+    {
+      "title": "iPhone 18 Pro Max Review - Apple's Hyping The Wrong Thing",
+      "link": "https://www.youtube.com/watch?v=eHYaESEzFHc",
+      "source": "Dave2D",
+      "category": "hardware",
+      "categories": [
+        "hardware"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "3mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/eHYaESEzFHc/hq720.jpg",
+      "videoId": "eHYaESEzFHc",
+      "views": 1300000,
+      "video": true
+    },
+    {
+      "title": "2026 Mac Mini - CRAZY FAST! (M5 Pro / M5 Ultra)",
+      "link": "https://www.youtube.com/watch?v=dDVsNmiSzwQ",
+      "source": "Dave2D",
+      "category": "hardware",
+      "categories": [
+        "hardware"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "3mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/dDVsNmiSzwQ/hq720.jpg",
+      "videoId": "dDVsNmiSzwQ",
+      "views": 1200000,
       "video": true
     },
     {
@@ -279,11 +384,56 @@
       "categories": [
         "hardware"
       ],
-      "publishedAt": "2026-12-29T17:06:33.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "2d ago",
       "thumbnail": "https://i.ytimg.com/vi/zjON__Yeak0/hq720.jpg",
       "videoId": "zjON__Yeak0",
-      "views": 1101972,
+      "views": 1100000,
+      "video": true
+    },
+    {
+      "title": "iPhone Duo Review - \"Apple Knows Best\"",
+      "link": "https://www.youtube.com/watch?v=1vj_AHonNdA",
+      "source": "Dave2D",
+      "category": "hardware",
+      "categories": [
+        "hardware"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "2mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/1vj_AHonNdA/hq720.jpg",
+      "videoId": "1vj_AHonNdA",
+      "views": 1100000,
+      "video": true
+    },
+    {
+      "title": "Something Strange is Going on With NVIDIA",
+      "link": "https://www.youtube.com/watch?v=UWvObtGg6Rk",
+      "source": "ColdFusion",
+      "category": "tech",
+      "categories": [
+        "tech"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "1mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/UWvObtGg6Rk/hq720.jpg",
+      "videoId": "UWvObtGg6Rk",
+      "views": 1100000,
+      "video": true
+    },
+    {
+      "title": "MacBook Pro OLED Review - Is Touch ACTUALLY Useful?",
+      "link": "https://www.youtube.com/watch?v=m8lhB9qFhYo",
+      "source": "Dave2D",
+      "category": "hardware",
+      "categories": [
+        "hardware"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "1mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/m8lhB9qFhYo/hq720.jpg",
+      "videoId": "m8lhB9qFhYo",
+      "views": 944000,
       "video": true
     },
     {
@@ -294,162 +444,481 @@
       "categories": [
         "tech"
       ],
-      "publishedAt": "2026-12-16T16:16:22.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "2w ago",
       "thumbnail": "https://i.ytimg.com/vi/x30_deipx-w/hq720.jpg",
       "videoId": "x30_deipx-w",
-      "views": 802186,
+      "views": 803000,
       "video": true
     },
     {
-      "title": "Inside the $6.3 Billion Heist That Shook Crypto",
-      "link": "https://www.youtube.com/watch?v=31-bhwAcNe0",
-      "source": "ColdFusion",
-      "category": "tech",
+      "id": "83aeed23ff1b",
+      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+      "link": "https://henrygetz.github.io/PhotoBomb3D/",
+      "description": "",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2027-01-01T06:00:27.000Z",
+      "categories": [
+        "ai",
+        "cybersecurity",
+        "programming"
+      ],
+      "author": "photofold3d",
+      "contentId": "83aeed23ff1b"
+    },
+    {
+      "id": "3dfbb4f144f5",
+      "title": "Peacock Promo Codes: 40% Off January 2027",
+      "link": "https://www.wired.com/story/peacock-promo-code/",
+      "description": "Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED.",
+      "thumbnail": "https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg",
+      "source": "Wired",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
       "categories": [
         "tech"
       ],
-      "publishedAt": "2026-12-23T20:24:38.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/31-bhwAcNe0/hq720.jpg",
-      "videoId": "31-bhwAcNe0",
-      "views": 725232,
-      "video": true
+      "author": "Molly Higgins",
+      "contentId": "3dfbb4f144f5"
     },
     {
-      "title": "We all saw this coming",
-      "link": "https://www.youtube.com/watch?v=U0vZGrnEKIo",
-      "source": "TechLinked",
-      "category": "tech",
+      "id": "5104bc0794ab",
+      "title": "Google Workspace Promo Codes: 14% Off for January 2027",
+      "link": "https://www.wired.com/story/google-workspace-promo-code/",
+      "description": "Boost your productivity and save with exclusive Google Workspace coupons from WIRED. Get up to 14% off plans for three months, including Starter, Standard, and Plus tiers.",
+      "thumbnail": "https://media.wired.com/photos/67b63b967f8fc45af4896200/master/pass/WIRED-Coupons-R2_7.png",
+      "source": "Wired",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
       "categories": [
         "tech"
       ],
-      "publishedAt": "2026-12-24T02:08:20.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/U0vZGrnEKIo/hq720.jpg",
-      "videoId": "U0vZGrnEKIo",
-      "views": 620554,
-      "video": true
+      "author": "Luke Larsen",
+      "contentId": "5104bc0794ab"
     },
     {
-      "title": "How did this AI NAS Raise $1,340,000 on Kickstarter?",
-      "link": "https://www.youtube.com/watch?v=YYoHDQBxdXk",
-      "source": "Linus Tech Tips",
-      "category": "hardware",
-      "categories": [
-        "hardware"
-      ],
-      "publishedAt": "2026-12-30T17:00:20.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/YYoHDQBxdXk/hq720.jpg",
-      "videoId": "YYoHDQBxdXk",
-      "views": 563735,
-      "video": true
-    },
-    {
-      "title": "The models are losing their minds",
-      "link": "https://www.youtube.com/watch?v=BO2xMRIo_CQ",
-      "source": "TechLinked",
-      "category": "tech",
+      "id": "a719a956ac24",
+      "title": "Paramount+ Coupon Codes and Deals for January 2027",
+      "link": "https://www.wired.com/story/paramount-plus-coupon-code/",
+      "description": "Save on streaming with the latest Paramount+ promo codes and deals, including 50% off subscriptions, free trials, and more.",
+      "thumbnail": "https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png",
+      "source": "Wired",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
       "categories": [
         "tech"
       ],
-      "publishedAt": "2026-12-22T00:08:29.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/BO2xMRIo_CQ/hq720.jpg",
-      "videoId": "BO2xMRIo_CQ",
-      "views": 471145,
-      "video": true
+      "author": "Molly Higgins",
+      "contentId": "a719a956ac24"
     },
     {
-      "title": "Your GPU Has Secret Cores",
-      "link": "https://www.youtube.com/watch?v=6kRqlStNnzg",
-      "source": "TechLinked",
-      "category": "tech",
+      "id": "56752307a5a2",
+      "title": "B&H Photo Promo Codes and Deals This January 2027",
+      "link": "https://www.wired.com/story/bh-photo-coupon/",
+      "description": "Enjoy top deals on cameras, computers, and tech essentials at B&H Photo.",
+      "thumbnail": "https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg",
+      "source": "Wired",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
       "categories": [
         "tech"
       ],
-      "publishedAt": "2026-12-31T02:29:02.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/6kRqlStNnzg/hq720.jpg",
-      "videoId": "6kRqlStNnzg",
-      "views": 360587,
-      "video": true
+      "author": "Gear Team",
+      "contentId": "56752307a5a2"
     },
     {
-      "title": "Ep. 37 - Every PC in Linus' House!",
-      "link": "https://www.youtube.com/watch?v=QJvPhMG81dA",
-      "source": "Linus Tech Tips",
-      "category": "hardware",
-      "categories": [
-        "hardware"
-      ],
-      "publishedAt": "2026-12-31T18:43:15.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/QJvPhMG81dA/hq720.jpg",
-      "videoId": "QJvPhMG81dA",
-      "views": 348348,
-      "video": true
-    },
-    {
-      "title": "Every big tech story of 2026 but I don't respect your time | Christmas Special",
-      "link": "https://www.youtube.com/watch?v=TQv-VaBpuqk",
-      "source": "TechLinked",
-      "category": "tech",
+      "id": "a7391b06f0ea",
+      "title": "Chewy Promo Codes: 50% Off January 2027",
+      "link": "https://www.wired.com/story/chewy-promo-code/",
+      "description": "Explore Chewy coupon codes for $30 off, $20 off your first order of $49, 50% off pet food, and more January 2027 discounts.",
+      "thumbnail": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg",
+      "source": "Wired",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
       "categories": [
         "tech"
       ],
-      "publishedAt": "2026-12-26T00:09:41.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/TQv-VaBpuqk/hq720.jpg",
-      "videoId": "TQv-VaBpuqk",
-      "views": 334278,
-      "video": true
+      "author": "Molly Higgins",
+      "contentId": "a7391b06f0ea"
     },
     {
-      "title": "11 Times Humanity Won in 2026",
-      "link": "https://www.youtube.com/watch?v=vsZs9ONwcJE",
-      "source": "ColdFusion",
-      "category": "tech",
+      "id": "358a26fe113f",
+      "title": "Dell Coupon Codes: 20% Off for January 2027",
+      "link": "https://www.wired.com/story/dell-coupon-code/",
+      "description": "Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.",
+      "thumbnail": "https://media.wired.com/photos/66ea076e571d60947a48460b/master/pass/WIRED-Coupons-16.jpg",
+      "source": "Wired",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "categories": [
+        "programming",
+        "tech"
+      ],
+      "author": "Luke Larsen",
+      "contentId": "358a26fe113f"
+    },
+    {
+      "id": "a31c5a2f13ad",
+      "title": "50% Off DoorDash Promo Code | January 2027",
+      "link": "https://www.wired.com/story/doordash-promo-code/",
+      "description": "Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.",
+      "thumbnail": "https://media.wired.com/photos/66ea0770c0b39dc87b71207a/master/pass/WIRED-Coupons-10.jpg",
+      "source": "Wired",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "categories": [
+        "programming",
+        "tech"
+      ],
+      "author": "Molly Higgins",
+      "contentId": "a31c5a2f13ad"
+    },
+    {
+      "id": "a06fb1564f92",
+      "title": "Top Home Depot Promo Codes: 30% Off in January 2027",
+      "link": "https://www.wired.com/story/home-depot-promo-code/",
+      "description": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this January.",
+      "thumbnail": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
+      "source": "Wired",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
       "categories": [
         "tech"
       ],
-      "publishedAt": "2026-12-31T14:49:39.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/vsZs9ONwcJE/hq720.jpg",
-      "videoId": "vsZs9ONwcJE",
-      "views": 119706,
-      "video": true
+      "author": "Molly Higgins",
+      "contentId": "a06fb1564f92"
     },
     {
-      "title": "The Most Rugged Laptop!",
-      "link": "https://www.youtube.com/watch?v=4Q296SM0yss",
-      "source": "Linus Tech Tips",
-      "category": "hardware",
+      "id": "fa7bd899cbd5",
+      "title": "TurboTax Full Service Coupons This January 2027",
+      "link": "https://www.wired.com/story/turbotax-coupon/",
+      "description": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
+      "thumbnail": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
+      "source": "Wired",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
       "categories": [
-        "hardware"
+        "tech"
       ],
-      "publishedAt": "2026-12-29T17:57:46.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/4Q296SM0yss/hq720.jpg",
-      "videoId": "4Q296SM0yss",
-      "views": 112398,
-      "video": true
+      "author": "Molly Higgins",
+      "contentId": "fa7bd899cbd5"
     },
     {
-      "title": "The BEST phone of 2026 is...",
-      "link": "https://www.youtube.com/watch?v=JubXeaZX2gs",
-      "source": "Android Authority",
-      "category": "mobile",
+      "id": "fca00337d947",
+      "title": "Disney Plus Discount Codes: 52% Off January 2027",
+      "link": "https://www.wired.com/story/disney-plus-discounts/",
+      "description": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
+      "thumbnail": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg",
+      "source": "Wired",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
       "categories": [
-        "mobile"
+        "tech"
       ],
-      "publishedAt": "2026-12-16T14:00:00.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/JubXeaZX2gs/hq720.jpg",
-      "videoId": "JubXeaZX2gs",
-      "views": 104006,
-      "video": true
+      "author": "Molly Higgins",
+      "contentId": "fca00337d947"
+    },
+    {
+      "id": "6f8030cf72b1",
+      "title": "Columbia Promo Codes: 15% Off | January 2027",
+      "link": "https://www.wired.com/story/columbia-promo-code/",
+      "description": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
+      "thumbnail": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
+      "source": "Wired",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "Boutayna Chokrane",
+      "contentId": "6f8030cf72b1"
+    },
+    {
+      "id": "d015212c4511",
+      "title": "30% Off Canon Promo Codes | January 2026",
+      "link": "https://www.wired.com/story/canon-promo-code/",
+      "description": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this January 2027.",
+      "thumbnail": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg",
+      "source": "Wired",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "Molly Higgins",
+      "contentId": "d015212c4511"
+    },
+    {
+      "id": "648a2d34cb34",
+      "title": "eBay Coupons: 20% Off in January 2027",
+      "link": "https://www.wired.com/story/ebay-coupon-code/",
+      "description": "Save up to 60% on a selection of items at eBay, including electronics, home products, card games, car parts and more.",
+      "thumbnail": "https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg",
+      "source": "Wired",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "categories": [
+        "gaming",
+        "tech"
+      ],
+      "author": "Molly Higgins",
+      "contentId": "648a2d34cb34"
+    },
+    {
+      "id": "43218cfe4603",
+      "title": "20% Off Samsung Promo Code | January 2027",
+      "link": "https://www.wired.com/story/samsung-promo-codes/",
+      "description": "Save 30% or 10% with Samsung coupon codes, up to $1,000 on appliances, plus limited-time deals on the Galaxy Z Fold7, Flip7, and S25.",
+      "thumbnail": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg",
+      "source": "Wired",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "categories": [
+        "programming",
+        "tech"
+      ],
+      "author": "Molly Higgins",
+      "contentId": "43218cfe4603"
+    },
+    {
+      "id": "be25126e75f8",
+      "title": "Squarespace Promo Codes: 20% Off in January 2027",
+      "link": "https://www.wired.com/story/squarespace-promo-code/",
+      "description": "Get 20% off your next website, 10% off with an exclusive Squarespace discount code, 50% off plans, and more top coupons from WIRED.",
+      "thumbnail": "https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg",
+      "source": "Wired",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "categories": [
+        "programming",
+        "tech"
+      ],
+      "author": "Molly Higgins",
+      "contentId": "be25126e75f8"
+    },
+    {
+      "id": "33eb78292e99",
+      "title": "Engineering coffee orders over GraphQL",
+      "link": "https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/",
+      "description": "Ryan chats with Sharon Gorla, Lead Engineer for the next-gen point of sale product at Starbucks, about using GraphQL and MCP as reusable orchestration layers to tame global multi-channel complexity.",
+      "thumbnail": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/e35a0c5eb319e7928c9ac0a2c2c782d29e644876-3120x1640.png?rect=0,1,3120,1638&w=1200&h=630&auto=format",
+      "source": "Stack Overflow Blog",
+      "publishedAt": "2027-01-01T05:40:00.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": null,
+      "contentId": "33eb78292e99"
+    },
+    {
+      "id": "7571a7caf4cc",
+      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+      "link": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+      "description": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
+      "thumbnail": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/atlas1.jpg?w=2900&h=1813&fit=clip",
+      "source": "NASA Breaking News",
+      "publishedAt": "2027-01-01T05:05:00.000Z",
+      "categories": [
+        "science"
+      ],
+      "author": null,
+      "contentId": "7571a7caf4cc"
+    },
+    {
+      "id": "0d89789808a5",
+      "title": "10 Perfect 'Peanuts' Comics to Help You Ring in the New Year",
+      "link": "https://www.polygon.com/best-peanuts-new-years-day-comics/",
+      "description": "Celebrate New Year’s Day with 10 classic Peanuts comics from Charles Schulz, starring Snoopy, Charlie Brown, Lucy, and the rest of the gang.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-30-at-3-14-12-pm-9aaf95039239fa92077f076e80ea04e3.jpg",
+      "source": "Polygon",
+      "publishedAt": "2027-01-01T05:00:22.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Brian VanHooker",
+      "contentId": "0d89789808a5"
+    },
+    {
+      "id": "2400d4d93cbc",
+      "title": "2027 and Still Counting",
+      "link": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+      "description": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+      "thumbnail": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306.jpg?w=1440&h=600&fit=clip",
+      "source": "NASA Breaking News",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "categories": [
+        "science"
+      ],
+      "author": null,
+      "contentId": "2400d4d93cbc"
+    },
+    {
+      "id": "0966de225454",
+      "title": "The Joy of Kintsugi",
+      "link": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+      "description": "36 points · 5 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2027-01-01T04:28:53.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "Curiositry",
+      "contentId": "0966de225454"
+    },
+    {
+      "id": "dd5aaa33f185",
+      "title": "Linux Mint and Deepin both turn 27 amid distro release flurry",
+      "link": "https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731",
+      "description": "Plus other end-of-year releases from EndeavourOS, Kali Linux, Salix, Zorin OS, and more",
+      "thumbnail": "https://image.theregister.com/?imageId=5318758&width=800",
+      "source": "The Register",
+      "publishedAt": "2027-01-01T03:55:00.000Z",
+      "categories": [
+        "opensource",
+        "tech"
+      ],
+      "author": "Liam Proven",
+      "contentId": "dd5aaa33f185"
+    },
+    {
+      "id": "a35dca1e6b72",
+      "title": "FCC grants second approval for an orbital AI data center",
+      "link": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+      "description": "The company, which received the FCC's second approval for an AI data center, got permission to launch 88,000 satellites.",
+      "thumbnail": "https://www.engadget.com/img/gallery/fcc-grants-second-approval-for-an-orbital-ai-data-center/l-intro-1798774575.jpg",
+      "source": "Engadget",
+      "publishedAt": "2027-01-01T03:39:33.000Z",
+      "categories": [
+        "ai",
+        "cloud",
+        "tech"
+      ],
+      "author": "staff@engadget.com (Mariella Moon)",
+      "contentId": "a35dca1e6b72"
+    },
+    {
+      "id": "d8406838de13",
+      "title": "FCC approves Starcloud’s plan to put 88,000 AI data center satellites into orbit",
+      "link": "https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/",
+      "description": "Starcloud Inc., a startup that’s trying to rival Elon Musk’s Space Exploration Technologies Corp. in the nascent orbital data center business, has just been granted approval by the Federal Communications Commission to blast 88,000 satellites into low Earth orbit. Today’s announcement comes just week",
+      "thumbnail": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2027-01-01-10-02-51.png",
+      "source": "SiliconANGLE",
+      "publishedAt": "2027-01-01T03:04:57.000Z",
+      "categories": [
+        "ai",
+        "startups",
+        "cloud"
+      ],
+      "author": "Mike Wheatley",
+      "contentId": "d8406838de13"
+    },
+    {
+      "id": "10e678da25b4",
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "link": "https://www.nasa.gov/news-release/nasa/",
+      "description": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space t",
+      "thumbnail": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
+      "source": "NASA Breaking News",
+      "publishedAt": "2027-01-01T03:02:03.000Z",
+      "categories": [
+        "startups",
+        "science"
+      ],
+      "author": "Jennifer M. Dooren",
+      "contentId": "10e678da25b4"
+    },
+    {
+      "id": "60b636e2de66",
+      "title": "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence",
+      "link": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
+      "description": "The U.S. government is lining up one more potential startup deal, as the Federal Aviation Administration today said it has acquired a warrant that gives it the option to acquire stock in the artificial intelligence firm Air Space Intelligence Inc. According to the FAA, the deal comes at no cost to A",
+      "thumbnail": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2027-01-01-09-02-46.png",
+      "source": "SiliconANGLE",
+      "publishedAt": "2027-01-01T02:04:34.000Z",
+      "categories": [
+        "ai",
+        "startups",
+        "science"
+      ],
+      "author": "Mike Wheatley",
+      "contentId": "60b636e2de66"
+    },
+    {
+      "id": "e611bbf1bab8",
+      "title": "ChatGPT Desktop bug sent users’ code to OpenAI servers",
+      "link": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/",
+      "description": "A bug in ChatGPT Desktop caused the application to send some users’ data to OpenAI Group PBC without their permission. Mooth Inc., a startup with an artificial intelligence service for detecting cybersecurity risks, revealed the issue this morning. OpenAI released a patch shortly thereafter. Mooth d",
+      "thumbnail": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/ChatGPT.png",
+      "source": "SiliconANGLE",
+      "publishedAt": "2027-01-01T01:56:12.000Z",
+      "categories": [
+        "ai",
+        "programming",
+        "startups"
+      ],
+      "author": "Maria Deutscher",
+      "contentId": "e611bbf1bab8"
+    },
+    {
+      "id": "e7f20616daed",
+      "title": "The Rest Is Noise",
+      "link": "https://blog.coredump.cx/p/the-rest-is-noise",
+      "description": "21 points · 3 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2027-01-01T01:23:40.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "todsacerdoti",
+      "contentId": "e7f20616daed"
+    },
+    {
+      "id": "9e986f4948b7",
+      "title": "Keeping SSH keys off my laptop",
+      "link": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "description": "62 points · 16 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2027-01-01T01:13:03.000Z",
+      "categories": [
+        "hardware",
+        "programming"
+      ],
+      "author": "taubek",
+      "contentId": "9e986f4948b7"
+    },
+    {
+      "id": "e1352b931355",
+      "title": "The $25B Eigenvector (2006) [pdf]",
+      "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "description": "85 points · 31 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2027-01-01T00:33:49.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "jxmorris12",
+      "contentId": "e1352b931355"
+    },
+    {
+      "id": "212a22a69440",
+      "title": "The government squeezes in one more startup stake before 2027",
+      "link": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "description": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+      "thumbnail": "https://techcrunch.com/wp-content/uploads/2026/05/american-airlines-airbus.jpg?resize=1200,800",
+      "source": "TechCrunch",
+      "publishedAt": "2027-01-01T00:27:13.000Z",
+      "categories": [
+        "ai",
+        "startups"
+      ],
+      "author": "Connie Loizos",
+      "contentId": "212a22a69440"
+    },
+    {
+      "id": "fdb2c9eae9e0",
+      "title": "River AI releases cutting-edge River-1-Base model developed in 60 days",
+      "link": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+      "description": "River AI Inc. today open-sourced River-1-Base, a large language model with 2.66 trillion parameters. Palo Alto, California-based River was founded in April by three former xAI Corp. researchers. It raised $1.1 billion a few months later from a consortium that included Nvidia Corp. and AMD Ventures.",
+      "thumbnail": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Unsplash-1-1.png",
+      "source": "SiliconANGLE",
+      "publishedAt": "2027-01-01T00:25:14.000Z",
+      "categories": [
+        "ai",
+        "hardware",
+        "startups"
+      ],
+      "author": "Maria Deutscher",
+      "contentId": "fdb2c9eae9e0"
     },
     {
       "id": "5d37d5ff8ab1",
@@ -484,7 +953,7 @@
     },
     {
       "id": "4c6ab9431c9c",
-      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
       "link": "https://news.ycombinator.com/item?id=51139671",
       "description": "",
       "thumbnail": null,
@@ -500,7 +969,7 @@
       "id": "0919f6cffa22",
       "title": "Open Problems in History",
       "link": "https://historyproblems.com/about",
-      "description": "26 points · 5 comments",
+      "description": "147 points · 44 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-31T22:28:34.000Z",
@@ -541,20 +1010,6 @@
       "contentId": "7cb375a56732"
     },
     {
-      "id": "1e5e08c43379",
-      "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
-      "link": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
-      "description": "6 points · 0 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-31T22:13:04.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "leonidasv",
-      "contentId": "1e5e08c43379"
-    },
-    {
       "id": "7256a618464b",
       "title": "9to5Mac Overtime 096: Favorite Apple products of 2026",
       "link": "https://9to5mac.com/2026/12/31/9to5mac-overtime-096-favorite-apple-products-of-2026/",
@@ -588,7 +1043,7 @@
       "id": "d80a30cbf72e",
       "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
       "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "description": "50 points · 22 comments",
+      "description": "177 points · 126 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-31T22:05:10.000Z",
@@ -603,7 +1058,7 @@
       "id": "a7b59f0abf7a",
       "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
       "link": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-      "description": "5 points · 0 comments",
+      "description": "46 points · 11 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-31T22:05:00.000Z",
@@ -616,7 +1071,7 @@
     },
     {
       "id": "a9aeabbf6af6",
-      "title": "Ask HN: Good Alternatives to Claude?",
+      "title": "Ask HN: Good alternatives to Claude?",
       "link": "https://news.ycombinator.com/item?id=51139409",
       "description": "",
       "thumbnail": null,
@@ -700,18 +1155,18 @@
       "contentId": "5511fb89c275"
     },
     {
-      "id": "faa72d34b080",
-      "title": "Fil-C Forks",
-      "link": "https://fil-c.org/forks",
-      "description": "20 points · 0 comments",
+      "id": "0957f0fed41a",
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "link": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "description": "53 points · 0 comments",
       "thumbnail": null,
       "source": "Hacker News",
-      "publishedAt": "2026-12-31T21:41:33.000Z",
+      "publishedAt": "2026-12-31T21:37:17.000Z",
       "categories": [
         "programming"
       ],
-      "author": "pizlonator",
-      "contentId": "faa72d34b080"
+      "author": "momentmaker",
+      "contentId": "0957f0fed41a"
     },
     {
       "id": "e957d4f5ec2f",
@@ -757,21 +1212,6 @@
       "contentId": "d318c6b2afae"
     },
     {
-      "id": "ba74a8e8f408",
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "link": "https://twitter.com/thdxr/status/2138493207973376212",
-      "description": "230 points · 99 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-31T21:12:35.000Z",
-      "categories": [
-        "ai",
-        "programming"
-      ],
-      "author": "babelfish",
-      "contentId": "ba74a8e8f408"
-    },
-    {
       "id": "bc7bca2d2994",
       "title": "Anthropic pledges to make cybersecurity ‘top priority’ in 2027 following AI lab breaches",
       "link": "https://siliconangle.com/2026/12/31/anthropic-pledges-to-make-cybersecurity-top-priority-in-2027-following-ai-lab-breaches/",
@@ -786,20 +1226,6 @@
       ],
       "author": "Maria Deutscher",
       "contentId": "bc7bca2d2994"
-    },
-    {
-      "id": "8db43cf0786f",
-      "title": "No One Knows What's Coming",
-      "link": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
-      "description": "10 points · 1 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-31T21:00:27.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "ingve",
-      "contentId": "8db43cf0786f"
     },
     {
       "id": "484ce78d9af9",
@@ -866,7 +1292,7 @@
       "id": "bf63ea3e0bc6",
       "title": "Grok 5",
       "link": "https://spacexsi.com/news/grok-5",
-      "description": "500 points · 353 comments",
+      "description": "896 points · 637 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2026-12-31T20:43:39.000Z",
@@ -920,20 +1346,6 @@
       "contentId": "72c3bb0d437f"
     },
     {
-      "id": "985e3526496b",
-      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
-      "link": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
-      "description": "43 points · 9 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-31T20:11:10.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "Jimmc414",
-      "contentId": "985e3526496b"
-    },
-    {
       "id": "c29de30ff8db",
       "title": "Security Bite Podcast: 2026 recap, the biggest stories in Apple security and privacy",
       "link": "https://9to5mac.com/2026/12/31/security-bite-podcast-2026-recap-the-biggest-stories-in-apple-security-and-privacy/",
@@ -951,7 +1363,7 @@
     },
     {
       "id": "d3a9620f6ec9",
-      "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027",
+      "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography",
       "link": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
       "description": "In a follow-up to its December 2 joint statement, five U.S. federal agencies confirmed that discoveries by frontier AI labs put DSA, deprecated Diffie-Hellman groups, pairing-based cryptography, and prime-field elliptic curves other than P-384 and P-521 at risk, urging immediate mitigation of the mo",
       "thumbnail": "https://cdn.mos.cms.futurecdn.net/aQBvudA5G9cbEMbhQSGxE6-1920-80.jpg",
@@ -1027,6 +1439,20 @@
       "contentId": "a1e8725328a2"
     },
     {
+      "id": "6377a49918f2",
+      "title": "Humans will walk on the moon again before HS2 is finished",
+      "link": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "description": "80 points · 89 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T19:26:24.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "speckx",
+      "contentId": "6377a49918f2"
+    },
+    {
       "id": "0a70bc0c5bc6",
       "title": "Car Keys in Apple Wallet rolling out for two major new vehicle brands",
       "link": "https://9to5mac.com/2026/12/31/car-keys-in-apple-wallet-rolling-out-for-two-major-new-vehicle-brands/",
@@ -1070,18 +1496,18 @@
       "contentId": "0cb1bc3a7bb9"
     },
     {
-      "id": "b638d527784b",
-      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-      "link": "https://orlp.net/blog/anchorsort/",
-      "description": "79 points · 13 comments",
+      "id": "89121f33ffdf",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "link": "https://thelastshelf.org/",
+      "description": "239 points · 45 comments",
       "thumbnail": null,
       "source": "Hacker News",
-      "publishedAt": "2026-12-31T19:20:25.000Z",
+      "publishedAt": "2026-12-31T19:19:02.000Z",
       "categories": [
         "programming"
       ],
-      "author": "frabjoused",
-      "contentId": "b638d527784b"
+      "author": "rzk",
+      "contentId": "89121f33ffdf"
     },
     {
       "id": "beb791f7d937",
@@ -1128,7 +1554,7 @@
     },
     {
       "id": "c77e9a062024",
-      "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio",
+      "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy",
       "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio",
       "description": "Alexandr Wang's controversial takes appeared in a leaked recording from an event held in the summer.",
       "thumbnail": "https://cdn.mos.cms.futurecdn.net/E839RUJ5DNvmszthN99j2m-1920-80.jpg",
@@ -1156,6 +1582,20 @@
       ],
       "author": "Jeff Carlson",
       "contentId": "286b122a54dc"
+    },
+    {
+      "id": "9d3f4a046972",
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "link": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "description": "73 points · 55 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T19:00:02.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "holler",
+      "contentId": "9d3f4a046972"
     },
     {
       "id": "58f1cd80fd50",
@@ -1229,20 +1669,6 @@
       "contentId": "6355eb987949"
     },
     {
-      "id": "90f724a692a3",
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "link": "https://river.ai/river-1-base",
-      "description": "424 points · 92 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-31T18:35:42.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "jasondavies",
-      "contentId": "90f724a692a3"
-    },
-    {
       "id": "063d60a970fe",
       "title": "Disney pulls its Star Wars app for iPhone and iPad after 11 years",
       "link": "https://9to5mac.com/2026/12/31/disney-pulls-star-wars-app-iphone-ipad/",
@@ -1256,6 +1682,21 @@
       ],
       "author": "Zac Hall",
       "contentId": "063d60a970fe"
+    },
+    {
+      "id": "84ac1b6a98f5",
+      "title": "The Next Evolution in Laptop Tech Starts With Your Screen",
+      "link": "https://www.polygon.com/asus-rog-nebula-zephyrus-g14-g16-laptop-next-evolution-screen/",
+      "description": "ASUS ROG’s evolving Nebula display technology and Zephyrus G14 and G16 make the case for a more complete kind of performance.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/asus-rog-4-9b9031eeb651ffa60dd75845d1e7555f.jpg",
+      "source": "Polygon",
+      "publishedAt": "2026-12-31T18:30:21.000Z",
+      "categories": [
+        "hardware",
+        "gaming"
+      ],
+      "author": "Polygon Advertiser Content",
+      "contentId": "84ac1b6a98f5"
     },
     {
       "id": "1a9e9b53b062",
@@ -1317,7 +1758,7 @@
     },
     {
       "id": "4050bef793ae",
-      "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect",
+      "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted",
       "link": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect",
       "description": "Oracle's $43 billion Saline Township data center has seen its 12-year tax-exempt status challenged, with a local property owner prompting a judge to pause the plan pending a new court review.",
       "thumbnail": "https://cdn.mos.cms.futurecdn.net/GRTANiH2epSoZHxhLoPaC5-1920-80.jpg",
@@ -1421,7 +1862,7 @@
     },
     {
       "id": "ffb344b787be",
-      "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27",
+      "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware",
       "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
       "description": "Two Claude subscribers filed a proposed class action against Anthropic on December 30 in the Northern District of California, alleging that the company used Claude Desktop updates to secretly install Umber Finch, a hidden component that inspected users' computers without consent. The 56-page complai",
       "thumbnail": "https://cdn.mos.cms.futurecdn.net/uspghMRRak5KCns9UMYngD-1920-80.jpg",
@@ -1464,20 +1905,6 @@
       ],
       "author": "Brandon Vigliarolo",
       "contentId": "a38234f0a935"
-    },
-    {
-      "id": "f4db96aa21c7",
-      "title": "GTA 6 Update Quietly Hides a Highly-Requested Feature, but There’s a Catch",
-      "link": "https://www.polygon.com/grand-theft-auto-6-update-reduce-vignette-feature-revealed-datamine/",
-      "description": "GTA 6 dataminer uncovers fan-requested option to reduce vignetting in latest updates, but you can’t use it yet",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_and_lucia_13.jpg",
-      "source": "Polygon",
-      "publishedAt": "2026-12-31T17:14:15.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Willa Rowe",
-      "contentId": "f4db96aa21c7"
     },
     {
       "id": "dd440ffd2682",
@@ -1555,20 +1982,6 @@
       "contentId": "6140690fdfea"
     },
     {
-      "id": "0da21465f344",
-      "title": "Nimony 6.0.0 – The final evolution of Nim",
-      "link": "https://nimony.org/version_6_0_0.html",
-      "description": "136 points · 37 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-31T16:39:45.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "SJMG",
-      "contentId": "0da21465f344"
-    },
-    {
       "id": "f11175fad1bc",
       "title": "ManxOS steps onto the stage to honor the Isle of Man",
       "link": "https://www.theregister.com/os-platforms/2026/12/31/manxos-steps-onto-the-stage-to-honor-the-isle-of-man/5318738",
@@ -1582,22 +1995,6 @@
       ],
       "author": "Liam Proven",
       "contentId": "f11175fad1bc"
-    },
-    {
-      "id": "30ad3e9051d1",
-      "title": "Claude Sift Beacon Evidence",
-      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "description": "555 points",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2026-12-31T16:22:24.000Z",
-      "categories": [
-        "ai",
-        "cybersecurity",
-        "programming"
-      ],
-      "author": "saaaaaam",
-      "contentId": "30ad3e9051d1"
     },
     {
       "id": "8270ffa0d3ea",
@@ -1614,20 +2011,6 @@
       ],
       "author": "Lawrence Abrams",
       "contentId": "8270ffa0d3ea"
-    },
-    {
-      "id": "fc1b709d9ad8",
-      "title": "Epic Games Store Officially Makes Co-op FPS Free to Claim for Limited Time",
-      "link": "https://www.polygon.com/epic-games-store-free-games-december-31-2026-pc-download/",
-      "description": "The Epic Games Store has a selection of free PC games that changes every week. The latest free offering will be available until Jan. 7.",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/01/payday-3-keyart.jpg",
-      "source": "Polygon",
-      "publishedAt": "2026-12-31T16:13:46.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Austin Manchester",
-      "contentId": "fc1b709d9ad8"
     },
     {
       "id": "cb2b0aed7486",
@@ -2166,20 +2549,6 @@
       "contentId": "f457474579d2"
     },
     {
-      "id": "e034a826e277",
-      "title": "6 App Settings I Changed for a Better New Year",
-      "link": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/",
-      "description": "You don’t have to ditch your phone to fix your relationship with it. Start by resetting your feeds and muting the noise.",
-      "thumbnail": "https://media.wired.com/photos/6b287cd6b7285d6da8c1fe13/master/pass/GettyImages-2304112659.jpg",
-      "source": "Wired",
-      "publishedAt": "2026-12-31T12:00:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Reece Rogers",
-      "contentId": "e034a826e277"
-    },
-    {
       "id": "30bbba0ce35d",
       "title": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
       "link": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/",
@@ -2208,49 +2577,6 @@
       "contentId": "389bc258987f"
     },
     {
-      "id": "4c2d768dedc8",
-      "title": "Razer Basilisk V4 Pro Review: Excellent for Work and Play",
-      "link": "https://www.wired.com/review/razer-basilisk-v4-pro/",
-      "description": "Ultra-light mice are great for gaming, but a more well-rounded mouse like the Razer Basilisk V4 Pro is as good for work as it is for play.",
-      "thumbnail": "https://media.wired.com/photos/6b2b36ee05bc92cfa15a6c02/master/pass/DSCF6535.JPG",
-      "source": "Wired",
-      "publishedAt": "2026-12-31T11:30:00.000Z",
-      "categories": [
-        "gaming",
-        "tech"
-      ],
-      "author": "Henri Robbins",
-      "contentId": "4c2d768dedc8"
-    },
-    {
-      "id": "d05651b81f6b",
-      "title": "Best Air Purifier of 2027: Tested Picks for Every Room",
-      "link": "https://www.wired.com/story/best-air-purifiers/",
-      "description": "Protect your home against allergens and more with the best air purifiers, tested firsthand.",
-      "thumbnail": "https://media.wired.com/photos/6b29cd9c25bcb3bf15035345/master/pass/I-Filled-a-Tent-With-Smoke-to-Find-the-Best-Air-Purifiers.jpg",
-      "source": "Wired",
-      "publishedAt": "2026-12-31T11:30:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Molly Higgins",
-      "contentId": "d05651b81f6b"
-    },
-    {
-      "id": "0a0d5d0501d4",
-      "title": "Sennheiser Momentum True Wireless 5 Review: Fit and Finish",
-      "link": "https://www.wired.com/review/sennheiser-momentum-true-wireless-5/",
-      "description": "The Sennheiser Momentum True Wireless 5 have mature sound, useful features, and replaceable batteries. If only they stayed in my ears.",
-      "thumbnail": "https://media.wired.com/photos/6b2b5d86b3c79f39b85df57b/master/pass/Review--Sennheiser-Momentum-True-Wireless-5.jpg",
-      "source": "Wired",
-      "publishedAt": "2026-12-31T11:15:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Chris Haslam",
-      "contentId": "0a0d5d0501d4"
-    },
-    {
       "id": "06b50754a8d3",
       "title": "How to Clear Out Your iPhone Storage Without Deleting a Single Photo",
       "link": "https://www.cnet.com/tech/services-and-software/adjust-these-settings-to-free-up-storage-space-on-iphone/",
@@ -2267,35 +2593,6 @@
       "contentId": "06b50754a8d3"
     },
     {
-      "id": "e3656806272e",
-      "title": "The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’",
-      "link": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
-      "description": "Want to short a stock while avoiding brokerages? “Perpetual futures” let you do so on prediction markets. Seems fine.",
-      "thumbnail": "https://media.wired.com/photos/6b1c881877c105c5dfd4dc3a/master/pass/New-Way-To-Lose-Money-Stocks.jpg",
-      "source": "Wired",
-      "publishedAt": "2026-12-31T11:00:00.000Z",
-      "categories": [
-        "business",
-        "tech"
-      ],
-      "author": "Kate Knibbs",
-      "contentId": "e3656806272e"
-    },
-    {
-      "id": "d7cb393fc217",
-      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
-      "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
-      "description": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
-      "thumbnail": "https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg",
-      "source": "Wired",
-      "publishedAt": "2026-12-31T11:00:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Reece Rogers",
-      "contentId": "d7cb393fc217"
-    },
-    {
       "id": "0e6fd2612621",
       "title": "US lists which cybersecurity standards are most at risk from AI cracking",
       "link": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/",
@@ -2310,67 +2607,6 @@
       ],
       "author": "staff@engadget.com (Daniel Cooper)",
       "contentId": "0e6fd2612621"
-    },
-    {
-      "id": "0ed5fc9d3d29",
-      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
-      "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
-      "description": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
-      "thumbnail": "https://media.wired.com/photos/6b1abfd1a3350a7aaacbc3d7/master/pass/GettyImages-1405875628.jpg",
-      "source": "Wired",
-      "publishedAt": "2026-12-31T10:30:00.000Z",
-      "categories": [
-        "ai",
-        "science",
-        "tech"
-      ],
-      "author": "Joshua Winowiecki",
-      "contentId": "0ed5fc9d3d29"
-    },
-    {
-      "id": "1261a4f87a96",
-      "title": "10 Best Travel Cameras (2026), Tested and Reviewed",
-      "link": "https://www.wired.com/gallery/best-travel-cameras/",
-      "description": "We’ve found the best travel cameras—from point-and-shoot to full-frame—to help you bring home the perfect vacation photos.",
-      "thumbnail": "https://media.wired.com/photos/68c1e7369f996c85f0188f7a/master/pass/The%207%20Best%20Travel%20Cameras.png",
-      "source": "Wired",
-      "publishedAt": "2026-12-31T10:15:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Scott Gilbertson",
-      "contentId": "1261a4f87a96"
-    },
-    {
-      "id": "a3822b2389a8",
-      "title": "The Best US Mobile Phone Carrier: AT&T, T-Mobile, and More",
-      "link": "https://www.wired.com/gallery/best-mobile-phone-carrier/",
-      "description": "When choosing a mobile carrier, do you care more about speed and reliability, or about pricing and features? We’ll help you decide which carrier to consider.",
-      "thumbnail": "https://media.wired.com/photos/6b2b0958deb647a04e7d6006/master/pass/GettyImages-1473875390.jpg",
-      "source": "Wired",
-      "publishedAt": "2026-12-31T10:01:00.000Z",
-      "categories": [
-        "mobile",
-        "tech"
-      ],
-      "author": "Les Shu",
-      "contentId": "a3822b2389a8"
-    },
-    {
-      "id": "c81893538962",
-      "title": "The QR Code Backlash Is Back",
-      "link": "https://www.wired.com/story/the-qr-code-backlash-is-back/",
-      "description": "Since the pandemic, restaurants have increasingly embraced QR codes over physical menus—despite the privacy and security risks for diners.",
-      "thumbnail": "https://media.wired.com/photos/6b29a658556785a753a0f695/master/pass/Security_QRCodeBacklash.gif",
-      "source": "Wired",
-      "publishedAt": "2026-12-31T10:00:00.000Z",
-      "categories": [
-        "programming",
-        "cybersecurity",
-        "privacy"
-      ],
-      "author": "Kate O'Flaherty",
-      "contentId": "c81893538962"
     },
     {
       "id": "ab9d27f1a042",
@@ -2670,22 +2906,6 @@
       "contentId": "96841d53f4b5"
     },
     {
-      "id": "2cfac61e5097",
-      "title": "Ladybird brings its from-scratch browser engine to Windows in first alpha",
-      "link": "https://siliconangle.com/2026/12/30/ladybird-brings-its-from-scratch-browser-engine-to-windows-in-first-alpha/",
-      "description": "Nonprofit browser developer Ladybird Browser Initiative today released the first alpha version of its Ladybird web browser for Microsoft Corp.’s Windows, just over five weeks after alpha builds for macOS and Linux arrived on Nov. 23. Built natively for Windows, the new version runs the same independ",
-      "thumbnail": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/ladybirdbrowser.png",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-12-30T22:50:38.000Z",
-      "categories": [
-        "programming",
-        "opensource",
-        "tech"
-      ],
-      "author": "Duncan Riley",
-      "contentId": "2cfac61e5097"
-    },
-    {
       "id": "22494c23da08",
       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
       "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
@@ -2700,22 +2920,6 @@
       ],
       "author": "Ionut Ilascu",
       "contentId": "22494c23da08"
-    },
-    {
-      "id": "3edaa08335e7",
-      "title": "Anthropic reportedly fends off intrusion attempts after Google model theft",
-      "link": "https://siliconangle.com/2026/12/30/anthropic-reportedly-fends-off-intrusion-attempts-after-google-model-theft/",
-      "description": "Anthropic PBC reportedly detected and blocked attempts to break into its systems that were similar to a model code theft disclosed by Google LLC on Tuesday. Citing a person familiar with the matter, a Reuters report today said Anthropic has no indication anything was stolen in the attempts, which ca",
-      "thumbnail": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/attemptedanthropichack.png",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-12-30T22:24:59.000Z",
-      "categories": [
-        "ai",
-        "programming",
-        "cybersecurity"
-      ],
-      "author": "Duncan Riley",
-      "contentId": "3edaa08335e7"
     },
     {
       "id": "a3080b06b895",
@@ -2788,22 +2992,6 @@
       ],
       "author": "Alex Valdes",
       "contentId": "a92f96b1cc53"
-    },
-    {
-      "id": "45d8fc967734",
-      "title": "Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips",
-      "link": "https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/",
-      "description": "Oracle Corp. has taken out a multibillion-dollar loan from Broadcom Inc. to purchase data center equipment. The database maker didn’t specify what hardware it plans to purchase in the Tuesday regulatory filing that disclosed the deal. According to The Information, Oracle may use the financing to buy",
-      "thumbnail": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/OpenAI1.png",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-12-30T21:08:36.000Z",
-      "categories": [
-        "ai",
-        "programming",
-        "hardware"
-      ],
-      "author": "Maria Deutscher",
-      "contentId": "45d8fc967734"
     },
     {
       "id": "23a2253e43d4",
@@ -3088,20 +3276,6 @@
       "contentId": "20debac1e7b2"
     },
     {
-      "id": "a1e43c342345",
-      "title": "Snowy Chicago",
-      "link": "https://www.nasa.gov/image-article/snowy-chicago/",
-      "description": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up",
-      "thumbnail": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg?w=2048",
-      "source": "NASA Breaking News",
-      "publishedAt": "2026-12-30T16:33:12.000Z",
-      "categories": [
-        "science"
-      ],
-      "author": "HQ Web Team",
-      "contentId": "a1e43c342345"
-    },
-    {
       "id": "78977cfc8bbd",
       "title": "Princess Cruises phishing emails use real customer booking data",
       "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
@@ -3173,21 +3347,6 @@
       ],
       "author": null,
       "contentId": "ca3ad27f1995"
-    },
-    {
-      "id": "e470b70e0826",
-      "title": "Why some of your sent emails keep going to spam",
-      "link": "https://www.engadget.com/2350226/why-sent-emails-go-to-spam/",
-      "description": "There are a few reasons why emails you send may end up in your recipients' spam folders.",
-      "thumbnail": "https://www.engadget.com/img/gallery/why-some-of-your-sent-emails-keep-going-to-spam/l-intro-1797587666.jpg",
-      "source": "Engadget",
-      "publishedAt": "2026-12-30T15:45:00.000Z",
-      "categories": [
-        "tech",
-        "cybersecurity"
-      ],
-      "author": "staff@engadget.com (John Loeffler)",
-      "contentId": "e470b70e0826"
     },
     {
       "id": "b9e720525159",
@@ -3394,172 +3553,6 @@
       ],
       "author": "Jess Weatherbed",
       "contentId": "cbb9f8e25f6f"
-    },
-    {
-      "id": "8e3658a55f8e",
-      "title": "Entrust acquires PlainID to build enterprise trust layer for AI agents",
-      "link": "https://siliconangle.com/2026/12/30/entrust-acquires-plainid-to-build-enterprise-trust-layer-for-ai-agents/",
-      "description": "To address the growing number of artificial intelligence agents, Entrust Corp., a global leader in identity-centric security, Tuesday announced it has acquired PlainID Ltd., an enterprise-scale authorization platform for policy-based access controls. AI agents do more than their chatbot cousins in t",
-      "thumbnail": "https://images.siliconangle.com/blogs.dir/1/files/2024/10/ai-agents-walking.png",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-12-30T14:25:03.000Z",
-      "categories": [
-        "ai",
-        "startups",
-        "cybersecurity"
-      ],
-      "author": "Kyt Dotson",
-      "contentId": "8e3658a55f8e"
-    },
-    {
-      "id": "a43d9ad39ffc",
-      "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
-      "description": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, suggesting that a more flexible, long-term approach may be w",
-      "thumbnail": "https://www.sciencedaily.com/images/1920/2027-new-years-goals-and-resolutions.webp",
-      "source": "Science Daily",
-      "publishedAt": "2026-12-30T14:13:57.000Z",
-      "categories": [
-        "science"
-      ],
-      "author": null,
-      "contentId": "a43d9ad39ffc"
-    },
-    {
-      "id": "cefe7bf109d6",
-      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
-      "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
-      "description": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming around. Not only was I struck by how much som",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge",
-      "publishedAt": "2026-12-30T14:00:00.000Z",
-      "categories": [
-        "ai",
-        "tech"
-      ],
-      "author": "Sheena Vasani",
-      "contentId": "cefe7bf109d6"
-    },
-    {
-      "id": "27f49003ddfe",
-      "title": "Apache Software Foundation discloses breach, resets credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-      "description": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
-      "thumbnail": "https://www.bleepstatic.com/content/hl-images/2026/12/30/Apache-Software-Foundation.jpg",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-30T13:58:29.000Z",
-      "categories": [
-        "programming",
-        "cybersecurity",
-        "opensource"
-      ],
-      "author": "Sergiu Gatlan",
-      "contentId": "27f49003ddfe"
-    },
-    {
-      "id": "a82d9704fae2",
-      "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
-      "description": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.",
-      "thumbnail": "https://www.sciencedaily.com/images/1920/vibrant-strawberry-plants-in-outdoor-field.webp",
-      "source": "Science Daily",
-      "publishedAt": "2026-12-30T13:40:21.000Z",
-      "categories": [
-        "science"
-      ],
-      "author": null,
-      "contentId": "a82d9704fae2"
-    },
-    {
-      "id": "57d9b6bbeed7",
-      "title": "Google says Gemini 4 code was stolen. It hasn’t said whether the weights were, too.",
-      "link": "https://thenewstack.io/google-gemini-code-theft/",
-      "description": "Twas the night before Christmas. No, really it was! When somewhere at Google, security went wildly wrong. There may not The post Google says Gemini 4 code was stolen. It hasn’t said whether the weights were, too. appeared first on The New Stack .",
-      "thumbnail": "https://cdn.thenewstack.io/media/2026/02/08eb79e4-mitchell-luo-jz4ca36oj_m-unsplash-scaled-1024x641.jpg",
-      "source": "The New Stack",
-      "publishedAt": "2026-12-30T13:30:00.000Z",
-      "categories": [
-        "ai",
-        "programming",
-        "cybersecurity"
-      ],
-      "author": "Steven J. Vaughan-Nichols",
-      "contentId": "57d9b6bbeed7"
-    },
-    {
-      "id": "f96dec152dfa",
-      "title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
-      "link": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
-      "description": "OG rent-a-GPU racket is one of the first neoclouds to embrace Nvidia's co-packaged optical switching tech",
-      "thumbnail": "https://image.theregister.com/?imageId=1683874&width=800",
-      "source": "The Register",
-      "publishedAt": "2026-12-30T13:11:00.000Z",
-      "categories": [
-        "hardware",
-        "cloud",
-        "tech"
-      ],
-      "author": "Tobias Mann",
-      "contentId": "f96dec152dfa"
-    },
-    {
-      "id": "dfe322c00069",
-      "title": "Webinar: Why protecting passwords is no longer enough",
-      "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
-      "description": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
-      "thumbnail": "https://www.bleepstatic.com/content/hl-images/2026/12/29/browser-attacks.jpg",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-30T13:10:18.000Z",
-      "categories": [
-        "cybersecurity"
-      ],
-      "author": "BleepingComputer",
-      "contentId": "dfe322c00069"
-    },
-    {
-      "id": "5b91923a499a",
-      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
-      "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
-      "description": "Op-ed: A fridge should keep food cold, even without the latest software.",
-      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-1152x648.webp",
-      "source": "Ars Gadgets",
-      "publishedAt": "2026-12-30T13:00:27.000Z",
-      "categories": [
-        "hardware",
-        "tech"
-      ],
-      "author": "Scharon Harding",
-      "contentId": "5b91923a499a"
-    },
-    {
-      "id": "14b2d5809146",
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "description": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nsc",
-      "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge",
-      "publishedAt": "2026-12-30T13:00:00.000Z",
-      "categories": [
-        "ai",
-        "hardware",
-        "cloud"
-      ],
-      "author": "Elizabeth Lopatto",
-      "contentId": "14b2d5809146"
-    },
-    {
-      "id": "21d20f83d783",
-      "title": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
-      "description": "A simple blood test accurately detected a hallmark of Alzheimer’s disease and pointed to the correct diagnosis in roughly three out of four cases that doctors initially got wrong. The FDA-cleared test could help patients get answers sooner, potentially opening the door to treatments when they are mo",
-      "thumbnail": "https://www.sciencedaily.com/images/1920/alzheimers-disease-fda-blood-test.webp",
-      "source": "Science Daily",
-      "publishedAt": "2026-12-30T12:56:44.000Z",
-      "categories": [
-        "science"
-      ],
-      "author": null,
-      "contentId": "21d20f83d783"
     }
   ],
   "github": [
@@ -3567,88 +3560,88 @@
       "name": "0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
-      "stars": 15913,
-      "starsToday": 1251,
+      "stars": 16179,
+      "starsToday": 1260,
       "url": "https://github.com/0x0funky/agent-sprite-forge"
     },
     {
       "name": "mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 363572,
-      "starsToday": 1482,
+      "stars": 363839,
+      "starsToday": 1489,
       "url": "https://github.com/mattpocock/skills"
     },
     {
       "name": "KeygraphHQ/shannon",
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
-      "stars": 55986,
-      "starsToday": 178,
+      "stars": 56104,
+      "starsToday": 207,
       "url": "https://github.com/KeygraphHQ/shannon"
     },
     {
       "name": "opendatalab/MinerU",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
-      "stars": 90549,
-      "starsToday": 971,
+      "stars": 90758,
+      "starsToday": 968,
       "url": "https://github.com/opendatalab/MinerU"
     },
     {
       "name": "soxoj/maigret",
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "language": "Python",
-      "stars": 42903,
-      "starsToday": 134,
+      "stars": 43126,
+      "starsToday": 152,
       "url": "https://github.com/soxoj/maigret"
     },
     {
       "name": "firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "stars": 227333,
-      "starsToday": 1192,
+      "stars": 227588,
+      "starsToday": 1189,
       "url": "https://github.com/firecrawl/firecrawl"
     },
     {
       "name": "shinyobjectz/raea",
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "language": "TypeScript",
-      "stars": 9528,
-      "starsToday": 430,
+      "stars": 9840,
+      "starsToday": 318,
       "url": "https://github.com/shinyobjectz/raea"
     },
     {
       "name": "hatchet-dev/hatchet",
       "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
       "language": "Go",
-      "stars": 8742,
-      "starsToday": 22,
+      "stars": 8844,
+      "starsToday": 35,
       "url": "https://github.com/hatchet-dev/hatchet"
     },
     {
       "name": "bytedance/deer-flow",
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "language": "Python",
-      "stars": 88251,
-      "starsToday": 403,
+      "stars": 88416,
+      "starsToday": 376,
       "url": "https://github.com/bytedance/deer-flow"
     },
     {
       "name": "physicsdolphin/nv-uefi-unlocker",
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
-      "stars": 7725,
-      "starsToday": 1777,
+      "stars": 8092,
+      "starsToday": 1774,
       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
     },
     {
       "name": "OpenBMB/MiniCPM-o",
       "description": "See, listen, and speak while thinking and acting.",
       "language": "Python",
-      "stars": 28028,
-      "starsToday": 208,
+      "stars": 28136,
+      "starsToday": 213,
       "url": "https://github.com/OpenBMB/MiniCPM-o"
     }
   ],
@@ -3675,10 +3668,10 @@
       "link": "https://podcasts.apple.com/us/podcast/the-stack-overflow-podcast/id1483510527?uo=4",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/55/78/76/55787604-0089-bc34-46b4-f742279678be/mza_13765887344024280673.jpeg/600x600bb.jpg",
       "latestEpisode": {
-        "title": "What about Bob? The coding agent with governance baked in",
-        "publishedAt": "2026-12-29T05:00:00.000Z",
-        "link": "https://podcasts.apple.com/us/podcast/what-about-bob-the-coding-agent-with-governance-baked-in/id1483510527?i=1000809895706&uo=4",
-        "duration": 2401000
+        "title": "Engineering coffee orders over GraphQL",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "link": "https://podcasts.apple.com/us/podcast/engineering-coffee-orders-over-graphql/id1483510527?i=1000810383442&uo=4",
+        "duration": 1974000
       }
     },
     {
@@ -3689,10 +3682,10 @@
       "link": "https://podcasts.apple.com/us/podcast/lex-fridman-podcast/id1434243584?uo=4",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ea/42/d7/ea42d7b1-8d4e-dd97-da5d-c508756550ca/mza_16782152345430036863.jpg/600x600bb.jpg",
       "latestEpisode": {
-        "title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
-        "publishedAt": "2026-12-20T22:41:25.000Z",
-        "link": "https://podcasts.apple.com/us/podcast/507-anthropic-claude-claude-code-ai-agents-the-future/id1434243584?i=1000808571920&uo=4",
-        "duration": 9626000
+        "title": "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy",
+        "publishedAt": "2026-12-31T23:31:18.000Z",
+        "link": "https://podcasts.apple.com/us/podcast/508-ai-breaking-cryptography-encryption-security-hacking/id1434243584?i=1000810350073&uo=4",
+        "duration": 10065000
       }
     },
     {
@@ -3773,10 +3766,10 @@
       "link": "https://podcasts.apple.com/us/podcast/accidental-tech-podcast/id617416468?uo=4",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/91/22/42/9122426f-df98-4302-6ba3-da67b0648e70/mza_5041274938111919910.png/600x600bb.jpg",
       "latestEpisode": {
-        "title": "The Musicians Are Hungry",
-        "publishedAt": "2026-12-24T15:54:05.000Z",
-        "link": "https://podcasts.apple.com/us/podcast/the-musicians-are-hungry/id617416468?i=1000809258807&uo=4",
-        "duration": 7644000
+        "title": "Made a Bigger Soup",
+        "publishedAt": "2026-12-31T20:20:07.000Z",
+        "link": "https://podcasts.apple.com/us/podcast/made-a-bigger-soup/id617416468?i=1000810332600&uo=4",
+        "duration": 8227000
       }
     },
     {
