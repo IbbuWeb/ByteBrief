@@ -1,6 +1,21 @@
 {
-  "generatedAt": "2027-01-01T23:40:35.232Z",
+  "generatedAt": "2027-01-02T06:22:32.680Z",
   "articles": [
+    {
+      "title": "Why GTA 6 is a Bigger Deal Than You Think",
+      "link": "https://www.youtube.com/watch?v=NrF4mkTmuTU",
+      "source": "Mrwhosetheboss",
+      "category": "mobile",
+      "categories": [
+        "mobile"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "1mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/NrF4mkTmuTU/hq720.jpg",
+      "videoId": "NrF4mkTmuTU",
+      "views": 15000000,
+      "video": true
+    },
     {
       "title": "Why the Internet is Dying.",
       "link": "https://www.youtube.com/watch?v=QGIY1frbVik",
@@ -9,11 +24,11 @@
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-10T11:22:37.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "3w ago",
       "thumbnail": "https://i.ytimg.com/vi/QGIY1frbVik/hq720.jpg",
       "videoId": "QGIY1frbVik",
-      "views": 11848690,
+      "views": 11000000,
       "video": true
     },
     {
@@ -24,26 +39,26 @@
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-06T20:48:09.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "3w ago",
       "thumbnail": "https://i.ytimg.com/vi/m4sSThxGQL4/hq720.jpg",
       "videoId": "m4sSThxGQL4",
-      "views": 9568302,
+      "views": 9500000,
       "video": true
     },
     {
-      "title": "I'm Sorry for Starting This",
-      "link": "https://www.youtube.com/watch?v=565uU9YEP18",
-      "source": "Marques Brownlee",
+      "title": "The iPhone Duo’s Bizarre Comeback",
+      "link": "https://www.youtube.com/watch?v=SyLzrF7LeUY",
+      "source": "Mrwhosetheboss",
       "category": "mobile",
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-19T02:11:29.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/565uU9YEP18/hq720.jpg",
-      "videoId": "565uU9YEP18",
-      "views": 6755298,
+      "publishedAt": null,
+      "publishedLabel": "1mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/SyLzrF7LeUY/hq720.jpg",
+      "videoId": "SyLzrF7LeUY",
+      "views": 7200000,
       "video": true
     },
     {
@@ -54,11 +69,41 @@
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-30T11:42:33.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "2d ago",
       "thumbnail": "https://i.ytimg.com/vi/teAo0VKibww/hq720.jpg",
       "videoId": "teAo0VKibww",
-      "views": 6729496,
+      "views": 7000000,
+      "video": true
+    },
+    {
+      "title": "I'm Sorry for Starting This",
+      "link": "https://www.youtube.com/watch?v=565uU9YEP18",
+      "source": "Marques Brownlee",
+      "category": "mobile",
+      "categories": [
+        "mobile"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "2w ago",
+      "thumbnail": "https://i.ytimg.com/vi/565uU9YEP18/hq720.jpg",
+      "videoId": "565uU9YEP18",
+      "views": 6700000,
+      "video": true
+    },
+    {
+      "title": "Welcome to MKBHQ! The Ultimate Video Studio Tour",
+      "link": "https://www.youtube.com/watch?v=ZvqYNSnsIDY",
+      "source": "Marques Brownlee",
+      "category": "mobile",
+      "categories": [
+        "mobile"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "1mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/ZvqYNSnsIDY/hq720.jpg",
+      "videoId": "ZvqYNSnsIDY",
+      "views": 5700000,
       "video": true
     },
     {
@@ -69,11 +114,11 @@
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-16T22:47:30.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "2w ago",
       "thumbnail": "https://i.ytimg.com/vi/FKPw0JcmFrE/hq720.jpg",
       "videoId": "FKPw0JcmFrE",
-      "views": 5342953,
+      "views": 5300000,
       "video": true
     },
     {
@@ -84,11 +129,26 @@
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-04T11:12:01.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "4w ago",
       "thumbnail": "https://i.ytimg.com/vi/qzK2hSTWCZU/hq720.jpg",
       "videoId": "qzK2hSTWCZU",
-      "views": 4976482,
+      "views": 4900000,
+      "video": true
+    },
+    {
+      "title": "I've Been Keeping This A Secret",
+      "link": "https://www.youtube.com/watch?v=-Cd_JmKG1SM",
+      "source": "Marques Brownlee",
+      "category": "mobile",
+      "categories": [
+        "mobile"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "1mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/-Cd_JmKG1SM/hq720.jpg",
+      "videoId": "-Cd_JmKG1SM",
+      "views": 4600000,
       "video": true
     },
     {
@@ -99,11 +159,11 @@
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-23T21:05:39.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "9d ago",
       "thumbnail": "https://i.ytimg.com/vi/UuPoIBXOttw/hq720.jpg",
       "videoId": "UuPoIBXOttw",
-      "views": 4272485,
+      "views": 4200000,
       "video": true
     },
     {
@@ -114,11 +174,11 @@
       "categories": [
         "mobile"
       ],
-      "publishedAt": "2026-12-23T11:13:38.000Z",
-      "publishedLabel": null,
+      "publishedAt": null,
+      "publishedLabel": "9d ago",
       "thumbnail": "https://i.ytimg.com/vi/7OFVKTmT1pI/hq720.jpg",
       "videoId": "7OFVKTmT1pI",
-      "views": 2929468,
+      "views": 2900000,
       "video": true
     },
     {
@@ -133,37 +193,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/aPqG5OIbiJo/hq720.jpg",
       "videoId": "aPqG5OIbiJo",
-      "views": 2845071,
-      "video": true
-    },
-    {
-      "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
-      "link": "https://www.youtube.com/watch?v=kQf7sUyjQ_o",
-      "source": "Fireship",
-      "category": "programming",
-      "categories": [
-        "programming"
-      ],
-      "publishedAt": "2026-12-14T17:44:23.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/kQf7sUyjQ_o/hq720.jpg",
-      "videoId": "kQf7sUyjQ_o",
-      "views": 2636074,
-      "video": true
-    },
-    {
-      "title": "Computers have 11 years left to learn how to count...",
-      "link": "https://www.youtube.com/watch?v=I0wufgGa6VI",
-      "source": "Fireship",
-      "category": "programming",
-      "categories": [
-        "programming"
-      ],
-      "publishedAt": "2026-12-18T17:06:49.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/I0wufgGa6VI/hq720.jpg",
-      "videoId": "I0wufgGa6VI",
-      "views": 2626622,
+      "views": 2848061,
       "video": true
     },
     {
@@ -178,7 +208,37 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/QJvPhMG81dA/hq720.jpg",
       "videoId": "QJvPhMG81dA",
-      "views": 2566267,
+      "views": 2761768,
+      "video": true
+    },
+    {
+      "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
+      "link": "https://www.youtube.com/watch?v=kQf7sUyjQ_o",
+      "source": "Fireship",
+      "category": "programming",
+      "categories": [
+        "programming"
+      ],
+      "publishedAt": "2026-12-14T17:44:23.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/kQf7sUyjQ_o/hq720.jpg",
+      "videoId": "kQf7sUyjQ_o",
+      "views": 2636577,
+      "video": true
+    },
+    {
+      "title": "Computers have 11 years left to learn how to count...",
+      "link": "https://www.youtube.com/watch?v=I0wufgGa6VI",
+      "source": "Fireship",
+      "category": "programming",
+      "categories": [
+        "programming"
+      ],
+      "publishedAt": "2026-12-18T17:06:49.000Z",
+      "publishedLabel": null,
+      "thumbnail": "https://i.ytimg.com/vi/I0wufgGa6VI/hq720.jpg",
+      "videoId": "I0wufgGa6VI",
+      "views": 2632290,
       "video": true
     },
     {
@@ -193,22 +253,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/AOaLcLb3pEw/hq720.jpg",
       "videoId": "AOaLcLb3pEw",
-      "views": 2536693,
-      "video": true
-    },
-    {
-      "title": "10Gbps!",
-      "link": "https://www.youtube.com/watch?v=E-LHnS-93Do",
-      "source": "Marques Brownlee",
-      "category": "mobile",
-      "categories": [
-        "mobile"
-      ],
-      "publishedAt": "2026-12-09T19:40:07.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/E-LHnS-93Do/hq720.jpg",
-      "videoId": "E-LHnS-93Do",
-      "views": 2492065,
+      "views": 2550480,
       "video": true
     },
     {
@@ -223,7 +268,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/04MpTEsSTHE/hq720.jpg",
       "videoId": "04MpTEsSTHE",
-      "views": 2069416,
+      "views": 2071194,
       "video": true
     },
     {
@@ -238,7 +283,7 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/gDui2Yjezmo/hq720.jpg",
       "videoId": "gDui2Yjezmo",
-      "views": 1896796,
+      "views": 1897381,
       "video": true
     },
     {
@@ -253,37 +298,97 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/JQ9DVTD6fGw/hq720.jpg",
       "videoId": "JQ9DVTD6fGw",
-      "views": 1740218,
+      "views": 1740511,
       "video": true
     },
     {
-      "title": "Is Your Phone SPYING On You?",
-      "link": "https://www.youtube.com/watch?v=gz1WB2BJuXQ",
-      "source": "Mrwhosetheboss",
-      "category": "mobile",
+      "title": "The NEW MacBook Pro - First Impressions",
+      "link": "https://www.youtube.com/watch?v=gHZ7JYPOd1M",
+      "source": "Dave2D",
+      "category": "hardware",
       "categories": [
-        "mobile"
+        "hardware"
       ],
-      "publishedAt": "2026-12-09T11:26:51.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/gz1WB2BJuXQ/hq720.jpg",
-      "videoId": "gz1WB2BJuXQ",
-      "views": 1597007,
+      "publishedAt": null,
+      "publishedLabel": "2mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/gHZ7JYPOd1M/hq720.jpg",
+      "videoId": "gHZ7JYPOd1M",
+      "views": 1500000,
       "video": true
     },
     {
-      "title": "Santa IS Real",
-      "link": "https://www.youtube.com/watch?v=_9Jn2j6tcO0",
-      "source": "Marques Brownlee",
-      "category": "mobile",
+      "title": "Volkswagen is in Serious Crisis",
+      "link": "https://www.youtube.com/watch?v=HogW-SBsYE4",
+      "source": "ColdFusion",
+      "category": "tech",
       "categories": [
-        "mobile"
+        "tech"
       ],
-      "publishedAt": "2026-12-21T22:27:23.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/_9Jn2j6tcO0/hq720.jpg",
-      "videoId": "_9Jn2j6tcO0",
-      "views": 1443452,
+      "publishedAt": null,
+      "publishedLabel": "1mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/HogW-SBsYE4/hq720.jpg",
+      "videoId": "HogW-SBsYE4",
+      "views": 1500000,
+      "video": true
+    },
+    {
+      "title": "The Laptop for 71% of People",
+      "link": "https://www.youtube.com/watch?v=ZedAs9P7yE8",
+      "source": "Dave2D",
+      "category": "hardware",
+      "categories": [
+        "hardware"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "2mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/ZedAs9P7yE8/hq720.jpg",
+      "videoId": "ZedAs9P7yE8",
+      "views": 1400000,
+      "video": true
+    },
+    {
+      "title": "Why Xbox is Dying",
+      "link": "https://www.youtube.com/watch?v=qV-JDd4V41k",
+      "source": "ColdFusion",
+      "category": "tech",
+      "categories": [
+        "tech"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "1mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/qV-JDd4V41k/hq720.jpg",
+      "videoId": "qV-JDd4V41k",
+      "views": 1400000,
+      "video": true
+    },
+    {
+      "title": "iPhone 18 Pro Max Review - Apple's Hyping The Wrong Thing",
+      "link": "https://www.youtube.com/watch?v=eHYaESEzFHc",
+      "source": "Dave2D",
+      "category": "hardware",
+      "categories": [
+        "hardware"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "3mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/eHYaESEzFHc/hq720.jpg",
+      "videoId": "eHYaESEzFHc",
+      "views": 1300000,
+      "video": true
+    },
+    {
+      "title": "2026 Mac Mini - CRAZY FAST! (M5 Pro / M5 Ultra)",
+      "link": "https://www.youtube.com/watch?v=dDVsNmiSzwQ",
+      "source": "Dave2D",
+      "category": "hardware",
+      "categories": [
+        "hardware"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "3mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/dDVsNmiSzwQ/hq720.jpg",
+      "videoId": "dDVsNmiSzwQ",
+      "views": 1200000,
       "video": true
     },
     {
@@ -298,158 +403,543 @@
       "publishedLabel": null,
       "thumbnail": "https://i.ytimg.com/vi/zjON__Yeak0/hq720.jpg",
       "videoId": "zjON__Yeak0",
-      "views": 1164449,
+      "views": 1177004,
       "video": true
     },
     {
-      "title": "The Wells Fargo Banking Scandal",
-      "link": "https://www.youtube.com/watch?v=x30_deipx-w",
+      "title": "iPhone Duo Review - \"Apple Knows Best\"",
+      "link": "https://www.youtube.com/watch?v=1vj_AHonNdA",
+      "source": "Dave2D",
+      "category": "hardware",
+      "categories": [
+        "hardware"
+      ],
+      "publishedAt": null,
+      "publishedLabel": "2mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/1vj_AHonNdA/hq720.jpg",
+      "videoId": "1vj_AHonNdA",
+      "views": 1100000,
+      "video": true
+    },
+    {
+      "title": "Something Strange is Going on With NVIDIA",
+      "link": "https://www.youtube.com/watch?v=UWvObtGg6Rk",
       "source": "ColdFusion",
       "category": "tech",
       "categories": [
         "tech"
       ],
-      "publishedAt": "2026-12-16T16:16:22.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/x30_deipx-w/hq720.jpg",
-      "videoId": "x30_deipx-w",
-      "views": 805594,
+      "publishedAt": null,
+      "publishedLabel": "1mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/UWvObtGg6Rk/hq720.jpg",
+      "videoId": "UWvObtGg6Rk",
+      "views": 1100000,
       "video": true
     },
     {
-      "title": "Inside the $6.3 Billion Heist That Shook Crypto",
-      "link": "https://www.youtube.com/watch?v=31-bhwAcNe0",
-      "source": "ColdFusion",
-      "category": "tech",
-      "categories": [
-        "tech"
-      ],
-      "publishedAt": "2026-12-23T20:24:38.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/31-bhwAcNe0/hq720.jpg",
-      "videoId": "31-bhwAcNe0",
-      "views": 732200,
-      "video": true
-    },
-    {
-      "title": "How did this AI NAS Raise $1,340,000 on Kickstarter?",
-      "link": "https://www.youtube.com/watch?v=YYoHDQBxdXk",
-      "source": "Linus Tech Tips",
+      "title": "MacBook Pro OLED Review - Is Touch ACTUALLY Useful?",
+      "link": "https://www.youtube.com/watch?v=m8lhB9qFhYo",
+      "source": "Dave2D",
       "category": "hardware",
       "categories": [
         "hardware"
       ],
-      "publishedAt": "2026-12-30T17:00:20.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/YYoHDQBxdXk/hq720.jpg",
-      "videoId": "YYoHDQBxdXk",
-      "views": 624835,
+      "publishedAt": null,
+      "publishedLabel": "1mo ago",
+      "thumbnail": "https://i.ytimg.com/vi/m8lhB9qFhYo/hq720.jpg",
+      "videoId": "m8lhB9qFhYo",
+      "views": 946000,
       "video": true
     },
     {
-      "title": "We all saw this coming",
-      "link": "https://www.youtube.com/watch?v=U0vZGrnEKIo",
-      "source": "TechLinked",
-      "category": "tech",
+      "id": "616b85d7ef93",
+      "title": "Nomad Goods Promo Codes: Get 25% Off in January 2027",
+      "link": "https://www.wired.com/story/nomad-discount-code/",
+      "description": "Save up to 25% on Nomad Goods accessories such as Nomad phone cases, Nomad wallets, and more.",
+      "thumbnail": "https://media.wired.com/photos/66ea077283cd4f2fbb17d478/master/pass/WIRED-Coupons-2.jpg",
+      "source": "Wired",
+      "publishedAt": "2027-01-02T06:00:00.000Z",
       "categories": [
         "tech"
       ],
-      "publishedAt": "2026-12-24T02:08:20.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/U0vZGrnEKIo/hq720.jpg",
-      "videoId": "U0vZGrnEKIo",
-      "views": 622978,
-      "video": true
+      "author": "Molly Higgins",
+      "contentId": "616b85d7ef93"
     },
     {
-      "title": "Your GPU Has Secret Cores",
-      "link": "https://www.youtube.com/watch?v=6kRqlStNnzg",
-      "source": "TechLinked",
-      "category": "tech",
+      "id": "c5bd906bf18d",
+      "title": "Hoka Coupon Codes: 30% Off in January 2027",
+      "link": "https://www.wired.com/story/hoka-coupon-code/",
+      "description": "Unlock free expedited shipping or 10% off with today’s Hoka discount codes, plus save up to 30% with the best discounts for January 2027.",
+      "thumbnail": "https://media.wired.com/photos/66ea076ea8e714f02ce0d63e/master/pass/WIRED-Coupons-15.jpg",
+      "source": "Wired",
+      "publishedAt": "2027-01-02T06:00:00.000Z",
       "categories": [
         "tech"
       ],
-      "publishedAt": "2026-12-31T02:29:02.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/6kRqlStNnzg/hq720.jpg",
-      "videoId": "6kRqlStNnzg",
-      "views": 428366,
-      "video": true
+      "author": "Boutayna Chokrane",
+      "contentId": "c5bd906bf18d"
     },
     {
-      "title": "Every big tech story of 2026 but I don't respect your time | Christmas Special",
-      "link": "https://www.youtube.com/watch?v=TQv-VaBpuqk",
-      "source": "TechLinked",
-      "category": "tech",
+      "id": "004fa0fd9db5",
+      "title": "20% Off Brooks Promo Code | January 2027",
+      "link": "https://www.wired.com/story/brooks-promo-code/",
+      "description": "Enjoy 20% off your first order with a Brooks coupon code, plus top discounts and deals on our favorite Brooks running shoes.",
+      "thumbnail": "https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg",
+      "source": "Wired",
+      "publishedAt": "2027-01-02T06:00:00.000Z",
+      "categories": [
+        "programming",
+        "tech"
+      ],
+      "author": "Boutayna Chokrane",
+      "contentId": "004fa0fd9db5"
+    },
+    {
+      "id": "85061693353c",
+      "title": "LG Promo Code: 20% Off for January 2027",
+      "link": "https://www.wired.com/story/lg-promo-code/",
+      "description": "Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.",
+      "thumbnail": "https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png",
+      "source": "Wired",
+      "publishedAt": "2027-01-02T06:00:00.000Z",
+      "categories": [
+        "programming",
+        "tech"
+      ],
+      "author": "Harry Rabinowitz",
+      "contentId": "85061693353c"
+    },
+    {
+      "id": "fda8f97e86ec",
+      "title": "NordVPN Coupons: 75% Off + 3 Months Free in January 2027",
+      "link": "https://www.wired.com/story/nordvpn-coupon/",
+      "description": "Save up to 77% on 2-year plans and get 3 free months with our NordVPN discount codes.",
+      "thumbnail": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
+      "source": "Wired",
+      "publishedAt": "2027-01-02T06:00:00.000Z",
       "categories": [
         "tech"
       ],
-      "publishedAt": "2026-12-26T00:09:41.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/TQv-VaBpuqk/hq720.jpg",
-      "videoId": "TQv-VaBpuqk",
-      "views": 337987,
-      "video": true
+      "author": "Molly Higgins",
+      "contentId": "fda8f97e86ec"
     },
     {
-      "title": "11 Times Humanity Won in 2026",
-      "link": "https://www.youtube.com/watch?v=vsZs9ONwcJE",
-      "source": "ColdFusion",
-      "category": "tech",
+      "id": "4325c629f1e5",
+      "title": "Wayfair Coupons: Up to 80% Off January 2027",
+      "link": "https://www.wired.com/story/wayfair-promo-code/",
+      "description": "Get 10% off with Wayfair promo code, up to 80% off furniture, and more top coupons.",
+      "thumbnail": "https://media.wired.com/photos/67b63b969468ebbf8f0cbc7d/master/pass/WIRED-Coupons-R2_5.png",
+      "source": "Wired",
+      "publishedAt": "2027-01-02T06:00:00.000Z",
+      "categories": [
+        "programming",
+        "tech"
+      ],
+      "author": "Molly Higgins",
+      "contentId": "4325c629f1e5"
+    },
+    {
+      "id": "2ed396617be2",
+      "title": "Nike Promo Codes and Discounts: 30% for January 2027",
+      "link": "https://www.wired.com/story/nike-promo-code/",
+      "description": "Check out our deals for Nike this January 2027, including 15% off select purchases.",
+      "thumbnail": "https://media.wired.com/photos/66ea076ea6cbbaa16c12af30/master/pass/WIRED-Coupons-12.jpg",
+      "source": "Wired",
+      "publishedAt": "2027-01-02T06:00:00.000Z",
       "categories": [
         "tech"
       ],
-      "publishedAt": "2026-12-31T14:49:39.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/vsZs9ONwcJE/hq720.jpg",
-      "videoId": "vsZs9ONwcJE",
-      "views": 277221,
-      "video": true
+      "author": "Boutayna Chokrane",
+      "contentId": "2ed396617be2"
     },
     {
-      "title": "You Win: Here's Every Riley Ad Spot from 2026",
-      "link": "https://www.youtube.com/watch?v=BbhcHbI4l7M",
-      "source": "Linus Tech Tips",
-      "category": "hardware",
+      "id": "cdcb225d95fc",
+      "title": "Udemy Coupon Codes: 20% Off January 2027",
+      "link": "https://www.wired.com/story/udemy-promo-code/",
+      "description": "Learn new skills for less. Discover how to apply a promo code for Udemy, find verified online discounts, and save on professional development.",
+      "thumbnail": "https://media.wired.com/photos/67b63b967f8fc45af4896200/master/pass/WIRED-Coupons-R2_7.png",
+      "source": "Wired",
+      "publishedAt": "2027-01-02T06:00:00.000Z",
       "categories": [
-        "hardware"
+        "programming",
+        "tech"
       ],
-      "publishedAt": "2026-12-31T17:59:09.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/BbhcHbI4l7M/hq720.jpg",
-      "videoId": "BbhcHbI4l7M",
-      "views": 205532,
-      "video": true
+      "author": "Molly Higgins",
+      "contentId": "cdcb225d95fc"
     },
     {
-      "title": "The Most Rugged Laptop!",
-      "link": "https://www.youtube.com/watch?v=4Q296SM0yss",
-      "source": "Linus Tech Tips",
-      "category": "hardware",
+      "id": "7f25f8e754ab",
+      "title": "Lenovo Coupon Codes: 15% Off in January 2027",
+      "link": "https://www.wired.com/story/lenovo-coupon-code/",
+      "description": "Whether you’re shopping for a ThinkPad, Yoga laptop, or Legion gaming PC, these Lenovo discount codes and promotions can help you save big on your next tech upgrade.",
+      "thumbnail": "https://media.wired.com/photos/67b63b909468ebbf8f0cbc77/master/pass/WIRED-Coupons-R2_8.png",
+      "source": "Wired",
+      "publishedAt": "2027-01-02T06:00:00.000Z",
       "categories": [
-        "hardware"
+        "hardware",
+        "gaming",
+        "tech"
       ],
-      "publishedAt": "2026-12-29T17:57:46.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/4Q296SM0yss/hq720.jpg",
-      "videoId": "4Q296SM0yss",
-      "views": 142677,
-      "video": true
+      "author": "Luke Larsen",
+      "contentId": "7f25f8e754ab"
     },
     {
-      "title": "The BEST phone of 2026 is...",
-      "link": "https://www.youtube.com/watch?v=JubXeaZX2gs",
-      "source": "Android Authority",
-      "category": "mobile",
+      "id": "28a412df0787",
+      "title": "Newegg Promo Codes and Coupons for January 2027",
+      "link": "https://www.wired.com/story/newegg-promo-code/",
+      "description": "Enjoy up to 10% off your entire order with today’s Newegg promo code and discount codes. Save with the latest deals for gaming PCs, laptops, and computer parts.",
+      "thumbnail": "https://media.wired.com/photos/66ea077039cb65abef27cd6f/master/pass/WIRED-Coupons-9.jpg",
+      "source": "Wired",
+      "publishedAt": "2027-01-02T06:00:00.000Z",
       "categories": [
+        "programming",
+        "gaming",
+        "tech"
+      ],
+      "author": "Molly Higgins",
+      "contentId": "28a412df0787"
+    },
+    {
+      "id": "485e38c74f4e",
+      "title": "LegalZoom Promo Code: Exclusive 10% Off LLC Formations",
+      "link": "https://www.wired.com/story/legalzoom-promo-code/",
+      "description": "Save on top services at LegalZoom, like LLC registration, incorporation, estate plans, and more with coupons and deals from WIRED.",
+      "thumbnail": "https://media.wired.com/photos/67b63b9b7d355db73b38e0c2/master/pass/WIRED-Coupons-R2_11.png",
+      "source": "Wired",
+      "publishedAt": "2027-01-02T06:00:00.000Z",
+      "categories": [
+        "programming",
+        "tech"
+      ],
+      "author": "Molly Higgins",
+      "contentId": "485e38c74f4e"
+    },
+    {
+      "id": "687b7ba02e9e",
+      "title": "H&R Block Coupon: 25% Off DIY + Tax Pro Assist",
+      "link": "https://www.wired.com/story/hr-block-coupon/",
+      "description": "Save over 25% when you opt for H&R Block’s free online offering, plus a tax pro review.",
+      "thumbnail": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg",
+      "source": "Wired",
+      "publishedAt": "2027-01-02T06:00:00.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "Molly Higgins",
+      "contentId": "687b7ba02e9e"
+    },
+    {
+      "id": "e5530dd7b5ff",
+      "title": "Verizon Promo Codes: $200 Verizon Gift Cards | January 2027",
+      "link": "https://www.wired.com/story/verizon-promo-code/",
+      "description": "Ready for an upgrade? Apply our latest promotional codes today and choose a select service plan to score a discount with Verizon.",
+      "thumbnail": "https://media.wired.com/photos/66ea076e97780c31bf362cf9/master/pass/WIRED-Coupons-14.jpg",
+      "source": "Wired",
+      "publishedAt": "2027-01-02T06:00:00.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "Molly Higgins",
+      "contentId": "e5530dd7b5ff"
+    },
+    {
+      "id": "ba04824536d3",
+      "title": "HP Coupon Codes and Deals January 2027",
+      "link": "https://www.wired.com/story/hp-coupon-code/",
+      "description": "Save up to 60%, plus an extra 20% with HP promo codes for laptops, printers, PCs, and more tech.",
+      "thumbnail": "https://media.wired.com/photos/67b63b9079f27a355461c964/master/pass/WIRED-Coupons-R2_2.png",
+      "source": "Wired",
+      "publishedAt": "2027-01-02T06:00:00.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "Luke Larsen",
+      "contentId": "ba04824536d3"
+    },
+    {
+      "id": "35040a8130e8",
+      "title": "AT&T Promo Codes: $50 Off This January 2027",
+      "link": "https://www.wired.com/story/att-promo-code/",
+      "description": "Whether you’re looking to upgrade your internet or get the latest phone, we’ve got you covered with our selection of AT&T coupons and deals.",
+      "thumbnail": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
+      "source": "Wired",
+      "publishedAt": "2027-01-02T06:00:00.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "Kat Merck",
+      "contentId": "35040a8130e8"
+    },
+    {
+      "id": "49a0c1f1a81c",
+      "title": "Stewart Brand Has Died",
+      "link": "http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.html",
+      "description": "15 points · 1 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2027-01-02T05:40:22.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "notfried",
+      "contentId": "49a0c1f1a81c"
+    },
+    {
+      "id": "f2a2d7621df2",
+      "title": "APOD: 2027 January 2 – Galaxies in Space",
+      "link": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+      "description": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written",
+      "thumbnail": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/iss072e574593_DonPetit4096.jpg?w=4096&h=2731&fit=clip",
+      "source": "NASA Breaking News",
+      "publishedAt": "2027-01-02T05:05:00.000Z",
+      "categories": [
+        "science"
+      ],
+      "author": null,
+      "contentId": "f2a2d7621df2"
+    },
+    {
+      "id": "52c0cbb9f09b",
+      "title": "James Cameron’s R-Rated 137-Minute Sci-Fi Action Masterpiece Officially Lands on Peacock",
+      "link": "https://www.polygon.com/aliens-james-cameron-peacock-streaming/",
+      "description": "James Cameron’s 1986 film Aliens is now on Peacock. Watch it and relive the epic final battle with the alien queen.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/bishop-the-android-from-aliens.jpg",
+      "source": "Polygon",
+      "publishedAt": "2027-01-02T04:47:56.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Brian VanHooker",
+      "contentId": "52c0cbb9f09b"
+    },
+    {
+      "id": "91c4c80043ba",
+      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "link": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "description": "17 points · 4 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2027-01-02T04:43:15.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "Jimmc414",
+      "contentId": "91c4c80043ba"
+    },
+    {
+      "id": "18ac99919a92",
+      "title": "How Many Units Should Be in the Metric System? Even NIST Experts Disagree",
+      "link": "https://www.nist.gov/blogs/taking-measure/how-many-units-should-be-metric-system-even-nist-experts-disagree",
+      "description": "7 points · 5 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2027-01-02T04:43:06.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "Jimmc414",
+      "contentId": "18ac99919a92"
+    },
+    {
+      "id": "2a572ccdcdf5",
+      "title": "iOS 27 basically turns your iPhone and AirPods into an Apple Watch at the gym",
+      "link": "https://9to5mac.com/2027/01/01/ios-27-basically-turns-your-iphone-and-airpods-into-an-apple-watch-at-the-gym/",
+      "description": "GymKit has been one of Apple Watch’s smartest fitness features since it launched in 2017. Tap your watch to compatible gym equipment, and Apple Watch shares your heart rate while the machine sends back metrics like distance, incline, pace, and calories. With iOS 27, Apple is expanding that idea beyo",
+      "thumbnail": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/iOS-27-GymKit-iPhone.webp?w=1600",
+      "source": "9to5Mac",
+      "publishedAt": "2027-01-02T04:32:46.000Z",
+      "categories": [
+        "hardware",
         "mobile"
       ],
-      "publishedAt": "2026-12-16T14:00:00.000Z",
-      "publishedLabel": null,
-      "thumbnail": "https://i.ytimg.com/vi/JubXeaZX2gs/hq720.jpg",
-      "videoId": "JubXeaZX2gs",
-      "views": 104660,
-      "video": true
+      "author": "Zac Hall",
+      "contentId": "2a572ccdcdf5"
+    },
+    {
+      "id": "d36797302681",
+      "title": "Ryan Gosling’s R-Rated 164-Minute Sci-Fi Flop Officially Lands on Netflix",
+      "link": "https://www.polygon.com/blade-runner-2049-streaming-netflix-january-2027/",
+      "description": "Ryan Gosling and Harrison Ford’s Blade Runner 2049 struggled in theaters but found a second life on streaming. Now, Denis Villeneuve’s sci-fi epic is",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/blade-runner-2049-ryan-gosling.png",
+      "source": "Polygon",
+      "publishedAt": "2027-01-02T04:28:31.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Jenna Anderson",
+      "contentId": "d36797302681"
+    },
+    {
+      "id": "284425336cdb",
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "link": "https://ghost.hack.build/",
+      "description": "64 points · 16 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2027-01-02T04:13:42.000Z",
+      "categories": [
+        "gaming",
+        "programming"
+      ],
+      "author": "virgilvox",
+      "contentId": "284425336cdb"
+    },
+    {
+      "id": "f1ddee8b1602",
+      "title": "5 Classic Nintendo Games That Are So Good They Never Need a Remake",
+      "link": "https://www.polygon.com/classic-nintendo-games-no-remakes/",
+      "description": "Remakes and remasters are all the rage, but five classics from Nintendo are good enough that no one ever needs to bother trying to improve them.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda-ocarina-4.jpg",
+      "source": "Polygon",
+      "publishedAt": "2027-01-02T04:07:17.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Jason Venter",
+      "contentId": "f1ddee8b1602"
+    },
+    {
+      "id": "3308ebd0ab15",
+      "title": "10 Years Later, J.J. Abrams' Near-Perfect Space Sci-Fi is Officially Free to Stream",
+      "link": "https://www.polygon.com/star-trek-beyond-streaming-tubi-january-2027/",
+      "description": "There are plenty of 'Star Trek' films to watch. But there is one that stands apart as one of the best and it is now streaming on Tubi!",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/star-trek-beyond-1.jpg",
+      "source": "Polygon",
+      "publishedAt": "2027-01-02T04:03:35.000Z",
+      "categories": [
+        "science",
+        "gaming"
+      ],
+      "author": "Rachel Leishman",
+      "contentId": "3308ebd0ab15"
+    },
+    {
+      "id": "76ffd407882f",
+      "title": "A Ridiculous Weather-Related Bug Helped Define the Combat in Mewgenics",
+      "link": "https://www.polygon.com/mewgenics-radical-rat-rain-bug-combat/",
+      "description": "Edmund McMillen and Tyler Glaiel explain how a rain bug left Mewgenics’ Radical Rat boss with nothing to throw, and what it taught them.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/mewgenics.JPG",
+      "source": "Polygon",
+      "publishedAt": "2027-01-02T03:17:23.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Rebecca Corgan",
+      "contentId": "76ffd407882f"
+    },
+    {
+      "id": "2751f2d431cb",
+      "title": "Zelda: Breath of the Wild Officially Saved Nintendo's Franchise",
+      "link": "https://www.polygon.com/legend-of-zelda-breath-of-the-wild-saved-the-series/",
+      "description": "Two former Nintendo marketing leads said that The Legend of Zelda series was in rough shape before Breath of the Wild.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/ar4sz-1.jpg",
+      "source": "Polygon",
+      "publishedAt": "2027-01-02T03:15:20.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Elijah Gonzalez",
+      "contentId": "2751f2d431cb"
+    },
+    {
+      "id": "2c7529ffa5bf",
+      "title": "New Doom Team Game and Wolfenstein 3 Are Officially Coming From Xbox",
+      "link": "https://www.polygon.com/wolfenstein-3-doom-new-xbox-games/",
+      "description": "id Software and MachineGames are working on new games for Xbox, including a proper Wolfenstein 3.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25487321/doom_dark_ages.jpg",
+      "source": "Polygon",
+      "publishedAt": "2027-01-02T02:30:20.000Z",
+      "categories": [
+        "programming",
+        "gaming"
+      ],
+      "author": "Ashely Claudino",
+      "contentId": "2c7529ffa5bf"
+    },
+    {
+      "id": "07b7f58bb826",
+      "title": "Pokémon Go Treecko Community Day Classic guide",
+      "link": "https://www.polygon.com/pokemon-go-treecko-community-day-classic-sceptile-moveset/",
+      "description": "Here's everything you need to know about Pokémon Go's Treecko Community Day Classic event, including Sceptile's best moveset and the event bonuses.",
+      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jlee_261221_1001_pogo_treeckocd.jpg",
+      "source": "Polygon",
+      "publishedAt": "2027-01-02T02:01:21.000Z",
+      "categories": [
+        "gaming"
+      ],
+      "author": "Julia Lee",
+      "contentId": "07b7f58bb826"
+    },
+    {
+      "id": "064c146d85dc",
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "link": "https://www.petervijeh.com/projects/iran-strike",
+      "description": "214 points · 118 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2027-01-02T01:59:26.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "p-s-v",
+      "contentId": "064c146d85dc"
+    },
+    {
+      "id": "93929e21d55d",
+      "title": "Snap's $350 million settlement includes increased protections from online predators",
+      "link": "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/",
+      "description": "NC Attorney General Jeff Jackson provided more info on the various changes Snap will make for teen users.",
+      "thumbnail": "https://www.engadget.com/img/gallery/snaps-recent-350-million-settlement-includes-increased-protections-from-online-predators/l-intro-1798838986.jpg",
+      "source": "Engadget",
+      "publishedAt": "2027-01-02T01:39:00.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "staff@engadget.com (Billy Steele)",
+      "contentId": "93929e21d55d"
+    },
+    {
+      "id": "e95e6495008e",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "description": "151 points · 72 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2027-01-02T01:14:47.000Z",
+      "categories": [
+        "ai",
+        "programming"
+      ],
+      "author": "simonw",
+      "contentId": "e95e6495008e"
+    },
+    {
+      "id": "58313cad2827",
+      "title": "OpenAudible has been discontinued",
+      "link": "https://openaudible.org/",
+      "description": "63 points · 31 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2027-01-02T00:52:42.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "lousando",
+      "contentId": "58313cad2827"
+    },
+    {
+      "id": "da83616f6699",
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "link": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+      "description": "60 points · 28 comments",
+      "thumbnail": null,
+      "source": "Hacker News",
+      "publishedAt": "2027-01-01T23:40:58.000Z",
+      "categories": [
+        "programming"
+      ],
+      "author": "fredric-cover",
+      "contentId": "da83616f6699"
     },
     {
       "id": "7b61e7ebbfeb",
@@ -465,6 +955,20 @@
       ],
       "author": "Zac Hall",
       "contentId": "7b61e7ebbfeb"
+    },
+    {
+      "id": "4ea137df29ab",
+      "title": "Today’s NYT Strands Hints, Spangram and Answers for Saturday, Jan. 2, #1035",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-january-2-puzzle-1035/",
+      "description": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1035 on Saturday, Jan. 2.",
+      "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
+      "source": "CNET",
+      "publishedAt": "2027-01-01T23:34:32.000Z",
+      "categories": [
+        "tech"
+      ],
+      "author": "Gael Cooper",
+      "contentId": "4ea137df29ab"
     },
     {
       "id": "1f71f1820bce",
@@ -500,7 +1004,7 @@
       "id": "b18fd62b6771",
       "title": "Is there anything left in the dream of cold fusion?",
       "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
-      "description": "33 points · 24 comments",
+      "description": "83 points · 137 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2027-01-01T22:25:11.000Z",
@@ -514,7 +1018,7 @@
       "id": "451502b9fd8f",
       "title": "Weirdstuff Warehouse Reopens",
       "link": "https://weirdstuff.com/",
-      "description": "21 points · 6 comments",
+      "description": "67 points · 22 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2027-01-01T22:17:40.000Z",
@@ -611,24 +1115,10 @@
       "contentId": "42bdcfd11a33"
     },
     {
-      "id": "af30eb15b52f",
-      "title": "8 New TV Shows to Watch This Weekend on Netflix, Paramount, and Peacock (January 1 – 3)",
-      "link": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-january-1-3/",
-      "description": "In this week's TV column, there's an intriguing doppelganger thriller, the return of a beloved police procedural, and more.",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/thetwin_001-d0db53cfe3758154f1d086a36ec059d6.png",
-      "source": "Polygon",
-      "publishedAt": "2027-01-01T21:00:21.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Maria Loreto",
-      "contentId": "af30eb15b52f"
-    },
-    {
       "id": "16424d3f7c68",
       "title": "Detecting speech without AI in just 18 KiB of C",
       "link": "https://arxiv.org/abs/2612.49265",
-      "description": "90 points · 20 comments",
+      "description": "195 points · 32 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2027-01-01T20:54:03.000Z",
@@ -643,7 +1133,7 @@
       "id": "fc8b7ec607a9",
       "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
       "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
-      "description": "115 points · 29 comments",
+      "description": "202 points · 67 comments",
       "thumbnail": null,
       "source": "Hacker News",
       "publishedAt": "2027-01-01T20:14:16.000Z",
@@ -652,20 +1142,6 @@
       ],
       "author": "ChrisArchitect",
       "contentId": "fc8b7ec607a9"
-    },
-    {
-      "id": "62847ff438bd",
-      "title": "Fil-C's Legacy Capability Models",
-      "link": "https://fil-c.org/legacy_capability_models",
-      "description": "52 points · 2 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2027-01-01T20:03:12.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "pizlonator",
-      "contentId": "62847ff438bd"
     },
     {
       "id": "f9ed36b88d32",
@@ -710,34 +1186,6 @@
       "contentId": "87e6df04ef0c"
     },
     {
-      "id": "da287dee4e47",
-      "title": "3 Underrated Sci-Fi Movies on Netflix That Are 10/10 Masterpieces",
-      "link": "https://www.polygon.com/3-sci-fi-masterpieces-netflix-watch-january-2027/",
-      "description": "A time-traveling hitman, a city-leveling monster, and a hungry UFO: stream these three sci-fi masterpieces on Netflix in January 2027.",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23055440/image_w1280__1_.jpg",
-      "source": "Polygon",
-      "publishedAt": "2027-01-01T19:00:21.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Maria Loreto",
-      "contentId": "da287dee4e47"
-    },
-    {
-      "id": "6026a48455d9",
-      "title": "2026 Letter",
-      "link": "https://danwang.co/2026-letter/",
-      "description": "36 points · 3 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2027-01-01T18:57:19.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "tangled",
-      "contentId": "6026a48455d9"
-    },
-    {
       "id": "cf0de158900a",
       "title": "Tell HN: Travis CI shutting down by July 2027",
       "link": "https://news.ycombinator.com/item?id=51150413",
@@ -779,20 +1227,6 @@
       ],
       "author": "Amanda Caswell",
       "contentId": "368a4050709b"
-    },
-    {
-      "id": "f86a6e97c1d1",
-      "title": "Ask HN: Print magazines worth supporting?",
-      "link": "https://news.ycombinator.com/item?id=51149801",
-      "description": "",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2027-01-01T18:06:48.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "hentrep",
-      "contentId": "f86a6e97c1d1"
     },
     {
       "id": "4db02d5414d5",
@@ -870,34 +1304,6 @@
       "contentId": "f41bdc3a29b9"
     },
     {
-      "id": "2d6c79949b34",
-      "title": "TRELLIS.3",
-      "link": "https://microsoft.github.io/TRELLIS.3/",
-      "description": "616 points · 206 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2027-01-01T17:06:58.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "lasajar",
-      "contentId": "2d6c79949b34"
-    },
-    {
-      "id": "973e06c9e8ec",
-      "title": "‘Dracula,’ ‘Frankenstein,’ and More Classics Officially Enter the Public Domain in 2027",
-      "link": "https://www.polygon.com/public-domain-list-2027/",
-      "description": "Discover the movies, books, and characters entering the U.S. public domain in 2027, including the 1931 films Dracula and Frankenstein.",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/dracula_-prince-of-darkness-1966-original-trailer-hd-1080p-2-10-screenshot.jpg",
-      "source": "Polygon",
-      "publishedAt": "2027-01-01T17:00:22.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Aimee Hart",
-      "contentId": "973e06c9e8ec"
-    },
-    {
       "id": "5090f6b18d17",
       "title": "SPACs are back, and robot makers are lining up to use them",
       "link": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
@@ -926,21 +1332,6 @@
       ],
       "author": "Jesse Schedeen",
       "contentId": "50d5f2a8aadd"
-    },
-    {
-      "id": "d40d7167de36",
-      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
-      "link": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
-      "description": "28 points · 0 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2027-01-01T16:58:18.000Z",
-      "categories": [
-        "opensource",
-        "programming"
-      ],
-      "author": "titusblair",
-      "contentId": "d40d7167de36"
     },
     {
       "id": "953292800cf8",
@@ -988,36 +1379,6 @@
       "contentId": "083f9d899906"
     },
     {
-      "id": "511a81fa11bc",
-      "title": "Newer Claude seems more willing to implement user tracking",
-      "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-      "description": "234 points · 82 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2027-01-01T16:38:30.000Z",
-      "categories": [
-        "ai",
-        "privacy",
-        "programming"
-      ],
-      "author": "ModelForge",
-      "contentId": "511a81fa11bc"
-    },
-    {
-      "id": "ae1f821a8a66",
-      "title": "Chongqing on Cyberpunk 35mm",
-      "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
-      "description": "190 points · 48 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2027-01-01T16:32:13.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "zdw",
-      "contentId": "ae1f821a8a66"
-    },
-    {
       "id": "53fa3c754078",
       "title": "Meet Blood, an agent-first programming language coders actually enjoy",
       "link": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
@@ -1034,20 +1395,6 @@
       "contentId": "53fa3c754078"
     },
     {
-      "id": "c1ccf36b2316",
-      "title": "6K Monitors",
-      "link": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
-      "description": "33 points · 33 comments",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2027-01-01T16:26:24.000Z",
-      "categories": [
-        "programming"
-      ],
-      "author": "edward",
-      "contentId": "c1ccf36b2316"
-    },
-    {
       "id": "fbe082c18bcc",
       "title": "Anthropic's ongoing privacy firestorm tests the case for locally run AI",
       "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models",
@@ -1062,36 +1409,6 @@
       ],
       "author": "Sayem Ahmed",
       "contentId": "fbe082c18bcc"
-    },
-    {
-      "id": "5177961731d2",
-      "title": "Show HN: Big Dill – Pickleball in the browser",
-      "link": "https://playbigdill.com/",
-      "description": "",
-      "thumbnail": null,
-      "source": "Hacker News",
-      "publishedAt": "2027-01-01T16:00:33.000Z",
-      "categories": [
-        "gaming",
-        "programming"
-      ],
-      "author": "zhengmingw",
-      "contentId": "5177961731d2"
-    },
-    {
-      "id": "4e9925accca5",
-      "title": "10 Best Sci-Fi and Fantasy TV Shows of 2026, Ranked",
-      "link": "https://www.polygon.com/best-science-fiction-fantasy-tv-shows-2026/",
-      "description": "From epic fantasy adventures to ambitious sci-fi dramas, these are the 10 best science fiction and fantasy TV shows of 2026, ranked.",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/01/peter-claffey-dexter-sol-ansell-1.jpg",
-      "source": "Polygon",
-      "publishedAt": "2027-01-01T16:00:21.000Z",
-      "categories": [
-        "science",
-        "gaming"
-      ],
-      "author": "Sam Nelson",
-      "contentId": "4e9925accca5"
     },
     {
       "id": "7bbc066d7e5f",
@@ -1170,20 +1487,6 @@
       "contentId": "aecf685507d8"
     },
     {
-      "id": "ebfc9f1058b0",
-      "title": "2026’s Most Overlooked R-Rated Sci-Fi Thriller Is Now Streaming on HBO Max",
-      "link": "https://www.polygon.com/onslaught-2026-streaming-release-hbo-max/",
-      "description": "Director Adam Wingard's most recent horror-thriller may still find its footing.",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/onslaught-4.jpg",
-      "source": "Polygon",
-      "publishedAt": "2027-01-01T15:00:21.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Aimee Hart",
-      "contentId": "ebfc9f1058b0"
-    },
-    {
       "id": "5052687bd790",
       "title": "No Dumb Questions: What is an MCP server and why do I care?",
       "link": "https://stackoverflow.blog/2027/01/01/no-dumb-questions-mcp/",
@@ -1231,20 +1534,6 @@
       "contentId": "05b5244a14b6"
     },
     {
-      "id": "4952682282ee",
-      "title": "How to Join the Vindictus: Defying Fate Open Beta Test",
-      "link": "https://www.polygon.com/vindictus-defying-fate-open-beta-details/",
-      "description": "PC and PS5 players can dive into Vindictus: Defying Fate via its open beta test, starting on January 6, 2027.",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2027/01/untitled-design---2027-01-01t125655-077-97704529765738f8c43708ab9c2e03c3.jpg",
-      "source": "Polygon",
-      "publishedAt": "2027-01-01T14:30:21.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Polygon Advertiser Content",
-      "contentId": "4952682282ee"
-    },
-    {
       "id": "21397c6f677d",
       "title": "LibreCodec adds free native Windows support for HEVC and AV1 along with hundreds of video, image, and audio formats",
       "link": "https://www.tomshardware.com/software/windows/librecodec-adds-free-native-windows-support-for-hevc-and-av1-along-with-hundreds-of-video-image-and-audio-formats-software-can-also-act-as-a-drop-in-replacement-for-community-codec-packs",
@@ -1272,20 +1561,6 @@
       ],
       "author": "Ryan Christoffel",
       "contentId": "ace99b286975"
-    },
-    {
-      "id": "8a52eec6a84e",
-      "title": "BG3's Romances Finally Get a Fan-Demanded Update After 3 Years",
-      "link": "https://www.polygon.com/baldurs-gate-3-romance-mod-romantic-pursuits/",
-      "description": "Romantic Pursuits lets you share a bedroll with your Baldur’s Gate 3 partner during long rests, with approval checks and new companion lines.",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/08/bg3-love.jpg",
-      "source": "Polygon",
-      "publishedAt": "2027-01-01T14:00:21.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Rebecca Corgan",
-      "contentId": "8a52eec6a84e"
     },
     {
       "id": "8ae0750b5fdb",
@@ -1435,90 +1710,6 @@
       "contentId": "90df638d1f12"
     },
     {
-      "id": "680490b11c3d",
-      "title": "Hyte Y50 Review: A PC Case With Endless Aura",
-      "link": "https://www.wired.com/review/hyte-y50/",
-      "description": "Hyte brings its iconic fishbowl design under $100 with many of the top features in tow.",
-      "thumbnail": "https://media.wired.com/photos/6b30ba833aa86e463c042af1/master/pass/Review--Hyte-Y50-RGB-Essential-Aesthetics-Case.jpg",
-      "source": "Wired",
-      "publishedAt": "2027-01-01T12:00:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Jon Martindale",
-      "contentId": "680490b11c3d"
-    },
-    {
-      "id": "82430daa5267",
-      "title": "Best Humidifier for Home, Travel & More (2026)",
-      "link": "https://www.wired.com/story/best-humidifiers/",
-      "description": "From a quiet-looking bedroom pick to a warm-mist model for cold nights, these are the humidifiers I’d use again.",
-      "thumbnail": "https://media.wired.com/photos/6b25cac6e8a605bae26b5ded/master/pass/The-Best-Humidifiers-for-Dry-Winter-Air.jpg",
-      "source": "Wired",
-      "publishedAt": "2027-01-01T11:34:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Molly Higgins",
-      "contentId": "82430daa5267"
-    },
-    {
-      "id": "51d75e3a339d",
-      "title": "Best Portable Blenders of 2027: Ninja, Nutribullet",
-      "link": "https://www.wired.com/story/best-portable-blenders-2027/",
-      "description": "We tested eight cordless blenders on protein shakes, frozen fruit, and picnic margaritas. Only one turned ice cubes into fluffy snow without a running start.",
-      "thumbnail": "https://media.wired.com/photos/6b29f345b19646b1c0eb802a/master/pass/The-Best-Portable-Blenders-Can-Finally-Crush-Ice.jpg",
-      "source": "Wired",
-      "publishedAt": "2027-01-01T11:09:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Matthew Korfhage",
-      "contentId": "51d75e3a339d"
-    },
-    {
-      "id": "f58095a9912a",
-      "title": "The 50 Most Anticipated Games of 2027",
-      "link": "https://www.polygon.com/most-anticipated-games-2027/",
-      "description": "The most anticipated games of 2027 include new AAA hits like God of War Laufey and FF7 Revelation in addition to plenty of breakout indies.",
-      "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fable-key-art-79ae275c0bbdd48876f07a89c69ee792.jpg",
-      "source": "Polygon",
-      "publishedAt": "2027-01-01T11:00:21.000Z",
-      "categories": [
-        "gaming"
-      ],
-      "author": "Ari Notis",
-      "contentId": "f58095a9912a"
-    },
-    {
-      "id": "dea9809e4b03",
-      "title": "The 17 Best EVs Coming in 2027",
-      "link": "https://www.wired.com/story/best-evs-coming-in-2027/",
-      "description": "With a slew of new electrics from Ford, Mercedes, BMW, Slate, BYD, and Xiaomi—among others—arriving this year, EV fans are spoiled for choice. Here are the incoming rides we’re most excited about.",
-      "thumbnail": "https://media.wired.com/photos/6b197dc07d6b2fd301d227d7/master/pass/120926-Best%20EV%2027.jpg",
-      "source": "Wired",
-      "publishedAt": "2027-01-01T10:30:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Jeremy White",
-      "contentId": "dea9809e4b03"
-    },
-    {
-      "id": "139664b0bd68",
-      "title": "How to Start (and Keep) a Healthy Habit (2027)",
-      "link": "https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit/",
-      "description": "Whether you want to run a marathon or learn to play the guitar, here’s how to set yourself up for success.",
-      "thumbnail": "https://media.wired.com/photos/6b28c8ad3b7ff4297f78c6ac/master/pass/GettyImages-2282015552.jpg",
-      "source": "Wired",
-      "publishedAt": "2027-01-01T10:00:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Scott Gilbertson",
-      "contentId": "139664b0bd68"
-    },
-    {
       "id": "e4da0e864a27",
       "title": "Until breathing feels good",
       "link": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
@@ -1547,147 +1738,6 @@
       ],
       "author": "Dan Olds",
       "contentId": "c37e7cf57f37"
-    },
-    {
-      "id": "a31c5a2f13ad",
-      "title": "50% Off DoorDash Promo Code | January 2027",
-      "link": "https://www.wired.com/story/doordash-promo-code/",
-      "description": "Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.",
-      "thumbnail": "https://media.wired.com/photos/66ea0770c0b39dc87b71207a/master/pass/WIRED-Coupons-10.jpg",
-      "source": "Wired",
-      "publishedAt": "2027-01-01T06:00:00.000Z",
-      "categories": [
-        "programming",
-        "tech"
-      ],
-      "author": "Molly Higgins",
-      "contentId": "a31c5a2f13ad"
-    },
-    {
-      "id": "a06fb1564f92",
-      "title": "Top Home Depot Promo Codes: 30% Off in January 2027",
-      "link": "https://www.wired.com/story/home-depot-promo-code/",
-      "description": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this January.",
-      "thumbnail": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
-      "source": "Wired",
-      "publishedAt": "2027-01-01T06:00:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Molly Higgins",
-      "contentId": "a06fb1564f92"
-    },
-    {
-      "id": "3dfbb4f144f5",
-      "title": "Peacock Promo Codes: 40% Off January 2027",
-      "link": "https://www.wired.com/story/peacock-promo-code/",
-      "description": "Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED.",
-      "thumbnail": "https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg",
-      "source": "Wired",
-      "publishedAt": "2027-01-01T06:00:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Molly Higgins",
-      "contentId": "3dfbb4f144f5"
-    },
-    {
-      "id": "fa7bd899cbd5",
-      "title": "TurboTax Full Service Coupons This January 2027",
-      "link": "https://www.wired.com/story/turbotax-coupon/",
-      "description": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
-      "thumbnail": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
-      "source": "Wired",
-      "publishedAt": "2027-01-01T06:00:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Molly Higgins",
-      "contentId": "fa7bd899cbd5"
-    },
-    {
-      "id": "fca00337d947",
-      "title": "Disney Plus Discount Codes: 52% Off January 2027",
-      "link": "https://www.wired.com/story/disney-plus-discounts/",
-      "description": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
-      "thumbnail": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg",
-      "source": "Wired",
-      "publishedAt": "2027-01-01T06:00:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Molly Higgins",
-      "contentId": "fca00337d947"
-    },
-    {
-      "id": "6f8030cf72b1",
-      "title": "Columbia Promo Codes: 15% Off | January 2027",
-      "link": "https://www.wired.com/story/columbia-promo-code/",
-      "description": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
-      "thumbnail": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
-      "source": "Wired",
-      "publishedAt": "2027-01-01T06:00:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Boutayna Chokrane",
-      "contentId": "6f8030cf72b1"
-    },
-    {
-      "id": "5104bc0794ab",
-      "title": "Google Workspace Promo Codes: 14% Off for January 2027",
-      "link": "https://www.wired.com/story/google-workspace-promo-code/",
-      "description": "Boost your productivity and save with exclusive Google Workspace coupons from WIRED. Get up to 14% off plans for three months, including Starter, Standard, and Plus tiers.",
-      "thumbnail": "https://media.wired.com/photos/67b63b967f8fc45af4896200/master/pass/WIRED-Coupons-R2_7.png",
-      "source": "Wired",
-      "publishedAt": "2027-01-01T06:00:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Luke Larsen",
-      "contentId": "5104bc0794ab"
-    },
-    {
-      "id": "a719a956ac24",
-      "title": "Paramount+ Coupon Codes and Deals for January 2027",
-      "link": "https://www.wired.com/story/paramount-plus-coupon-code/",
-      "description": "Save on streaming with the latest Paramount+ promo codes and deals, including 50% off subscriptions, free trials, and more.",
-      "thumbnail": "https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png",
-      "source": "Wired",
-      "publishedAt": "2027-01-01T06:00:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Molly Higgins",
-      "contentId": "a719a956ac24"
-    },
-    {
-      "id": "56752307a5a2",
-      "title": "B&H Photo Promo Codes and Deals This January 2027",
-      "link": "https://www.wired.com/story/bh-photo-coupon/",
-      "description": "Enjoy top deals on cameras, computers, and tech essentials at B&H Photo.",
-      "thumbnail": "https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg",
-      "source": "Wired",
-      "publishedAt": "2027-01-01T06:00:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Gear Team",
-      "contentId": "56752307a5a2"
-    },
-    {
-      "id": "a7391b06f0ea",
-      "title": "Chewy Promo Codes: 50% Off January 2027",
-      "link": "https://www.wired.com/story/chewy-promo-code/",
-      "description": "Explore Chewy coupon codes for $30 off, $20 off your first order of $49, 50% off pet food, and more January 2027 discounts.",
-      "thumbnail": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg",
-      "source": "Wired",
-      "publishedAt": "2027-01-01T06:00:00.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Molly Higgins",
-      "contentId": "a7391b06f0ea"
     },
     {
       "id": "33eb78292e99",
@@ -2316,20 +2366,6 @@
       ],
       "author": "Eric Song",
       "contentId": "369317fe1547"
-    },
-    {
-      "id": "c57f99f01f8a",
-      "title": "HBO Max, Paramount+ subscribers can now access select shows from both streamers",
-      "link": "https://9to5mac.com/2026/12/31/hbo-max-paramount-subscribers-can-now-access-select-shows-from-both-streamers/",
-      "description": "Skydance is the new owner of both HBO Max and Paramount+, with plans to eventually merge the services. As a first step, select shows from each streaming service are now available across both. more…",
-      "thumbnail": "https://9to5mac.com/wp-content/uploads/sites/6/2026/03/hbo-max-paramount-plus-apps.jpg?quality=82&strip=all&w=1600",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-31T18:42:12.000Z",
-      "categories": [
-        "hardware"
-      ],
-      "author": "Ryan Christoffel",
-      "contentId": "c57f99f01f8a"
     },
     {
       "id": "6355eb987949",
@@ -3198,20 +3234,6 @@
       "contentId": "a3080b06b895"
     },
     {
-      "id": "305ee8ba4821",
-      "title": "Today’s NYT Strands Hints, Spangram and Answers for Thursday, Dec. 31, #1033",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-31-puzzle-1033/",
-      "description": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1033 on Thursday, Dec. 31.",
-      "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
-      "source": "CNET",
-      "publishedAt": "2026-12-30T22:00:07.000Z",
-      "categories": [
-        "tech"
-      ],
-      "author": "Gael Cooper",
-      "contentId": "305ee8ba4821"
-    },
-    {
       "id": "23a2253e43d4",
       "title": "Why wind power isn't as practical as solar for home use",
       "link": "https://www.engadget.com/2356477/why-wind-power-isnt-practical-as-solar-home-use/",
@@ -3302,20 +3324,6 @@
       "contentId": "495b3cf36960"
     },
     {
-      "id": "8b187759e9aa",
-      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
-      "link": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
-      "description": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey",
-      "thumbnail": "https://www.nasa.gov/wp-content/uploads/2026/12/tb-26-11-table.png?w=490",
-      "source": "NASA Breaking News",
-      "publishedAt": "2026-12-30T19:07:59.000Z",
-      "categories": [
-        "science"
-      ],
-      "author": "Alexandra Walker",
-      "contentId": "8b187759e9aa"
-    },
-    {
       "id": "d21a32779952",
       "title": "This 100MB Linux distro is incredibly lightweight and fast – even on old PCs",
       "link": "https://www.zdnet.com/tech/slitaz-lightweight-linux-distro-100mb-usb/",
@@ -3329,21 +3337,6 @@
       ],
       "author": "Jack Wallen",
       "contentId": "d21a32779952"
-    },
-    {
-      "id": "bc499828f597",
-      "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
-      "link": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
-      "description": "Anthropic has yet to publicly comment on the allegations.",
-      "thumbnail": "https://www.engadget.com/img/gallery/spacex-reportedly-used-anthropics-ai-models-to-train-grok/l-intro-1798656793.jpg",
-      "source": "Engadget",
-      "publishedAt": "2026-12-30T18:56:55.000Z",
-      "categories": [
-        "ai",
-        "tech"
-      ],
-      "author": "staff@engadget.com (Igor Bonifacic)",
-      "contentId": "bc499828f597"
     },
     {
       "id": "e4d62fd22638",
@@ -3552,6 +3545,21 @@
       ],
       "author": null,
       "contentId": "b994a2d4b3c9"
+    },
+    {
+      "id": "fb3939877eca",
+      "title": "Why the most successful software factories in 2027 will be dim",
+      "link": "https://thenewstack.io/dim-software-factories-2027/",
+      "description": "Much of the conversation around AI-assisted software development this year centered on how much work coding agents could take on. The post Why the most successful software factories in 2027 will be dim appeared first on The New Stack .",
+      "thumbnail": "https://cdn.thenewstack.io/media/2026/12/a2eb526f-annie-spratt-0x6cajhsemi-unsplash-1024x683.jpg",
+      "source": "The New Stack",
+      "publishedAt": "2026-12-30T15:30:00.000Z",
+      "categories": [
+        "ai",
+        "programming"
+      ],
+      "author": "Manish Kapur",
+      "contentId": "fb3939877eca"
     }
   ],
   "github": [
@@ -3559,96 +3567,96 @@
       "name": "physicsdolphin/nv-uefi-unlocker",
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
-      "stars": 9501,
-      "starsToday": 1568,
+      "stars": 9982,
+      "starsToday": 1564,
       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
     },
     {
       "name": "mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 364774,
-      "starsToday": 1052,
+      "stars": 365170,
+      "starsToday": 1051,
       "url": "https://github.com/mattpocock/skills"
     },
     {
       "name": "firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "stars": 228311,
-      "starsToday": 912,
+      "stars": 228594,
+      "starsToday": 909,
       "url": "https://github.com/firecrawl/firecrawl"
     },
     {
       "name": "t8y2/motty",
       "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
       "language": "Go",
-      "stars": 6886,
-      "starsToday": 160,
+      "stars": 7073,
+      "starsToday": 124,
       "url": "https://github.com/t8y2/motty"
     },
     {
       "name": "AlexsJones/llmfit",
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
-      "stars": 42453,
-      "starsToday": 37,
+      "stars": 42565,
+      "starsToday": 45,
       "url": "https://github.com/AlexsJones/llmfit"
     },
     {
       "name": "OpenBMB/MiniCPM-o",
       "description": "See, listen, and speak while thinking and acting.",
       "language": "Python",
-      "stars": 28363,
-      "starsToday": 365,
+      "stars": 28439,
+      "starsToday": 362,
       "url": "https://github.com/OpenBMB/MiniCPM-o"
     },
     {
       "name": "KeygraphHQ/shannon",
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
-      "stars": 56441,
-      "starsToday": 450,
+      "stars": 56561,
+      "starsToday": 444,
       "url": "https://github.com/KeygraphHQ/shannon"
     },
     {
       "name": "soxoj/maigret",
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "language": "Python",
-      "stars": 43730,
-      "starsToday": 683,
+      "stars": 43934,
+      "starsToday": 684,
       "url": "https://github.com/soxoj/maigret"
     },
     {
       "name": "google/osv-scanner",
       "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
       "language": "Go",
-      "stars": 12617,
-      "starsToday": 160,
+      "stars": 12727,
+      "starsToday": 144,
       "url": "https://github.com/google/osv-scanner"
     },
     {
       "name": "LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "language": "Rust",
-      "stars": 73599,
-      "starsToday": 168,
+      "stars": 73701,
+      "starsToday": 161,
       "url": "https://github.com/LadybirdBrowser/ladybird"
     },
     {
       "name": "unslothai/unsloth",
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars": 86580,
-      "starsToday": 244,
+      "stars": 86684,
+      "starsToday": 200,
       "url": "https://github.com/unslothai/unsloth"
     },
     {
       "name": "huggingface/speech-to-speech",
       "description": "Build voice agents with open-source models",
       "language": "Python",
-      "stars": 14738,
-      "starsToday": 225,
+      "stars": 14876,
+      "starsToday": 195,
       "url": "https://github.com/huggingface/speech-to-speech"
     }
   ],
